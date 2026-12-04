@@ -1,0 +1,35 @@
+{
+  "nationalities": [
+    {
+      "id": "valdoria",
+      "label": "Valdoria",
+      "cities": ["Valterra", "Mielle", "Sarrant", "Auberoche", "Cormont", "Vesselan", "Brivelle", "Orleat", "Tressac", "Ponthève", "Malicorne", "Estagnol", "Verzyne", "Roubelle", "Chadenac", "Lormeau", "Saubonne", "Ferrières"],
+      "club_prefixes": ["AC", "AS", "FC", "Olympique", "Sporting", "Union", "Stade", "Étoile", "Racing"],
+      "stadium_prefixes": ["Stade", "Parc", "Arena"]
+    },
+    {
+      "id": "kessland",
+      "label": "Kessland",
+      "cities": ["Grayharbor", "Stonewick", "Aldermoor", "Brackley", "Coldfield", "Dunbarrow", "Eastmere", "Fenwick", "Garrowby", "Haleswick", "Ironbridge", "Kelstern", "Longford", "Marshend", "Netherby", "Oakhaven", "Ravenscar", "Selborne"],
+      "club_prefixes": ["FC", "United", "City", "Athletic", "Rovers", "Town", "Rangers", "Wanderers"],
+      "stadium_prefixes": ["Park", "Ground", "Arena"]
+    },
+    {
+      "id": "international",
+      "label": "International",
+      "cities": [],
+      "club_prefixes": [],
+      "stadium_prefixes": []
+    }
+  ],
+  "first_names": {
+    "valdoria": ["Aurélien", "Bastien", "Côme", "Dorian", "Élie", "Fabien", "Gaspard", "Hugo", "Ilan", "Jules", "Killian", "Loïc", "Malo", "Nolan", "Paolo", "Quentin", "Raphaël", "Sacha", "Théo", "Ulysse", "Valentin", "Willy", "Yanis", "Adrien", "Bruno", "Cédric", "Enzo", "Florian", "Gaël", "Idris", "Jonas", "Luca", "Matteo", "Nicolas", "Olivier", "Pietro", "Rémi", "Simon", "Vincent", "Yohan"],
+    "kessland": ["Aaron", "Beckett", "Callum", "Declan", "Elliot", "Finley", "Gavin", "Hamish", "Jasper", "Kellan", "Liam", "Mason", "Niall", "Owen", "Parker", "Quinn", "Rory", "Sawyer", "Tate", "Vaughan", "Alfie", "Brodie", "Caleb", "Duncan", "Ewan", "Fergus", "Grant", "Harvey", "Isaac", "Jack", "Kai", "Lewis", "Murdoch", "Nyle", "Oscar", "Reece", "Stewart", "Todd", "Wallace", "Wyatt"],
+    "international": ["Amara", "Badu", "Chukwu", "Dawit", "Emeka", "Femi", "Gyasi", "Hakim", "Imani", "Jabari", "Kofi", "Lamine", "Moussa", "Nabil", "Omar", "Pape", "Rachid", "Sekou", "Tarik", "Umar", "Youssef", "Zaid", "Milan", "Petar", "Andrés", "Joaquín", "Nikola", "Sten", "Iker", "Daniele"]
+  },
+  "last_names": {
+    "valdoria": ["Ambrosi", "Balcareno", "Bellandi", "Castellane", "Delacroix", "Doria", "Estève", "Fabroni", "Ferrand", "Galfione", "Grimaldo", "Imberti", "Jardon", "Lavelle", "Lombardi", "Marchetti", "Miralles", "Nardi", "Orsini", "Paltrinieri", "Rivella", "Roveda", "Salerno", "Santoro", "Taverni", "Valbon", "Vercelli", "Vigano", "Zampano", "Berthier", "Chavanne", "Duvernay", "Estival", "Fromentin", "Gardet", "Huguenin", "Lavigne", "Montclair", "Perrier", "Reynaud", "Thibaud", "Vasseur", "Yvern", "Sabatini", "Corvoli"],
+    "kessland": ["Ashcroft", "Barrowclough", "Callahan", "Dunmore", "Eastwood", "Fairbairn", "Gallagher", "Hartley", "Ingram", "Jamieson", "Kirkland", "Lockhart", "MacAllister", "Nesbitt", "Pemberton", "Quigley", "Radcliffe", "Sinclair", "Thackeray", "Underhill", "Vance", "Whitmore", "Yarrow", "Ashby", "Bramwell", "Colton", "Draycott", "Ellery", "Fenwick", "Grimsby", "Hargrave", "Iverson", "Kenward", "Lawton", "Mercer", "Norwood", "Osborne", "Priestly", "Ramsey", "Sutton", "Trentham", "Waverly", "Kimble", "Orwin"],
+    "international": ["Abazi", "Bamba", "Camara", "Diallo", "Ferreira", "Gueye", "Haddad", "Ilic", "Jallow", "Kamara", "Lindqvist", "Mensah", "Ndiaye", "Okafor", "Petrov", "Rivas", "Sowah", "Traoré", "Vasconcelos", "Yaméogo", "Zúñiga", "Kovac", "Marchenko", "Batista", "Novak", "Sarr", "Ekwueme", "Benali", "Duarte", "Vlahovic"]
+  }
+}

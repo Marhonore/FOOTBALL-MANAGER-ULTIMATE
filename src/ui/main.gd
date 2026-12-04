@@ -1,0 +1,851 @@
+extends Control
+
+## Interface principale de Football Manager Ultimate (Phase 1).
+## Chaque bouton est relié à une action réelle des systèmes de jeu.
+
+const COLOR_BG := Color("101722")
+const COLOR_PANEL := Color("182335")
+const COLOR_ACCENT := Color("2ee6a8")
+const COLOR_GOLD := Color("e8b23a")
+const COLOR_TEXT := Color("e8edf4")
+
+var gs: GameState = null
+var screens := {}
+var current_screen := ""
+var squad_sort := "overall"
+var settings := {"fullscreen": false}
+
+@onready var root_box: VBoxContainer = VBoxContainer.new()
+
+
+func _ready() -> void:
+	_load_settings()
+	_apply_theme()
+	add_child(root_box)
+	NameGenerator.reload()
+	if gs == null:
+		gs = GameState.new()
+		gs.rng.randomize()
+	if gs.clubs.is_empty():
+		WorldGenerator.generate_world(gs, gs.rng.randi_range(1, 999999999))
+	_show_menu()
+
+
+func _apply_theme() -> void:
+	var theme := Theme.new()
+	var style := StyleBoxFlat.new()
+	style.bg_color = COLOR_BG
+	theme.set_stylebox("panel", "PanelContainer", style)
+	var button_style := StyleBoxFlat.new()
+	button_style.bg_color = COLOR_PANEL
+	button_style.set_corner_radius_all(6)
+	button_style.content_margin_left = 12
+	button_style.content_margin_right = 12
+	button_style.content_margin_top = 6
+	button_style.content_margin_bottom = 6
+	theme.set_stylebox("normal", "Button", button_style)
+	var hover := button_style.duplicate()
+	hover.bg_color = COLOR_PANEL.lightened(0.08)
+	theme.set_stylebox("hover", "Button", hover)
+	theme.set_color("font_color", "Button", COLOR_TEXT)
+	theme.set_color("font_color", "Label", COLOR_TEXT)
+	theme.set_color("font_color", "Tree", COLOR_TEXT)
+	theme.set_color("font_color", "ItemList", COLOR_TEXT)
+	theme.set_color("default_font_size", "Tree", 13)
+	self.theme = theme
+
+
+func _clear_screens() -> void:
+	for child in root_box.get_children():
+		child.queue_free()
+	screens.clear()
+
+
+func _show_screen(name: String, builder: Callable) -> void:
+	_clear_screens()
+	var screen := PanelContainer.new()
+	screen.set_anchors_preset(Control.PRESET_FULL_RECT)
+	root_box.add_child(screen)
+	builder.call(screen)
+	screens[name] = screen
+	current_screen = name
+
+
+func _toast(text: String) -> void:
+	var dialog := AcceptDialog.new()
+	dialog.title = "Football Manager Ultimate"
+	dialog.dialog_text = text
+	add_child(dialog)
+	dialog.popup_centered()
+
+
+# ---------------------------------------------------------------- MENU
+
+func _show_menu() -> void:
+	_show_screen("menu", func(parent: Control):
+		var center := VBoxContainer.new()
+		center.set_anchors_preset(Control.PRESET_FULL_RECT)
+		center.alignment = BoxContainer.ALIGNMENT_CENTER
+		center.add_theme_constant_override("separation", 6)
+		parent.add_child(center)
+
+		var title := Label.new()
+		title.text = "FOOTBALL MANAGER ULTIMATE"
+		title.add_theme_font_size_override("font_size", 34)
+		title.add_theme_color_override("font_color", COLOR_ACCENT)
+		title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		center.add_child(title)
+		var subtitle := Label.new()
+		subtitle.text = "Phase 1 — Fondations (monde, simulation, carrière manager, sauvegardes)"
+		subtitle.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		subtitle.add_theme_color_override("font_color", Color(0.7, 0.76, 0.85))
+		center.add_child(subtitle)
+		center.add_child(HSeparator.new())
+
+		_menu_button(center, "Nouvelle carrière", _on_new_career)
+		if SaveManager.has_any_save():
+			_menu_button(center, "Continuer (sauvegarde auto)", _on_continue)
+		_menu_button(center, "Charger une sauvegarde", _on_open_load_dialog)
+		_menu_button(center, "Statistiques générales", _on_world_stats)
+		_menu_button(center, "Trophées", _on_trophies)
+		_menu_button(center, "Paramètres", _on_settings)
+		_menu_button(center, "Exporter la base de données (JSON)", _on_export_db)
+		_menu_button(center, "État du projet", _on_project_status)
+		_menu_button(center, "Quitter", func(): get_tree().quit())
+	)
+
+
+func _menu_button(parent: VBoxContainer, label: String, action: Callable) -> void:
+	var b := Button.new()
+	b.text = label
+	b.custom_minimum_size = Vector2(420, 38)
+	b.pressed.connect(action)
+	var wrap := HBoxContainer.new()
+	wrap.alignment = BoxContainer.ALIGNMENT_CENTER
+	wrap.add_child(b)
+	parent.add_child(wrap)
+
+
+func _on_continue() -> void:
+	var result := SaveManager.load_game(SaveManager.AUTOSAVE_SLOT)
+	if result["ok"]:
+		gs = result["gs"]
+		_show_hub()
+	else:
+		_toast("Chargement impossible : %s" % result["error"])
+
+
+func _on_open_load_dialog() -> void:
+	var dialog := AcceptDialog.new()
+	dialog.title = "Charger une sauvegarde"
+	dialog.min_size = Vector2i(560, 380)
+	var box := VBoxContainer.new()
+	dialog.add_child(box)
+	var list := ItemList.new()
+	list.custom_minimum_size = Vector2(520, 260)
+	box.add_child(list)
+	for entry in SaveManager.list_saves():
+		var meta: Dictionary = entry["meta"]
+		list.add_item("%s — %s (%s, semaine %s)" % [entry["slot"], meta.get("club", "?"), meta.get("season", "?"), meta.get("week", "?")])
+	var buttons := HBoxContainer.new()
+	box.add_child(buttons)
+	var load_btn := Button.new()
+	load_btn.text = "Charger"
+	buttons.add_child(load_btn)
+	var delete_btn := Button.new()
+	delete_btn.text = "Supprimer"
+	buttons.add_child(delete_btn)
+	var msg := Label.new()
+	box.add_child(msg)
+	load_btn.pressed.connect(func():
+		var sel := list.get_selected_items()
+		if sel.is_empty():
+			msg.text = "Sélectionnez une sauvegarde."
+			return
+		var res := SaveManager.load_game(list.get_item_text(sel[0]).split(" — ")[0])
+		if res["ok"]:
+			gs = res["gs"]
+			dialog.queue_free()
+			_show_hub()
+		else:
+			msg.text = str(res["error"]))
+	delete_btn.pressed.connect(func():
+		var sel := list.get_selected_items()
+		if sel.is_empty():
+			msg.text = "Sélectionnez une sauvegarde."
+			return
+		SaveManager.delete_save(list.get_item_text(sel[0]).split(" — ")[0])
+		dialog.queue_free()
+		_show_menu())
+	add_child(dialog)
+	dialog.popup_centered()
+
+
+func _on_new_career() -> void:
+	_show_screen("new_career", func(parent: Control):
+		var scroll := ScrollContainer.new()
+		scroll.set_anchors_preset(Control.PRESET_FULL_RECT)
+		parent.add_child(scroll)
+		var box := VBoxContainer.new()
+		box.custom_minimum_size = Vector2(760, 0)
+		box.add_theme_constant_override("separation", 8)
+		scroll.add_child(box)
+
+		box.add_child(_header("Nouvelle carrière"))
+
+		var name_edit := LineEdit.new()
+		name_edit.placeholder_text = "Nom du manager"
+		box.add_child(_row("Nom du manager", name_edit))
+
+		var nat_select := OptionButton.new()
+		for nation in NameGenerator.nationality_ids():
+			nat_select.add_item(NameGenerator.nationality_label(str(nation)))
+		nat_select.select(0)
+		box.add_child(_row("Nationalité", nat_select))
+
+		var age_spin := SpinBox.new()
+		age_spin.min_value = 25
+		age_spin.max_value = 70
+		age_spin.value = 38
+		box.add_child(_row("Âge", age_spin))
+
+		var diploma_select := OptionButton.new()
+		for key in CareerManager.DIPLOMAS:
+			diploma_select.add_item(str(CareerManager.DIPLOMAS[key]["label"]))
+		diploma_select.select(1)
+		box.add_child(_row("Diplômes", diploma_select))
+
+		var exp_select := OptionButton.new()
+		for key in CareerManager.EXPERIENCE_LEVELS:
+			exp_select.add_item(str(CareerManager.EXPERIENCE_LEVELS[key]["label"]))
+		box.add_child(_row("Expérience", exp_select))
+
+		var diff_select := OptionButton.new()
+		for d in ["debutant", "normal", "expert"]:
+			diff_select.add_item(d.capitalize())
+		diff_select.select(1)
+		box.add_child(_row("Difficulté", diff_select))
+
+		var country_select := OptionButton.new()
+		for nation in NameGenerator.nationality_ids():
+			if str(nation) == "international":
+				continue
+			country_select.add_item(NameGenerator.nationality_label(str(nation)))
+		country_select.select(0)
+		box.add_child(_row("Pays", country_select))
+
+		var seed_spin := SpinBox.new()
+		seed_spin.min_value = 1
+		seed_spin.max_value = 999999999
+		seed_spin.value = randi() % 99999999 + 1
+		box.add_child(_row("Graine du monde", seed_spin))
+
+		box.add_child(_header("Club de départ"))
+		var club_list := ItemList.new()
+		club_list.custom_minimum_size = Vector2(740, 220)
+		box.add_child(club_list)
+
+		var clubs_by_country := {}
+		for club in CareerManager.available_clubs(gs):
+			if not clubs_by_country.has(club.country):
+				clubs_by_country[club.country] = []
+			clubs_by_country[club.country].append(club)
+		var refresh_clubs := func():
+			club_list.clear()
+			var country := country_select.get_item_text(country_select.selected)
+			for club in clubs_by_country.get(country, []):
+				var league: League = gs.leagues.get(club.league_id)
+				club_list.add_item("%s — %s — Réputation %d — Budget %s" % [
+					club.name, league.name if league != null else "?", club.reputation,
+					FinanceManager.money_label(club.transfer_budget)])
+		country_select.item_selected.connect(func(_i): refresh_clubs.call())
+		refresh_clubs.call()
+
+		var msg := Label.new()
+		msg.add_theme_color_override("font_color", COLOR_GOLD)
+		box.add_child(msg)
+		var buttons := HBoxContainer.new()
+		box.add_child(buttons)
+		var create_btn := Button.new()
+		create_btn.text = "Créer la carrière"
+		buttons.add_child(create_btn)
+		var back_btn := Button.new()
+		back_btn.text = "Retour"
+		buttons.add_child(back_btn)
+		back_btn.pressed.connect(_show_menu)
+
+		create_btn.pressed.connect(func():
+			var sel := club_list.get_selected_items()
+			if sel.is_empty():
+				msg.text = "Choisissez un club de départ."
+				return
+			var country := country_select.get_item_text(country_select.selected)
+			var clubs: Array = clubs_by_country.get(country, [])
+			var club = clubs[sel[0]]
+			var options := {
+				"manager_name": name_edit.text,
+				"nationality": country_select.get_item_text(country_select.selected),
+				"age": int(age_spin.value),
+				"difficulty": diff_select.get_item_text(diff_select.selected).to_lower(),
+				"diploma": CareerManager.DIPLOMAS.keys()[diploma_select.selected],
+				"experience": CareerManager.EXPERIENCE_LEVELS.keys()[exp_select.selected],
+				"club_id": club.id,
+			}
+			var world_seed := int(seed_spin.value)
+			var res := _start_career(options, world_seed)
+			if not res["ok"]:
+				msg.text = str(res["error"])
+			else:
+				_show_hub())
+	)
+
+
+func _start_career(options: Dictionary, world_seed: int) -> Dictionary:
+	gs = GameState.new()
+	WorldGenerator.generate_world(gs, world_seed)
+	var res := CareerManager.create_career(gs, options)
+	if res["ok"]:
+		SaveManager.autosave(gs)
+	return res
+
+
+# ---------------------------------------------------------------- HUB
+
+func _show_hub() -> void:
+	_show_screen("hub", func(parent: Control):
+		var v := VBoxContainer.new()
+		v.set_anchors_preset(Control.PRESET_FULL_RECT)
+		parent.add_child(v)
+
+		var top := HBoxContainer.new()
+		v.add_child(top)
+		var club := gs.manager_club()
+		var title := Label.new()
+		title.text = "%s  |  %s  |  Saison %s  |  %s  |  Confiance du board : %d" % [
+			club.name, club.country, gs.season_label(), gs.date_label(), club.board_confidence]
+		title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		top.add_child(title)
+		var menu_btn := Button.new()
+		menu_btn.text = "Menu"
+		menu_btn.pressed.connect(_show_menu)
+		top.add_child(menu_btn)
+
+		var main := HBoxContainer.new()
+		main.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		v.add_child(main)
+
+		var nav := VBoxContainer.new()
+		nav.custom_minimum_size = Vector2(180, 0)
+		main.add_child(nav)
+		var content := PanelContainer.new()
+		content.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		content.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		main.add_child(content)
+
+		var panels := {}
+		var show_panel := func(name: String, builder: Callable):
+			for child in content.get_children():
+				child.queue_free()
+			var panel := ScrollContainer.new()
+			panel.set_anchors_preset(Control.PRESET_FULL_RECT)
+			content.add_child(panel)
+			builder.call(panel)
+			panels[name] = panel
+
+		_nav_button(nav, "Accueil", func(): show_panel.call("accueil", _build_home_panel))
+		_nav_button(nav, "Effectif", func(): show_panel.call("effectif", _build_squad_panel))
+		_nav_button(nav, "Classement", func(): show_panel.call("classement", _build_table_panel))
+		_nav_button(nav, "Calendrier", func(): show_panel.call("calendrier", _build_calendar_panel))
+		_nav_button(nav, "Finances", func(): show_panel.call("finances", _build_finance_panel))
+		_nav_button(nav, "Staff", func(): show_panel.call("staff", _build_staff_panel))
+		panels.clear()
+
+		var bottom := HBoxContainer.new()
+		v.add_child(bottom)
+		var sim_btn := Button.new()
+		sim_btn.text = "Simuler la journée"
+		sim_btn.add_theme_color_override("font_color", COLOR_ACCENT)
+		bottom.add_child(sim_btn)
+		var save_btn := Button.new()
+		save_btn.text = "Sauvegarder"
+		bottom.add_child(save_btn)
+		var load_btn := Button.new()
+		load_btn.text = "Charger"
+		bottom.add_child(load_btn)
+
+		show_panel.call("accueil", _build_home_panel)
+
+		sim_btn.pressed.connect(func():
+			var results := CareerManager.advance_round(gs)
+			SaveManager.autosave(gs)
+			if results.has("manager_match"):
+				_show_match_popup(results["manager_match"])
+			elif results.get("season_ended", false):
+				_toast("Saison terminée ! Consultez les actualités et les trophées.")
+			_show_hub())
+		save_btn.pressed.connect(func():
+			var res := SaveManager.save_game(gs, "slot_%s_%d" % [gs.manager_club().short_name, gs.season])
+			_toast("Sauvegarde : %s" % ("OK" if res["ok"] else str(res["error"])))
+			_show_hub())
+		load_btn.pressed.connect(_on_open_load_dialog)
+	)
+
+
+func _nav_button(parent: Control, label: String, action: Callable) -> void:
+	var b := Button.new()
+	b.text = label
+	b.alignment = HORIZONTAL_ALIGNMENT_LEFT
+	b.pressed.connect(action)
+	parent.add_child(b)
+
+
+func _header(text: String) -> Label:
+	var l := Label.new()
+	l.text = text
+	l.add_theme_font_size_override("font_size", 20)
+	l.add_theme_color_override("font_color", COLOR_ACCENT)
+	return l
+
+
+func _row(label: String, control: Control) -> HBoxContainer:
+	var h := HBoxContainer.new()
+	h.add_theme_constant_override("separation", 12)
+	var l := Label.new()
+	l.text = label
+	l.custom_minimum_size = Vector2(220, 0)
+	h.add_child(l)
+	h.add_child(control)
+	return h
+
+
+# ---------------------------------------------------------------- PANNEAUX
+
+func _build_home_panel(parent: Control) -> void:
+	var club := gs.manager_club()
+	var league: League = gs.leagues.get(club.league_id)
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 8)
+	parent.add_child(box)
+
+	box.add_child(_header("Prochain match"))
+	var next_text := "Aucun match à venir (saison terminée)."
+	var next_fixture := _next_fixture(league, club)
+	if not next_fixture.is_empty():
+		next_text = "%s vs %s — Journée %d" % [
+			gs.clubs[str(next_fixture["home"])].name, gs.clubs[str(next_fixture["away"])].name,
+			league.current_round + 1]
+	box.add_child(_label(next_text))
+
+	box.add_child(_header("Derniers résultats"))
+	for line in _last_results(league, club):
+		box.add_child(_label(line))
+
+	box.add_child(_header("Classement (extrait)"))
+	var rows := league.sorted_table()
+	var position := league.position_of(club.id)
+	box.add_child(_label("Votre position : %d / %d" % [position, league.club_ids.size()]))
+	for i in mini(5, rows.size()):
+		var c: Club = gs.clubs[str(rows[i]["club_id"])]
+		box.add_child(_label("%d. %s — %d pts (%d J)" % [i + 1, c.name, rows[i]["pts"], rows[i]["p"]]))
+
+	box.add_child(_header("Objectif du board"))
+	box.add_child(_label(BoardManager.objective_text(gs)))
+	box.add_child(_header("Indisponibles"))
+	var unavailable := PlayerManager.unavailable_players(gs, club)
+	if unavailable.is_empty():
+		box.add_child(_label("Effectif au complet."))
+	for p in unavailable:
+		box.add_child(_label("%s — %s" % [p.full_name(), p.availability_label()]))
+
+	box.add_child(_header("Finances"))
+	box.add_child(_label("Trésorerie : %s | Budget transferts : %s | Masse salariale : %s/semaine" % [
+		FinanceManager.money_label(club.treasury), FinanceManager.money_label(club.transfer_budget),
+		FinanceManager.money_label(PlayerManager.squad_wage_bill(gs, club))]))
+
+	box.add_child(_header("Actualités"))
+	for n in gs.news.slice(0, 8):
+		box.add_child(_label("S%d S%02d — %s" % [n["season"], n["week"], n["text"]]))
+
+
+func _build_squad_panel(parent: Control) -> void:
+	var club := gs.manager_club()
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 8)
+	parent.add_child(box)
+	box.add_child(_header("Effectif de %s" % club.name))
+
+	var sort_row := HBoxContainer.new()
+	box.add_child(sort_row)
+	sort_row.add_child(_label("Trier par : "))
+	for key in ["overall", "age", "valeur", "poste"]:
+		var b := Button.new()
+		b.text = key.capitalize()
+		var k: String = key
+		b.pressed.connect(func():
+			squad_sort = k
+			_show_hub())
+		sort_row.add_child(b)
+
+	var tree := Tree.new()
+	tree.columns = 9
+	tree.custom_minimum_size = Vector2(900, 480)
+	tree.root_hidden = true
+	box.add_child(tree)
+	var head := tree.create_item()
+	for col in ["Nom", "Poste", "Âge", "Note", "Pot.", "Fatigue", "Moral", "Valeur", "État"]:
+		head.set_text(_col_index(col), col)
+	for p in PlayerManager.sorted_squad(gs, club, squad_sort):
+		var item := tree.create_item(head)
+		item.set_text(0, p.full_name())
+		item.set_text(1, "%s (%s)" % [p.main_position, ", ".join(p.secondary_positions)])
+		item.set_text(2, str(p.age(gs.season)))
+		item.set_text(3, str(p.overall()))
+		item.set_text(4, str(p.potential))
+		item.set_text(5, str(p.fatigue))
+		item.set_text(6, str(p.morale))
+		item.set_text(7, FinanceManager.money_label(p.value))
+		item.set_text(8, p.availability_label())
+		item.set_metadata(0, p.id)
+	tree.item_activated.connect(func():
+		var selected := tree.get_selected()
+		if selected != null:
+			_show_player_sheet(str(selected.get_metadata(0))))
+
+
+func _col_index(header: String) -> int:
+	return ["Nom", "Poste", "Âge", "Note", "Pot.", "Fatigue", "Moral", "Valeur", "État"].find(header)
+
+
+func _build_table_panel(parent: Control) -> void:
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 8)
+	parent.add_child(box)
+	box.add_child(_header("Classements"))
+	var league_select := OptionButton.new()
+	for lid in gs.leagues:
+		league_select.add_item(str(gs.leagues[lid].name))
+	league_select.select(0)
+	box.add_child(league_select)
+	var tree := Tree.new()
+	tree.columns = 9
+	tree.custom_minimum_size = Vector2(900, 480)
+	tree.root_hidden = true
+	box.add_child(tree)
+
+	var fill := func():
+		tree.clear()
+		var league: League = gs.leagues.values()[league_select.selected]
+		var rows := league.sorted_table()
+		var head := tree.create_item()
+		for col in ["#", "Club", "J", "V", "N", "D", "BP", "BC", "Pts"]:
+			head.set_text(["#", "Club", "J", "V", "N", "D", "BP", "BC", "Pts"].find(col), col)
+		for i in rows.size():
+			var row: Dictionary = rows[i]
+			var item := tree.create_item(head)
+			var c: Club = gs.clubs[str(row["club_id"])]
+			item.set_text(0, str(i + 1))
+			item.set_text(1, c.name)
+			item.set_text(2, str(row["p"]))
+			item.set_text(3, str(row["w"]))
+			item.set_text(4, str(row["d"]))
+			item.set_text(5, str(row["l"]))
+			item.set_text(6, str(row["gf"]))
+			item.set_text(7, str(row["ga"]))
+			item.set_text(8, str(row["pts"]))
+	league_select.item_selected.connect(func(_i): fill.call())
+	fill.call()
+
+
+func _build_calendar_panel(parent: Control) -> void:
+	var club := gs.manager_club()
+	var league: League = gs.leagues.get(club.league_id)
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 6)
+	parent.add_child(box)
+	box.add_child(_header("Calendrier de %s — %s" % [club.name, league.name]))
+	for r in league.fixtures.size():
+		for fixture in league.fixtures[r]:
+			if str(fixture["home"]) != club.id and str(fixture["away"]) != club.id:
+				continue
+			var opponent = str(fixture["away"]) if str(fixture["home"]) == club.id else str(fixture["home"])
+			var home_away := "vs" if str(fixture["home"]) == club.id else "@"
+			var line := "J%02d %s %s" % [r + 1, home_away, gs.clubs[opponent].name]
+			if bool(fixture["played"]):
+				line += "  → %d - %d" % [fixture["hg"], fixture["ag"]]
+			else:
+				line += "  (à venir)"
+			box.add_child(_label(line))
+
+
+func _build_finance_panel(parent: Control) -> void:
+	var club := gs.manager_club()
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 8)
+	parent.add_child(box)
+	box.add_child(_header("Finances de %s" % club.name))
+	box.add_child(_label("Trésorerie : %s" % FinanceManager.money_label(club.treasury)))
+	box.add_child(_label("Budget transferts : %s" % FinanceManager.money_label(club.transfer_budget)))
+	box.add_child(_label("Masse salariale : %s / semaine" % FinanceManager.money_label(PlayerManager.squad_wage_bill(gs, club))))
+	box.add_child(_label("Stade : %s (%d places, billet %d €)" % [club.stadium_name, club.stadium_capacity, club.ticket_price]))
+	box.add_child(_header("Dernières écritures"))
+	var history: Array = club.finance_history
+	for i in range(history.size() - 1, maxi(history.size() - 11, -1), -1):
+		if i < 0:
+			break
+		var e: Dictionary = history[i]
+		box.add_child(_label("S%d S%02d — %+d € : %s" % [e["season"], e["week"], e["net"], e["detail"]]))
+
+
+func _build_staff_panel(parent: Control) -> void:
+	var club := gs.manager_club()
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 6)
+	parent.add_child(box)
+	box.add_child(_header("Staff de %s" % club.name))
+	var tree := Tree.new()
+	tree.columns = 4
+	tree.custom_minimum_size = Vector2(700, 400)
+	tree.root_hidden = true
+	box.add_child(tree)
+	var head := tree.create_item()
+	for i in ["Nom", "Rôle", "Âge", "Niveau"]:
+		head.set_text(i, i)
+	for sid in club.staff_ids:
+		var s: StaffMember = gs.staff.get(str(sid))
+		if s == null:
+			continue
+		var item := tree.create_item(head)
+		item.set_text(0, s.full_name())
+		item.set_text(1, s.role_label())
+		item.set_text(2, str(s.age))
+		item.set_text(3, str(s.skill))
+
+
+# ---------------------------------------------------------------- OUTILS
+
+func _label(text: String) -> Label:
+	var l := Label.new()
+	l.text = text
+	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	return l
+
+
+func _next_fixture(league: League, club: Club) -> Dictionary:
+	for r in range(league.current_round, league.fixtures.size()):
+		for fixture in league.fixtures[r]:
+			if str(fixture["home"]) == club.id or str(fixture["away"]) == club.id:
+				return fixture
+	return {}
+
+
+func _last_results(league: League, club: Club) -> Array:
+	var out: Array = []
+	for r in range(league.current_round - 1, -1, -1):
+		for fixture in league.fixtures[r]:
+			if str(fixture["home"]) != club.id and str(fixture["away"]) != club.id:
+				continue
+			if not bool(fixture["played"]):
+				continue
+			var opponent = str(fixture["away"]) if str(fixture["home"]) == club.id else str(fixture["home"])
+			out.append("J%02d %s %s : %d - %d" % [r + 1, gs.clubs[opponent].name, "à domicile" if str(fixture["home"]) == club.id else "à l'extérieur", fixture["hg"], fixture["ag"]])
+		if out.size() >= 5:
+			break
+	return out
+
+
+func _show_player_sheet(pid: String) -> void:
+	var p: Player = gs.players.get(pid)
+	if p == null:
+		return
+	var dialog := AcceptDialog.new()
+	dialog.title = p.full_name()
+	dialog.min_size = Vector2i(640, 520)
+	var scroll := ScrollContainer.new()
+	scroll.custom_minimum_size = Vector2(600, 460)
+	dialog.add_child(scroll)
+	var box := VBoxContainer.new()
+	box.custom_minimum_size = Vector2(560, 0)
+	box.add_theme_constant_override("separation", 4)
+	scroll.add_child(box)
+
+	var club_name := "Sans club" if str(p.club_id) == "" else str(gs.clubs.get(p.club_id, Club.new()).name)
+	box.add_child(_label("%s — %s, %d ans — %s — %s (%d cm), %s" % [
+		p.full_name(), NameGenerator.nationality_label(p.nationality), p.age(gs.season),
+		club_name, p.main_position, p.height_cm, p.foot]))
+	box.add_child(_label("Note : %d | Potentiel : %d | Valeur : %s | Salaire : %s/sem." % [
+		p.overall(), p.potential, FinanceManager.money_label(p.value), FinanceManager.money_label(p.wage)]))
+	box.add_child(_label("Contrat jusqu'en %d | Moral : %d | Forme : %d | Fatigue : %d | %s" % [
+		p.contract_end, p.morale, p.form, p.fatigue, p.availability_label()]))
+	box.add_child(_label("Personnalité : %s | Réputation : %d" % [p.personality, p.reputation]))
+
+	box.add_child(_header("Attributs"))
+	for group in Attributes.ATTRIBUTE_GROUPS:
+		var line := "%s : " % group.capitalize()
+		for attr in Attributes.ATTRIBUTE_GROUPS[group]:
+			line += "%s %d   " % [attr.capitalize(), int(p.attributes.get(attr, 0))]
+		box.add_child(_label(line))
+
+	box.add_child(_header("Saison %s" % gs.season_label()))
+	box.add_child(_label(_stats_line(p.season_stats)))
+	box.add_child(_header("Carrière"))
+	box.add_child(_label(_stats_line(p.career_stats)))
+	box.add_child(_header("Historique par saison"))
+	for h in p.history:
+		box.add_child(_label("%d-%d : %d matchs, %d buts, %d passes dé., note %.2f" % [
+			h["season"], h["season"] + 1, h["matches"], h["goals"], h["assists"], h.get("rating", 0.0)]))
+	add_child(dialog)
+	dialog.popup_centered()
+
+
+func _stats_line(stats: Dictionary) -> String:
+	return "%d matchs, %d min, %d buts, %d passes dé., %d tirs, %d passes (%d %s), note moyenne %.2f" % [
+		stats["matches"], stats["minutes"], stats["goals"], stats["assists"],
+		stats["shots"], stats["passes"], stats["passes_ok"], "réussies",
+		(float(stats["rating_sum"]) / stats["matches"]) if int(stats["matches"]) > 0 else 0.0]
+
+
+func _show_match_popup(result: Dictionary) -> void:
+	var dialog := AcceptDialog.new()
+	dialog.title = "Résultat — %s" % result["competition"]
+	dialog.min_size = Vector2i(700, 560)
+	var scroll := ScrollContainer.new()
+	scroll.custom_minimum_size = Vector2(660, 500)
+	dialog.add_child(scroll)
+	var box := VBoxContainer.new()
+	box.custom_minimum_size = Vector2(620, 0)
+	box.add_theme_constant_override("separation", 4)
+	scroll.add_child(box)
+
+	box.add_child(_header("%s %d - %d %s" % [result["home_name"], result["hg"], result["ag"], result["away_name"]]))
+	var home_stats: Dictionary = result["stats"]["home"]
+	var away_stats: Dictionary = result["stats"]["away"]
+	box.add_child(_label("Possession %s %% - %s %% | Tirs %d-%d (cadrés %d-%d) | xG %.2f-%.2f" % [
+		home_stats["possession"], away_stats["possession"], home_stats["shots"], away_stats["shots"],
+		home_stats["shots_on"], away_stats["shots_on"], home_stats["xg"], away_stats["xg"]]))
+	box.add_child(_label("Passes %d-%d | Corners %d-%d | Fautes %d-%d | Distance %.1f-%.1f km" % [
+		home_stats["passes"], away_stats["passes"], home_stats["corners"], away_stats["corners"],
+		home_stats["fouls"], away_stats["fouls"], home_stats["distance"], away_stats["distance"]]))
+
+	box.add_child(_header("Chronologie"))
+	var my_club_id := str(gs.career.get("club_id", ""))
+	for e in result["events"]:
+		if e["type"] in ["but", "carton_rouge", "blessure", "suspension"] or str(e["team"]) == my_club_id:
+			box.add_child(_label("%02d' %s" % [e["minute"], e["text"]]))
+
+	box.add_child(_header("Meilleures notes"))
+	var ratings: Array = []
+	for pid in result["player_stats"]:
+		var entry: Dictionary = result["player_stats"][pid]
+		if int(entry["minutes"]) > 0:
+			var p: Player = gs.players.get(str(pid))
+			if p != null:
+				ratings.append({"p": p, "r": float(entry["rating"]), "g": int(entry["goals"])})
+	ratings.sort_custom(func(a, b): return a["r"] > b["r"])
+	for i in mini(5, ratings.size()):
+		box.add_child(_label("%s — %.1f (%d buts)" % [ratings[i]["p"].full_name(), ratings[i]["r"], ratings[i]["g"]]))
+	add_child(dialog)
+	dialog.popup_centered()
+
+
+# ---------------------------------------------------------------- MENUS SECONDAIRES
+
+func _on_world_stats() -> void:
+	var total_overall := 0.0
+	var best: Player = null
+	var gks := 0
+	for pid in gs.players:
+		var p: Player = gs.players[pid]
+		if p.retired:
+			continue
+		total_overall += p.overall()
+		if p.main_position == "G":
+			gks += 1
+		if best == null or p.overall() > best.overall():
+			best = p
+	var richest: Club = null
+	for cid in gs.clubs:
+		var c: Club = gs.clubs[cid]
+		if richest == null or c.treasury > richest.treasury:
+			richest = c
+	_toast("Monde : %d joueurs actifs (%d gardiens), %d clubs, %d championnats.\nNote moyenne : %.1f\nMeilleur joueur : %s (%d)\nClub le plus riche : %s (%s)" % [
+		gs.players.size(), gks, gs.clubs.size(), gs.leagues.size(),
+		total_overall / maxi(gs.players.size(), 1),
+		best.full_name() + " (" + str(best.overall()) + ")" if best != null else "-",
+		best.overall() if best != null else 0,
+		richest.name if richest != null else "-", FinanceManager.money_label(richest.treasury) if richest != null else "-"])
+
+
+func _on_trophies() -> void:
+	var text := "Palmarès des saisons simulées :\n\n"
+	if gs.history.is_empty():
+		text += "Aucune saison terminée pour l'instant."
+	for h in gs.history:
+		text += "Saison %d-%d\n" % [h["season"], h["season"] + 1]
+		for lid in h["champions"]:
+			text += "  %s : %s (%s pts)\n" % [str(gs.leagues.get(lid, League.new()).name), h["champions"][lid]["club"], h["champions"][lid]["pts"]]
+		for lid in h["top_scorers"]:
+			text += "  Meilleur buteur : %s (%s buts)\n" % [h["top_scorers"][lid]["player"], h["top_scorers"][lid]["goals"]]
+	_toast(text)
+
+
+func _on_settings() -> void:
+	var dialog := AcceptDialog.new()
+	dialog.title = "Paramètres"
+	var box := VBoxContainer.new()
+	dialog.add_child(box)
+	var check := CheckButton.new()
+	check.text = "Plein écran"
+	check.button_pressed = bool(settings.get("fullscreen", false))
+	box.add_child(check)
+	var note := Label.new()
+	note.text = "Les réglages graphiques avancés (qualité, résolution, framerate) arrivent avec le moteur 3D (Phase 4)."
+	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	note.custom_minimum_size = Vector2(420, 0)
+	box.add_child(note)
+	check.toggled.connect(func(on):
+		settings["fullscreen"] = on
+		_save_settings()
+		_apply_fullscreen())
+	add_child(dialog)
+	dialog.popup_centered()
+
+
+func _apply_fullscreen() -> void:
+	if DisplayServer.get_name() == "headless":
+		return
+	var mode := DisplayServer.WINDOW_MODE_FULLSCREEN if bool(settings.get("fullscreen", false)) else DisplayServer.WINDOW_MODE_WINDOWED
+	DisplayServer.window_set_mode(mode)
+
+
+func _on_export_db() -> void:
+	var path := SaveManager.export_world_json(gs)
+	if path == "":
+		_toast("Export impossible.")
+	else:
+		_toast("Base exportée en JSON :\n%s" % path)
+
+
+func _on_project_status() -> void:
+	_toast("""État du projet (honnête) :
+[FAIT] Phase 1 — Fondations : monde, joueurs, clubs, staff, championnats avec montées/descentes, moteur de simulation de match, statistiques, classements, finances de base, board, développement des joueurs, sauvegardes vérifiées, carrière manager.
+[EN COURS] Phase 2 — Management : éditeur tactique, entraînements planifiés, mercato complet (transferts, prêts, agents), réseau de recrutement.
+[À VENIR] Phase 3 — Simulation avancée : coupes, compétitions internationales, xG raffiné, décisions tactiques en cours de match.
+[À VENIR] Phase 4 — Moteur 3D : terrain, joueurs 3D animés, ballon physique, caméras, interface de match.
+[À VENIR] Phase 5 — Carrières président / joueur, équipes nationales.
+[À VENIR] Phase 6 — Optimisation et export Windows/Android finaux.""")
+
+
+func _load_settings() -> void:
+	if FileAccess.file_exists("user://settings.json"):
+		var f := FileAccess.open("user://settings.json", FileAccess.READ)
+		var data = JSON.parse_string(f.get_as_text())
+		f.close()
+		if data is Dictionary:
+			settings = data
+	_apply_fullscreen()
+
+
+func _save_settings() -> void:
+	var f := FileAccess.open("user://settings.json", FileAccess.WRITE)
+	f.store_string(JSON.stringify(settings))
+	f.close()
