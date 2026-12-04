@@ -1,0 +1,30 @@
+; Engine configuration file.
+; Football Manager Ultimate - Phase 1 : Fondations
+
+config_version=5
+
+[application]
+
+config/name="Football Manager Ultimate"
+config/description="Jeu de management footballistique - PC & Android. Phase 1 : fondations (monde, joueurs, clubs, compétitions, simulation, sauvegardes)."
+config/version="0.1.0-phase1"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true

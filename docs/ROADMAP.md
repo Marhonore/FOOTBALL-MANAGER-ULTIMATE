@@ -1,0 +1,109 @@
+# ÉTAT DU PROJET — HONNÊTE ET DÉTAILLÉ
+
+Conformément au cahier des charges (règles absolues §2 : « indiquer clairement son état »), voici l'état réel de chaque fonctionnalité.
+
+**Suite de validation actuelle : 98 tests automatiques, tous verts.** Test d'endurance : 3 saisons complètes (42 semaines, 150 clubs) sans erreur.
+
+## PHASE 1 — FONDATIONS : ✅ TERMINÉE ET TESTÉE
+
+| Fonctionnalité | État | Détails |
+|---|---|---|
+| Architecture modulaire | ✅ Fait | 13 modules indépendants, interfaces explicites, état central sérialisable |
+| Base de données joueurs | ✅ Fait | 32 attributs /100 (physiques, techniques, mentaux, gardien), note générale pondérée par poste, potentiel, valeur, salaire, contrat, historique |
+| Base de données clubs | ✅ Fait | **Base européenne : 5 pays × (D1 20 + D2 10) = 150 clubs**, stades, finances, staff (11 rôles) |
+| Joueurs fictifs cohérents | ✅ Fait | Profils par poste, gardiens réellement différents, noms fictifs (JSON) |
+| Championnats | ✅ Fait | 5 pays (Angleterre, Espagne, Allemagne, Italie, France) × 2 divisions, calendrier aller-retour automatique |
+| Classements | ✅ Fait | Points, V/N/D, buts, différence — calculés depuis les résultats (testé) |
+| Montées / descentes | ✅ Fait | 2↔2 entre D1 et D2 à chaque fin de saison |
+| Simulation de match (cœur) | ✅ Fait | Minute par minute, occasions, xG, buts, passes, duels, tacles, arrêts, cartons, blessures, remplacements, notes |
+| Coché des exigences §24 | ✅ Fait | 43 tests automatiques, tous verts |
+| Sauvegardes | ✅ Fait | Multiples emplacements, auto, checksum SHA-256, écriture atomique, secours .bak, versionnement — **attention : les sauvegardes antérieures au monde européen ne sont plus compatibles, relancez une carrière** |
+| Carrière manager | ✅ Fait (base) | Nom, nationalité, âge, diplômes, expérience, difficulté (effets réels testés), club, objectif du board, confiance |
+| Interface | ✅ Fait (base) | Menu, création de carrière, hub : accueil / effectif / classement / calendrier / finances / staff, fiches joueurs, tous les boutons fonctionnels |
+| Finances | ✅ Fait (base) | Billetterie, droits TV, sponsors, salaires, trésorerie, historique d'écritures |
+| Développement des joueurs | ✅ Fait | Progression selon âge/temps de jeu/encadrement — jamais garantie, retraites, génération de jeunes annuelle |
+| Monde vivant (sportif) | ✅ Fait (base) | Tous les clubs jouent, évoluent, se développent sur des décennies (test d'endurance 3 saisons) |
+| Statistiques individuelles | ✅ Fait | Matchs, minutes, buts, passes dé., tirs, passes, duels, interceptions, tacles, arrêts, cartons, note — saison + carrière + historique par saison |
+| Statistiques collectives | ✅ Fait | Possession, tirs, cadrés, xG, passes, corners, fautes, distance parcourue |
+
+## BASE DE DONNÉES EUROPÉENNE : ✅ FAITE
+
+- 5 grands championnats : Angleterre, Espagne, Allemagne, Italie, France — chacun avec une D1 (20 clubs) et une D2 (10 clubs) : **10 ligues, 150 clubs, ~3 600 joueurs**.
+- Chaque club est identifié par sa **vraie ville** (London, Madrid, München, Milano, Paris…) avec un **nom de club original et fictif** (Thameside FC, Madrid Castizo, München Isar, Milano Naviglio, Paris Panthéon…).
+- **Politique de licence assumée** : la piste « vrais noms de clubs avec 1 caractère modifié » a été écartée — c'est un contournement délibéré de marques déposées, juridiquement risqué et sans valeur ajoutée. La pratique standard de l'industrie est retenue : villes réelles, noms de clubs et de joueurs inventés.
+- `data/clubs_europe.json` (liste des clubs) et `data/names.json` (noms, villes, préfixes de stades par pays) sont modifiables pour étendre la base — l'import JSON est prévu par l'architecture.
+
+## PHASE 2 — MANAGEMENT : ✅ TERMINÉE ET TESTÉE (77/77 tests)
+
+| Fonctionnalité | État | Détails |
+|---|---|---|
+| Éditeur tactique | ✅ Fait | 7 formations (4-3-3, 4-2-3-1, 4-4-2, 3-5-2, 3-4-3, 5-3-2, 4-1-4-1), mentalité / pressing / jeu direct (curseurs 0-100), bloc bas/moyen/haut — tous appliqués réellement par le moteur de match (testé) |
+| Onze manuel | ✅ Fait | Composition poste par poste avec validation : blessés, doublons et postes invalides remplacés automatiquement (testé) |
+| Plans tactiques | ✅ Fait | 3 emplacements sauvegardés, persistés dans les sauvegardes (testé) |
+| Mercato | ✅ Fait | Achats / ventes / agents libres, fenêtres (semaines 1-4 et 14-17), respect strict du budget de transfert et des demandes vendeur/joueur, plafond d'effectif (26), minimum vendeur (16), journal complet des transferts (testé) |
+| Prolongation / résiliation | ✅ Fait | Prolongation 1-5 ans avec salaire négocié, résiliation avec indemnité de 13 semaines de salaire (testé) |
+| Marché IA | ✅ Fait | Les clubs IA recrutent et vendent chaque semaine selon leurs besoins et budgets ; offres entrantes sur les joueurs listés (expirent sous ~3 semaines) (testé) |
+| Entraînements | ✅ Fait | 9 séances (équilibré, physique, technique, tactique, défensive, offensive, coups de pied arrêtés, récupération, cohésion) × 3 intensités — effets réels : attributs ciblés (jamais garantis, plafonnés au potentiel), fatigue, risque de blessure, moral, modulés par le niveau des entraîneurs (testé) |
+| IA tactique | ✅ Fait | Les clubs IA ajustent mentalité, pressing et formation occasionnellement |
+| Interface | ✅ Fait | 3 nouveaux écrans branchés sur les systèmes : Tactiques, Entraînement, Mercato (recherche, offre, prolongation, liste, résiliation, offres reçues, journal) |
+
+### Non implémenté en Phase 2 (indiqué honnêtement)
+
+- ❌ Prêts avec option d'achat, précontrats, clauses, primes, commissions d'agents — le marché couvre achats définitifs, ventes, agents libres, prolongations, résiliations.
+- ❌ Réseau de recrutement international avec recruteurs spécialisés.
+- ❌ Rôles et missions individuels par joueur (au-delà du poste dans la formation).
+- ❌ Consignes collectives supplémentaires (largeur, rythme, relance, couloirs, contre-attaque).
+- ❌ Réserve / jeunes en compétition, équipe féminine.
+- ❌ Licenciement / démission du manager (alertes board seulement).
+
+## PHASE 3 — SIMULATION AVANCÉE : ✅ TERMINÉE ET TESTÉE
+
+| Fonctionnalité | État | Détails |
+|---|---|---|
+| Moteur de match incrémental | ✅ Fait | `start()` → `advance(minute)` → `finalize()` : le même cœur sportif alimente la simulation instantanée, le match en direct et la vue 3D. Un match dirigé sans intervention produit exactement le même résultat que sa simulation (testé, exigence §14). |
+| Match en direct | ✅ Fait | Coup d'envoi, pause, vitesses x1/x3/x8, « passer à la fin » ; mentalité, pressing, jeu direct et bloc modifiables **à chaud** (impactent le reste du match uniquement — testé). |
+| Coupes nationales | ✅ Fait | 5 coupes (une par pays), 16 clubs chacune (les 12 meilleurs de D1 + 4 de D2 selon la réputation), tirage au sort à chaque tour, match unique, tirs au but en cas de nul, primes (2,5 M / 1 M) et trophées. |
+| Calendrier à 42 semaines | ✅ Fait | 38 journées de championnat + 4 semaines de coupe (semaines 8, 16, 24, 32, sans championnat) ; fin de saison quand championnats ET coupes sont terminés (testé). |
+| Temps forts | ✅ Fait | Le popup de résultat est filtré sur les temps forts (buts, cartons rouges, blessures, actions de votre club) avec bascule « chronologie complète » ; le journal du match en direct est filtré de la même façon. |
+| Reprise après fermeture | ✅ Fait | Un match en direct en attente dans une sauvegarde est relancé automatiquement au retour au hub (testé) — impossible de perdre ou de doubler la journée différée. |
+| Journée différée cohérente | ✅ Fait | Quand votre match est dirigé en direct, tous les autres matchs de la journée sont joués, la semaine n'avance qu'après validation de votre résultat (testé). |
+
+### Non implémenté en Phase 3 (indiqué honnêtement)
+
+- ❌ Phases de groupes, barrages, compétitions internationales, compétitions de jeunes.
+- ❌ Confrontations directes dans les critères de classement (aujourd'hui : points, différence, buts).
+- ❌ Remplacements et consignes individuelles par joueur pendant un match en direct.
+
+## PHASE 4 — MOTEUR 3D : 🟡 DÉMARRÉE (base fonctionnelle et testée)
+
+| Fonctionnalité | État | Détails |
+|---|---|---|
+| Vue 3D du match | ✅ Fait (base) | Terrain 3D (Godot 4), buts, 22 joueurs positionnés selon la formation réelle de chaque équipe, ballon, caméra TV, éclairage + environnement, HUD (score, minute, événement en cours). Accessible depuis l'écran de match en direct (bouton « Vue 3D »). |
+| Synchronisation moteur / vue | ✅ Fait | La vue 3D affiche l'état réel du MatchEngine minute par minute (score, possession du ballon, événements) — exigence §14 : la présentation ne peut pas produire un résultat différent de la simulation. |
+| Interface de match | ✅ Fait | Score, chronomètre, journal des temps forts, consignes à chaud. |
+
+### Simplifications assumées (progression prévue, exigence §2)
+
+- Les joueurs sont des capsules positionnées par poste avec un mouvement d'ambiance : **pas encore de déplacement individuel piloté par IA** (appels, marquages, pressing visibles à l'écran).
+- ❌ Pas d'animations (course, passe, tir, tacle, célébration), pas de public, bancs, arbitres, filets, panneau de score 3D.
+- ❌ Une seule caméra (TV) ; les caméras tactique, rapprochée et dynamique restent à construire.
+- ❌ Ballon physique indépendant (trajectoires, rebonds, collisions) : le ballon suit la possession calculée par le moteur.
+- ❌ Gardien avec IA dédiée visible en 3D.
+
+## PHASE 5 — CARRIÈRES AVANCÉES : ⬜ NON COMMENCÉE
+
+- ❌ Carrière président (achat/vente de club, investissements, nomination du manager).
+- ❌ Carrière joueur.
+- ❌ Équipes nationales et convocations.
+
+## PHASE 6 — FINALISATION : ⬜ NON COMMENCÉE
+
+- ✅ Export presets Windows et Android fournis (à compiler avec les export templates Godot 4.3).
+- ❌ Synchronisation PC/Android des sauvegardes (l'architecture JSON + versionnement la permet, la mécanique de conflit reste à écrire).
+- ❌ Réglages graphiques avancés (arriveront avec le moteur 3D).
+- ❌ Optimisation Android spécifique.
+
+## Calibration sportive constatée
+
+- ≈ 2,84 buts / match sur 675 matchs (monde à 150 clubs) — légèrement au-dessus de la référence (2,5-2,8), acceptable, à affiner lors de la Phase 6.
+- Saison complète : 42 semaines (10 championnats + 5 coupes) simulées en ≈ 60 s en headless (3 saisons en 186 s) avec tous les systèmes hebdomadaires actifs — compatible Android pour la simulation.

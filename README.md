@@ -2,7 +2,7 @@
 
 Jeu de management footballistique pour **PC (Windows) et Android**, construit avec **Godot 4.3**.
 
-**État actuel : PHASE 1 — FONDATIONS, terminée et testée.** Le jeu est jouable en carrière de manager : monde généré, championnats avec montées/descentes, simulation de matchs complète, statistiques, finances, développement des joueurs, sauvegardes vérifiées. Voir [docs/ROADMAP.md](docs/ROADMAP.md) pour l'état exact de chaque fonctionnalité du cahier des charges — aucune fonctionnalité n'est présentée comme terminée si elle ne l'est pas.
+**État actuel : PHASES 1 à 3 terminées, PHASE 4 démarrée (vue 3D de présentation).** Le jeu est jouable en carrière de manager : **monde européen de 150 clubs** (Angleterre, Espagne, Allemagne, Italie, France — D1 + D2), championnats avec montées/descentes, **5 coupes nationales**, tactiques, entraînements, mercato, simulation de matchs complète, **match en direct avec consignes à chaud et vue 3D**, statistiques, finances, développement des joueurs, sauvegardes vérifiées. Voir [docs/ROADMAP.md](docs/ROADMAP.md) pour l'état exact de chaque fonctionnalité du cahier des charges — aucune fonctionnalité n'est présentée comme terminée si elle ne l'est pas.
 
 ## Lancer le jeu
 
@@ -20,12 +20,12 @@ godot --path .
 
 ```bash
 godot --headless --import                     # première fois / après un pull
-godot --headless -s tests/run_validation.gd   # 43 tests de validation
+godot --headless -s tests/run_validation.gd   # 98 tests de validation
 godot --headless -s tests/soak_probe.gd       # endurance : 3 saisons complètes
 godot --headless -s tests/quality_probe.gd    # calibration sportive
 ```
 
-Résultat attendu : `RÉSULTAT : 43 réussis, 0 échoués` et `SOAK: OK`.
+Résultat attendu : `RÉSULTAT : 98 réussis, 0 échoués` et `SOAK: OK`.
 
 ## Exporter les versions Windows et Android
 
@@ -38,25 +38,33 @@ Modules indépendants, interfaces explicites, aucun autoload global :
 
 | Module (cahier des charges) | Implémentation |
 |---|---|
-| DatabaseManager | `src/generation/*` + `data/names.json` (import/export JSON) |
+| DatabaseManager | `src/generation/*` + `data/names.json`, `data/clubs_europe.json` (import/export JSON) |
 | PlayerManager | `src/managers/player_manager.gd`, `src/data/player.gd` |
 | ClubManager | `src/managers/board_manager.gd`, `src/managers/finance_manager.gd`, `src/data/club.gd` |
 | CompetitionManager | `src/managers/competition_manager.gd`, `src/data/league.gd` |
-| MatchEngine / MatchAI | `src/managers/match_engine.gd`, `src/managers/lineup_manager.gd` |
-| TransferManager | Phase 2 (non implémenté, voir ROADMAP) |
-| TrainingManager | Phase 2 (base : développement `development_manager.gd`) |
+| MatchEngine / MatchAI | `src/managers/match_engine.gd` (API incrémentale : start / advance / finalize), `src/managers/lineup_manager.gd` |
+| CupManager | `src/managers/cup_manager.gd` (5 coupes nationales, tirages, tirs au but) |
+| TransferManager | `src/managers/transfer_manager.gd` (fenêtres, budgets, IA, journal) |
+| TrainingManager | `src/managers/training_manager.gd` (+ `development_manager.gd`) |
+| TacticsManager | `src/managers/tactics_manager.gd` (formations, consignes, plans, onze manuel) |
 | CareerManager | `src/managers/career_manager.gd` |
 | SaveManager | `src/managers/save_manager.gd` |
-| UIManager | `src/ui/main.gd`, `scenes/main.tscn` |
+| UIManager | `src/ui/main.gd` (hub + écran de match en direct), `src/ui/match_3d.gd` (vue 3D), `scenes/main.tscn` |
 | MediaManager | Phase 4+ |
 | État central | `src/core/game_state.gd` (RNG déterministe sérialisé) |
 
 ### Choix techniques clés
 
-- **Un seul cœur sportif** : `MatchEngine` produit les résultats, événements, statistiques et xG. Les futurs moteurs 3D et de simulation rapide consommeront exactement le même objet résultat (exigence §14 : un match simulé = un match joué).
+- **Un seul cœur sportif** : `MatchEngine` produit les résultats, événements, statistiques et xG via son API incrémentale (`start` / `advance` / `finalize`). La simulation instantanée, le match en direct et la vue 3D consomment exactement le même état (exigence §14 : un match simulé = un match joué — testé).
 - **Déterminisme total** : tout l'aléa passe par `GameState.rng`, dont l'état est sauvegardé. Une même graine rejoue le même monde et les mêmes matchs.
 - **Sauvegardes fiables** : JSON versionné, checksum SHA-256 du contenu, écriture temporaire vérifiée puis renommage atomique, copie `.bak` de secours, restauration automatique si le fichier principal est corrompu.
 - **Tests** : chaque exigence testable de la section 24 du cahier des charges a son test dans `tests/run_validation.gd`.
+
+## Base de données européenne
+
+5 grands championnats (Angleterre, Espagne, Allemagne, Italie, France), chacun avec une D1 de 20 clubs et une D2 de 10 clubs : **10 ligues, 150 clubs, ~3 600 joueurs**, saisons de 42 semaines (38 journées + 4 tours de coupe).
+
+Les clubs portent leur **vraie ville** et un **nom original fictif** ; les joueurs sont entièrement fictifs. Nous avons volontairement écarté les vrais noms de clubs (même modifiés d'un caractère) pour ne pas contourner les marques déposées — c'est la pratique standard de l'industrie. `data/clubs_europe.json` et `data/names.json` sont extensibles.
 
 ## Guide d'utilisation
 
