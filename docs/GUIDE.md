@@ -1,4 +1,4 @@
-# GUIDE D'UTILISATION — FOOTBALL MANAGER ULTIMATE (Phase 1)
+# GUIDE D'UTILISATION — FOOTBALL MANAGER ULTIMATE (Phases 1 et 2)
 
 ## Menu principal
 
@@ -20,13 +20,17 @@ Barre supérieure : club, date, saison, confiance du board.
 - **Classement** : tableaux complets des 4 championnats.
 - **Calendrier** : vos 26 journées avec résultats.
 - **Finances** : trésorerie, budget transferts, masse salariale, stade, dernières écritures.
-- **Staff** : manager, DS, entraîneurs (leur niveau influence le développement des jeunes), médecin, kiné, analystes, recruteurs.
+- **Staff** : manager, DS, entraîneurs (leur niveau influence le développement des jeunes et la qualité des séances d'entraînement), médecin, kiné, analystes, recruteurs.
+- **Tactiques** : formation (7 disponibles), mentalité, pressing, jeu direct (curseurs 0-100), bloc défensif (bas / moyen / haut) — tout est réellement appliqué par le moteur de match. Composez votre onze poste par poste (les indisponibles sont remplacés automatiquement) et sauvegardez jusqu'à 3 plans tactiques.
+- **Entraînement** : séance hebdomadaire (équilibrée, physique, technique, tactique, défensive, offensive, coups de pied arrêtés, récupération, cohésion) et intensité (légère / normale / intense). Effets réels chaque semaine : attributs ciblés (jamais garantis), fatigue, risque de blessure, moral.
+- **Mercato** : état de la fenêtre (semaines 1-4 et 14-17, agents libres toute l'année), budget, recherche de joueurs avec filtre par poste, offre avec indemnité et salaire (respect strict du budget et des demandes), prolongations, mise sur la liste de transfert, résiliation (indemnité = 13 semaines de salaire), offres reçues à accepter/refuser, journal des transferts du monde.
 
 Bouton **Simuler la journée** : joue une journée entière dans les 4 championnats (tous les clubs évoluent même si vous ne les regardez pas), met à jour classements, statistiques, finances, blessures et sauvegarde automatiquement. Le détail de votre match s'affiche (chronologie, stats, xG, meilleures notes).
 
 ## Règles du sport simulé
 
-- Compos automatiques : 11 titulaires + 7 banc, un seul gardien, blessés et suspendus non sélectionnables, 3 remplacements (minutes 60/68/76 ou sur blessure).
+- Compos : votre onze manuel si vous en définissez un (sinon automatique), 11 titulaires + 7 banc, un seul gardien, blessés et suspendus non sélectionnables, 3 remplacements (minutes 60/68/76 ou sur blessure).
+- Les consignes tactiques influencent réellement le match : mentalité (attaque/défense), pressing (interceptions, tacles, fautes, fatigue), jeu direct (occasions, passes), bloc (qualité des occasions).
 - Cartons : 3 suspensions automatiques (cumul 5, 8, 11 jaunes), rouge = 2 matchs.
 - Fin de saison : champion, meilleur buteur, montées/descentes (2↔2), progression/déclin des joueurs (dépend de l'âge, du temps de jeu et des entraîneurs — jamais garantie), retraites, arrivée de jeunes formés, reconduction ou expiration des contrats, nouveaux calendriers.
 - Une carrière peut durer des décennies : les générations se renouvellent.

@@ -125,6 +125,7 @@ static func finish_season(gs: GameState) -> void:
 		league.init_table()
 		build_fixtures(gs, league)
 	FinanceManager.season_reset(gs)
+	gs.incoming_offers = []
 	gs.season += 1
 	gs.week = 1
 	gs.add_news("Nouvelle saison %s : les calendriers sont tirés." % gs.season_label())

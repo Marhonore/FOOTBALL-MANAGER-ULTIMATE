@@ -358,6 +358,9 @@ func _show_hub() -> void:
 		_nav_button(nav, "Calendrier", func(): show_panel.call("calendrier", _build_calendar_panel))
 		_nav_button(nav, "Finances", func(): show_panel.call("finances", _build_finance_panel))
 		_nav_button(nav, "Staff", func(): show_panel.call("staff", _build_staff_panel))
+		_nav_button(nav, "Tactiques", func(): show_panel.call("tactiques", _build_tactics_panel))
+		_nav_button(nav, "Entraînement", func(): show_panel.call("entrainement", _build_training_panel))
+		_nav_button(nav, "Mercato", func(): show_panel.call("mercato", _build_transfer_panel))
 		panels.clear()
 
 		var bottom := HBoxContainer.new()
@@ -628,6 +631,359 @@ func _label(text: String) -> Label:
 	l.text = text
 	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	return l
+
+
+# ------------------------------------------------- TACTIQUES
+
+func _build_tactics_panel(parent: Control) -> void:
+	var club := gs.manager_club()
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 8)
+	parent.add_child(box)
+	box.add_child(_header("Tactiques \u2014 %s" % club.name))
+
+	var t := TacticsManager.get_tactics(club)
+	var formation := OptionButton.new()
+	for fname in TacticsManager.FORMATIONS:
+		formation.add_item(str(fname))
+	formation.select(TacticsManager.FORMATIONS.keys().find(str(t["formation"])))
+	box.add_child(_row("Formation", formation))
+
+	var sliders := {}
+	var slider_labels := {"mentality": "Mentalité (0 défensif \u2014 100 offensif)", "pressing": "Pressing", "directness": "Jeu direct"}
+	for key in ["mentality", "pressing", "directness"]:
+		var s := HSlider.new()
+		s.min_value = 0
+		s.max_value = 100
+		s.value = int(t[key])
+		s.custom_minimum_size = Vector2(300, 20)
+		var value_label := _label(str(int(t[key])))
+		s.value_changed.connect(func(v: float): value_label.text = str(int(v)))
+		var h := _row(str(slider_labels[key]), s)
+		h.add_child(value_label)
+		box.add_child(h)
+		sliders[key] = s
+
+	var line := OptionButton.new()
+	for bloc in TacticsManager.BLOCKS:
+		line.add_item(bloc.capitalize())
+	line.select(TacticsManager.BLOCKS.find(str(t["line"])))
+	box.add_child(_row("Bloc défensif", line))
+
+	box.add_child(_header("Onze de départ"))
+	var slots: Array = TacticsManager.slots_for(club)
+	var custom: Array = club.custom_lineup if club.custom_lineup.size() == slots.size() else []
+	var auto := LineupManager.pick_lineup(gs, club)
+	var picks: Array = custom if not custom.is_empty() else auto["xi"]
+	var pickers: Array = []
+	for i in slots.size():
+		var slot := str(slots[i])
+		var ob := OptionButton.new()
+		var candidates: Array = []
+		for pid in club.squad:
+			var p: Player = gs.players.get(str(pid))
+			if p != null and not p.retired and p.is_available():
+				candidates.append(p)
+		candidates.sort_custom(func(a, b): return LineupManager.effective_rating(gs, a, slot) > LineupManager.effective_rating(gs, b, slot))
+		var selected := 0
+		for j in candidates.size():
+			var p: Player = candidates[j]
+			ob.add_item("%s (%s, %d)" % [p.full_name(), p.main_position, p.overall()])
+			ob.set_item_metadata(j, p.id)
+			if str(picks[i]) == str(p.id):
+				selected = j
+		ob.select(selected)
+		box.add_child(_row("%d. %s" % [i + 1, slot], ob))
+		pickers.append({"ob": ob})
+
+	var buttons := HBoxContainer.new()
+	box.add_child(buttons)
+	var apply_btn := Button.new()
+	apply_btn.text = "Appliquer"
+	apply_btn.add_theme_color_override("font_color", COLOR_ACCENT)
+	buttons.add_child(apply_btn)
+	var auto_btn := Button.new()
+	auto_btn.text = "Onze automatique"
+	buttons.add_child(auto_btn)
+
+	box.add_child(_header("Plans tactiques sauvegardés"))
+	var preset_row := HBoxContainer.new()
+	box.add_child(preset_row)
+	for slot in TacticsManager.MAX_PRESETS:
+		var save_b := Button.new()
+		save_b.text = "Sauver %d" % (slot + 1)
+		save_b.pressed.connect(func():
+			var res := TacticsManager.save_preset(club, slot)
+			_toast("Plan %d : %s" % [slot + 1, "sauvegardé" if res["ok"] else str(res["error"])]))
+		preset_row.add_child(save_b)
+		var load_b := Button.new()
+		load_b.text = "Charger %d" % (slot + 1)
+		load_b.pressed.connect(func():
+			var res := TacticsManager.load_preset(club, slot)
+			_toast("Plan %d : %s" % [slot + 1, "chargé" if res["ok"] else str(res["error"])])
+			_show_hub())
+		preset_row.add_child(load_b)
+
+	apply_btn.pressed.connect(func():
+		var custom_ids: Array = []
+		for picker in pickers:
+			var ob: OptionButton = picker["ob"]
+			var meta = ob.get_selected_metadata()
+			custom_ids.append(str(meta) if meta != null else "")
+		club.custom_lineup = TacticsManager.validate_custom_lineup(gs, club, custom_ids)
+		var bloc_text := str(line.get_item_text(line.selected)).to_lower()
+		var res := TacticsManager.set_tactics(club, {
+			"formation": str(formation.get_item_text(formation.selected)),
+			"mentality": int(sliders["mentality"].value),
+			"pressing": int(sliders["pressing"].value),
+			"directness": int(sliders["directness"].value),
+			"line": bloc_text,
+		})
+		_toast("Tactique : %s" % ("appliquée" if res["ok"] else str(res["error"])))
+		_show_hub())
+	auto_btn.pressed.connect(func():
+		TacticsManager.clear_custom_lineup(club)
+		_toast("Onze automatique rétabli.")
+		_show_hub())
+
+
+# ------------------------------------------------- ENTRAINEMENT
+
+func _build_training_panel(parent: Control) -> void:
+	var club := gs.manager_club()
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 8)
+	parent.add_child(box)
+	box.add_child(_header("Entraînement \u2014 %s" % club.name))
+	var t := TrainingManager.get_training(club)
+
+	var focus := OptionButton.new()
+	focus.add_item("Équilibré")
+	for key in TrainingManager.FOCUSES:
+		focus.add_item(key.capitalize())
+	focus.select(TrainingManager.FOCUSES.keys().find(str(t["focus"])) + 1 if TrainingManager.FOCUSES.has(str(t["focus"])) else 0)
+	box.add_child(_row("Séance de la semaine", focus))
+
+	var intensity := OptionButton.new()
+	for key in TrainingManager.INTENSITIES:
+		intensity.add_item(key.capitalize())
+	intensity.select(TrainingManager.INTENSITIES.keys().find(str(t["intensity"])))
+	box.add_child(_row("Intensité", intensity))
+
+	var apply_btn := Button.new()
+	apply_btn.text = "Appliquer"
+	apply_btn.add_theme_color_override("font_color", COLOR_ACCENT)
+	box.add_child(apply_btn)
+	apply_btn.pressed.connect(func():
+		var focus_key := "equilibre"
+		if focus.selected > 0:
+			focus_key = str(TrainingManager.FOCUSES.keys()[focus.selected - 1])
+		var intensity_key := str(TrainingManager.INTENSITIES.keys()[intensity.selected])
+		var res := TrainingManager.set_training(club, {"focus": focus_key, "intensity": intensity_key})
+		_toast("Entraînement : %s" % ("programmé" if res["ok"] else str(res["error"])))
+		_show_hub())
+
+	box.add_child(_header("Encadrement"))
+	box.add_child(_label("Niveau moyen des entraîneurs : %d / 100" % int(TrainingManager.coach_average(gs, club))))
+	box.add_child(_label("Effets hebdomadaires : gains d'attributs possibles (jamais garantis), fatigue selon intensité, risque de blessure accru en intensité élevée."))
+	box.add_child(_label("Récupération fait baisser la fatigue ; cohésion améliore le moral."))
+
+
+# ------------------------------------------------- MERCATO
+
+func _build_transfer_panel(parent: Control) -> void:
+	var club := gs.manager_club()
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 8)
+	parent.add_child(box)
+	box.add_child(_header("Mercato \u2014 %s" % club.name))
+	box.add_child(_label("%s | Budget transferts : %s | Trésorerie : %s" % [
+		TransferManager.window_label(gs),
+		FinanceManager.money_label(club.transfer_budget),
+		FinanceManager.money_label(club.treasury)]))
+
+	box.add_child(_header("Offres reçues"))
+	if gs.incoming_offers.is_empty():
+		box.add_child(_label("Aucune offre en attente."))
+	for i in gs.incoming_offers.size():
+		var offer: Dictionary = gs.incoming_offers[i]
+		var h := HBoxContainer.new()
+		box.add_child(h)
+		h.add_child(_label("%s propose %s pour %s (salaire proposé %s) \u2014 expire semaine %d" % [
+			str(offer["from"]), FinanceManager.money_label(int(offer["fee"])),
+			str(offer["player_name"]), FinanceManager.money_label(int(offer["wage"])),
+			int(offer["expires_week"])]))
+		var accept_btn := Button.new()
+		accept_btn.text = "Accepter"
+		var accept_idx := i
+		accept_btn.pressed.connect(func():
+			var res := TransferManager.accept_offer(gs, accept_idx)
+			_toast("Offre : %s" % ("transfert réalisé" if res["ok"] else str(res["error"])))
+			_show_hub())
+		h.add_child(accept_btn)
+		var reject_btn := Button.new()
+		reject_btn.text = "Refuser"
+		var reject_idx := i
+		reject_btn.pressed.connect(func():
+			TransferManager.reject_offer(gs, reject_idx)
+			_show_hub())
+		h.add_child(reject_btn)
+
+	box.add_child(_header("Chercher un joueur"))
+	var pos_filter := OptionButton.new()
+	pos_filter.add_item("Tous postes")
+	for pos in Attributes.POSITIONS:
+		pos_filter.add_item(pos)
+	box.add_child(_row("Filtre poste", pos_filter))
+	var tree := Tree.new()
+	tree.columns = 6
+	tree.custom_minimum_size = Vector2(860, 260)
+	tree.root_hidden = true
+	box.add_child(tree)
+	var fill_market := func():
+		tree.clear()
+		var head := tree.create_item()
+		for col in ["Nom", "Poste", "Club", "Note", "Âge", "Valeur"]:
+			head.set_text(["Nom", "Poste", "Club", "Note", "Âge", "Valeur"].find(col), col)
+		var pool: Array = []
+		for pid in gs.players:
+			var p: Player = gs.players[pid]
+			if p.retired or str(p.club_id) == club.id:
+				continue
+			if pos_filter.selected > 0 and p.main_position != str(Attributes.POSITIONS[pos_filter.selected - 1]):
+				continue
+			pool.append(p)
+		pool.sort_custom(func(a, b): return a.overall() > b.overall())
+		for j in mini(pool.size(), 40):
+			var p: Player = pool[j]
+			var item := tree.create_item(head)
+			var club_name := "Agents libres" if str(p.club_id) == "" else str(gs.clubs.get(p.club_id, Club.new()).name)
+			item.set_text(0, p.full_name())
+			item.set_text(1, p.main_position)
+			item.set_text(2, club_name)
+			item.set_text(3, str(p.overall()))
+			item.set_text(4, str(p.age(gs.season)))
+			item.set_text(5, FinanceManager.money_label(p.value))
+			item.set_metadata(0, p.id)
+	fill_market.call()
+	pos_filter.item_selected.connect(func(_idx: int): fill_market.call())
+	tree.item_activated.connect(func():
+		var selected := tree.get_selected()
+		if selected != null:
+			_offer_dialog(str(selected.get_metadata(0))))
+	box.add_child(_label("Double-cliquez sur un joueur pour faire une offre."))
+
+	box.add_child(_header("Mon effectif \u2014 vente, prolongation, résiliation"))
+	var my_tree := Tree.new()
+	my_tree.columns = 4
+	my_tree.custom_minimum_size = Vector2(860, 200)
+	my_tree.root_hidden = true
+	box.add_child(my_tree)
+	var head2 := my_tree.create_item()
+	for col in ["Nom", "Note", "Contrat", "Listé"]:
+		head2.set_text(["Nom", "Note", "Contrat", "Listé"].find(col), col)
+	for p in PlayerManager.sorted_squad(gs, club, "overall"):
+		var item := my_tree.create_item(head2)
+		item.set_text(0, p.full_name())
+		item.set_text(1, str(p.overall()))
+		item.set_text(2, "jusqu'en %d" % p.contract_end)
+		item.set_text(3, "Oui" if club.transfer_list.has(p.id) else "Non")
+		item.set_metadata(0, p.id)
+	var actions := HBoxContainer.new()
+	box.add_child(actions)
+	var renew_btn := Button.new()
+	renew_btn.text = "Prolonger (+2 ans, +10 %)"
+	actions.add_child(renew_btn)
+	var list_btn := Button.new()
+	list_btn.text = "Lister / retirer de la liste"
+	actions.add_child(list_btn)
+	var release_btn := Button.new()
+	release_btn.text = "Résilier"
+	actions.add_child(release_btn)
+	renew_btn.pressed.connect(func():
+		var sel := my_tree.get_selected()
+		if sel == null:
+			_toast("Sélectionnez un joueur.")
+			return
+		var p: Player = gs.players.get(str(sel.get_metadata(0)))
+		if p != null:
+			var res := TransferManager.renew_contract(gs, p, 2, int(p.wage * 1.1))
+			_toast("Prolongation : %s" % ("signée" if res["ok"] else str(res["error"])))
+		_show_hub())
+	list_btn.pressed.connect(func():
+		var sel := my_tree.get_selected()
+		if sel == null:
+			_toast("Sélectionnez un joueur.")
+			return
+		var p: Player = gs.players.get(str(sel.get_metadata(0)))
+		if p != null:
+			var listed := TransferManager.toggle_transfer_list(gs, p)
+			_toast("%s : %s" % [p.full_name(), "listé au transfert" if listed else "retiré de la liste"])
+		_show_hub())
+	release_btn.pressed.connect(func():
+		var sel := my_tree.get_selected()
+		if sel == null:
+			_toast("Sélectionnez un joueur.")
+			return
+		var p: Player = gs.players.get(str(sel.get_metadata(0)))
+		if p != null:
+			var res := TransferManager.release_player(gs, p)
+			var msg := str(res["error"]) if not res["ok"] else "effective (indemnité %s)" % FinanceManager.money_label(int(res["cost"]))
+			_toast("Résiliation : %s" % msg)
+		_show_hub())
+
+	box.add_child(_header("Derniers transferts du monde"))
+	var log_start := maxi(0, gs.transfers.size() - 10)
+	for i in range(gs.transfers.size() - 1, log_start - 1, -1):
+		var tr: Dictionary = gs.transfers[i]
+		box.add_child(_label("S%d \u2014 %s vers %s : %s (%s)" % [
+			int(tr["season"]), str(tr["from"]), str(tr["to"]), str(tr["player_name"]),
+			FinanceManager.money_label(int(tr["fee"]))]))
+	if gs.transfers.is_empty():
+		box.add_child(_label("Aucun transfert réalisé pour l'instant."))
+
+
+func _offer_dialog(pid: String) -> void:
+	var p: Player = gs.players.get(pid)
+	if p == null:
+		return
+	var club := gs.manager_club()
+	var dialog := AcceptDialog.new()
+	dialog.title = "Offre pour %s" % p.full_name()
+	dialog.min_size = Vector2i(560, 340)
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 8)
+	dialog.add_child(box)
+	var is_free := str(p.club_id) == ""
+	box.add_child(_label("%s \u2014 %s \u2014 Note %d \u2014 Valeur %s \u2014 Salaire actuel %s/sem." % [
+		p.full_name(), p.main_position, p.overall(),
+		FinanceManager.money_label(p.value), FinanceManager.money_label(p.wage)]))
+	var ask := TransferManager.ask_price(p, gs.season) if not is_free else 0
+	box.add_child(_label("Demande du club : %s | Budget disponible : %s" % [
+		FinanceManager.money_label(ask), FinanceManager.money_label(club.transfer_budget)]))
+	var fee := SpinBox.new()
+	fee.min_value = 0
+	fee.max_value = 200000000
+	fee.step = 50000
+	fee.value = ask
+	box.add_child(_row("Indemnité de transfert", fee))
+	var wage := SpinBox.new()
+	wage.min_value = 0
+	wage.max_value = 5000000
+	wage.step = 500
+	wage.value = TransferManager.wage_ask(gs, p, club) if not is_free else int(p.wage * 1.1)
+	box.add_child(_row("Salaire hebdomadaire proposé", wage))
+	var send := Button.new()
+	send.text = "Envoyer l'offre"
+	send.add_theme_color_override("font_color", COLOR_ACCENT)
+	box.add_child(send)
+	send.pressed.connect(func():
+		var res := TransferManager.make_offer(gs, club, p, int(fee.value), int(wage.value))
+		_toast("Offre : %s" % ("acceptée, transfert réalisé" if res["ok"] else str(res["error"])))
+		dialog.queue_free()
+		_show_hub())
+	add_child(dialog)
+	dialog.popup_centered()
 
 
 func _next_fixture(league: League, club: Club) -> Dictionary:

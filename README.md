@@ -43,8 +43,9 @@ Modules indépendants, interfaces explicites, aucun autoload global :
 | ClubManager | `src/managers/board_manager.gd`, `src/managers/finance_manager.gd`, `src/data/club.gd` |
 | CompetitionManager | `src/managers/competition_manager.gd`, `src/data/league.gd` |
 | MatchEngine / MatchAI | `src/managers/match_engine.gd`, `src/managers/lineup_manager.gd` |
-| TransferManager | Phase 2 (non implémenté, voir ROADMAP) |
-| TrainingManager | Phase 2 (base : développement `development_manager.gd`) |
+| TransferManager | `src/managers/transfer_manager.gd` (fenêtres, budgets, IA, journal) |
+| TrainingManager | `src/managers/training_manager.gd` (+ `development_manager.gd`) |
+| TacticsManager | `src/managers/tactics_manager.gd` (formations, consignes, plans, onze manuel) |
 | CareerManager | `src/managers/career_manager.gd` |
 | SaveManager | `src/managers/save_manager.gd` |
 | UIManager | `src/ui/main.gd`, `scenes/main.tscn` |

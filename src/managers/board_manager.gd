@@ -35,6 +35,9 @@ static func objective_text(gs: GameState) -> String:
 static func weekly_review(gs: GameState) -> void:
 	FinanceManager.weekly_broadcast(gs)
 	PlayerManager.weekly_recovery(gs)
+	TrainingManager.apply_weekly(gs)
+	TransferManager.process_weekly(gs)
+	TacticsManager.ai_tweaks(gs)
 	var club := gs.manager_club()
 	if club == null:
 		return

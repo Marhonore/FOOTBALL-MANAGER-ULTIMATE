@@ -69,23 +69,35 @@ static func simulate(gs: GameState, home: Club, away: Club, comp_label: String) 
 
 
 static func _build_team(gs: GameState, club: Club, lineup: Dictionary) -> Dictionary:
+	var formation_slots: Array = lineup.get("slots", LineupManager.FORMATION)
 	var slots := {}
 	var players := {}
 	var idx := 0
 	for pid in lineup["xi"]:
-		slots[str(pid)] = LineupManager.FORMATION[idx]
+		slots[str(pid)] = str(formation_slots[idx]) if idx < formation_slots.size() else "MOC"
 		idx += 1
 	for pid in lineup["bench"]:
 		players[str(pid)] = _player_state(gs, gs.players[str(pid)], "Banc", false)
 	for pid in lineup["xi"]:
 		players[str(pid)] = _player_state(gs, gs.players[str(pid)], slots[str(pid)], true)
 	var lines := _compute_lines(lineup["xi"], slots, players)
+	_apply_tactics(lines, TacticsManager.get_tactics(club))
 	return {
 		"club": club, "club_id": club.id, "xi_ids": lineup["xi"].duplicate(),
 		"bench_ids": lineup["bench"].duplicate(), "slots": slots, "players": players,
-		"lines": lines, "goals": 0, "subs_used": 0, "possession_minutes": 0,
+		"lines": lines, "tactics": TacticsManager.get_tactics(club),
+		"goals": 0, "subs_used": 0, "possession_minutes": 0,
 		"stats": _new_team_stats(),
 	}
+
+
+## Les consignes collectives modifient réellement les lignes et probabilités :
+## mentalité (attaque contre défense), pressing (interceptions, tacles, fautes,
+## fatigue), jeu direct (occasions et nombre de passes).
+static func _apply_tactics(lines: Dictionary, t: Dictionary) -> void:
+	var mentality := float(t.get("mentality", 50))
+	lines["attack"] = lines["attack"] * (0.92 + mentality / 625.0)
+	lines["defense"] = lines["defense"] * (1.08 - mentality / 625.0)
 
 
 static func _player_state(gs: GameState, p: Player, slot: String, on_pitch: bool) -> Dictionary:
@@ -194,11 +206,24 @@ static func _simulate_minute(gs: GameState, team: Dictionary, opp: Dictionary, e
 	_maybe_injury(gs, team, events, minute)
 
 
+static func _team_pressing(team: Dictionary) -> float:
+	return float(team.get("tactics", {}).get("pressing", 50))
+
+
+static func _team_directness(team: Dictionary) -> float:
+	return float(team.get("tactics", {}).get("directness", 50))
+
+
+static func _team_line(team: Dictionary) -> String:
+	return str(team.get("tactics", {}).get("line", "moyen"))
+
+
 static func _simulate_attack_minute(gs: GameState, team: Dictionary, opp: Dictionary, events: Array, minute: int) -> void:
 	var lines: Dictionary = team["lines"]
 	var opp_lines: Dictionary = opp["lines"]
 	var ratio: float = float(lines["attack"]) / max(float(opp_lines["defense"]), 1.0)
-	var chance_prob := clampf(0.24 * ratio, 0.06, 0.5)
+	var directness := _team_directness(team)
+	var chance_prob := clampf(0.24 * ratio * (1.0 + (directness - 50.0) / 1000.0), 0.06, 0.5)
 	if gs.rng.randf() >= chance_prob:
 		_simulate_passes(gs, team)
 		return
@@ -208,6 +233,16 @@ static func _simulate_attack_minute(gs: GameState, team: Dictionary, opp: Dictio
 		return
 	var shooter_player: Player = shooter["player"]
 	var quality := gs.rng.randf_range(0.02, 0.26)
+	match _team_line(team):
+		"haut":
+			quality *= 1.05
+		"bas":
+			quality *= 0.95
+	match _team_line(opp):
+		"haut":
+			quality *= 1.08
+		"bas":
+			quality *= 0.92
 	var finish := clampf(float(shooter_player.attributes.get("finition", 50)) / 70.0, 0.5, 1.6)
 	var gk_skill := clampf(float(opp["lines"]["gk"]) / 70.0, 0.5, 1.6)
 	var p_goal := clampf(quality * finish / gk_skill, 0.01, 0.7)
@@ -283,6 +318,8 @@ static func _find_gk(team: Dictionary) -> Dictionary:
 
 static func _simulate_passes(gs: GameState, team: Dictionary) -> void:
 	var n := gs.rng.randi_range(3, 7)
+	if _team_directness(team) > 50:
+		n = maxi(2, int(round(float(n) * (1.0 - (_team_directness(team) - 50.0) / 250.0))))
 	var passer := _weighted_pick(gs, team, PASS_WEIGHTS)
 	if passer.is_empty():
 		return
@@ -299,7 +336,8 @@ static func _simulate_passes(gs: GameState, team: Dictionary) -> void:
 
 static func _simulate_defensive_minute(gs: GameState, team: Dictionary, events: Array, minute: int) -> void:
 	var tstats: Dictionary = team["stats"]
-	if gs.rng.randf() < 0.24:
+	var pressing := _team_pressing(team)
+	if gs.rng.randf() < 0.24 * (1.0 + (pressing - 50.0) / 2500.0):
 		var defender := _weighted_pick(gs, team, DEFENSIVE_WEIGHTS)
 		if not defender.is_empty():
 			tstats["fouls"] = int(tstats["fouls"]) + 1
@@ -308,12 +346,12 @@ static func _simulate_defensive_minute(gs: GameState, team: Dictionary, events: 
 				_give_card(team, defender, events, minute, true)
 			elif roll < 0.125:
 				_give_card(team, defender, events, minute, false)
-	if gs.rng.randf() < 0.30:
+	if gs.rng.randf() < 0.30 * (1.0 + (pressing - 50.0) / 1000.0):
 		var interceptor := _weighted_pick(gs, team, DEFENSIVE_WEIGHTS)
 		if not interceptor.is_empty():
 			var i_stats: Dictionary = interceptor["stats"]
 			i_stats["interceptions"] = int(i_stats["interceptions"]) + 1
-	if gs.rng.randf() < 0.25:
+	if gs.rng.randf() < 0.25 * (1.0 + (pressing - 50.0) / 1250.0):
 		var tackler := _weighted_pick(gs, team, DEFENSIVE_WEIGHTS)
 		if not tackler.is_empty():
 			var t_stats: Dictionary = tackler["stats"]
@@ -430,7 +468,7 @@ static func _advance_minutes(team: Dictionary) -> void:
 		ps["minutes"] = int(ps["minutes"]) + 1
 		var p: Player = ps["player"]
 		var endurance := float(p.attributes.get("endurance", 50))
-		var rate := 0.30 * (1.35 - endurance / 150.0)
+		var rate := 0.30 * (1.35 - endurance / 150.0) * (1.0 + _team_pressing(team) / 200.0)
 		p.fatigue = clampi(p.fatigue + int(round(rate)), 0, 99)
 		var run_rate := 0.115 if str(ps["slot"]) in ["AG", "AD", "BU", "DG", "DR", "MC"] else 0.105
 		ps["stats"]["distance"] = float(ps["stats"]["distance"]) + run_rate

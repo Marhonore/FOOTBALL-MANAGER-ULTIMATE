@@ -4,6 +4,8 @@ extends RefCounted
 ## Sélection automatique du onze de départ et du banc.
 ## Règles strictes : 11 titulaires, exactement 1 gardien, pas de joueur
 ## blessé ni suspendu, pas de doublon.
+## La formation vient des tactiques du club ; si un onze manuel valide a été
+## défini (club.custom_lineup), il est respecté et les trous sont comblés.
 
 const FORMATION := [
 	"G", "DG", "DC", "DC", "DR", "MDC", "MC", "MC", "AG", "BU", "AD",
@@ -21,22 +23,32 @@ static func pick_lineup(gs: GameState, club: Club) -> Dictionary:
 	available.sort_custom(func(a, b):
 		return effective_rating(gs, a, a.main_position) > effective_rating(gs, b, b.main_position))
 
+	var formation_slots: Array = TacticsManager.slots_for(club)
 	var xi: Array = []
 	var bench: Array = []
 	var used := {}
-	for slot in FORMATION:
-		var best: Player = null
-		var best_score := -1.0
-		for p in available:
-			if used.has(p.id):
-				continue
-			var score := effective_rating(gs, p, slot)
-			if score > best_score:
-				best_score = score
-				best = p
-		if best != null:
-			used[best.id] = true
-			xi.append(best.id)
+	var custom: Array = club.custom_lineup if club.custom_lineup.size() == formation_slots.size() else []
+	for i in formation_slots.size():
+		var slot: String = str(formation_slots[i])
+		var chosen: Player = null
+		if not custom.is_empty():
+			var pid := str(custom[i])
+			for p in available:
+				if str(p.id) == pid and not used.has(pid):
+					chosen = p
+					break
+		if chosen == null:
+			var best_score := -1.0
+			for p in available:
+				if used.has(p.id):
+					continue
+				var score := effective_rating(gs, p, slot)
+				if score > best_score:
+					best_score = score
+					chosen = p
+		if chosen != null:
+			used[chosen.id] = true
+			xi.append(chosen.id)
 	for slot in BENCH_SLOTS:
 		var best: Player = null
 		var best_score := -1.0
@@ -50,7 +62,7 @@ static func pick_lineup(gs: GameState, club: Club) -> Dictionary:
 		if best != null:
 			used[best.id] = true
 			bench.append(best.id)
-	return {"xi": xi, "bench": bench}
+	return {"xi": xi, "bench": bench, "slots": formation_slots.duplicate()}
 
 
 static func effective_rating(gs: GameState, p: Player, slot: String) -> float:

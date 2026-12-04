@@ -24,6 +24,11 @@ var form: Array = []
 var board_confidence := 60
 var expectation := 8
 var trophies: Array = []
+var tactics := {}
+var custom_lineup: Array = []
+var tactic_presets := {}
+var training := {}
+var transfer_list: Array = []
 
 
 func to_dict() -> Dictionary:
@@ -38,6 +43,11 @@ func to_dict() -> Dictionary:
 		"finance_history": finance_history.duplicate(), "form": form.duplicate(),
 		"board_confidence": board_confidence, "expectation": expectation,
 		"trophies": trophies.duplicate(),
+		"tactics": tactics.duplicate(),
+		"custom_lineup": custom_lineup.duplicate(),
+		"tactic_presets": tactic_presets.duplicate(),
+		"training": training.duplicate(),
+		"transfer_list": transfer_list.duplicate(),
 	}
 
 
@@ -64,4 +74,9 @@ static func from_dict(d: Dictionary) -> Club:
 	c.board_confidence = int(d.get("board_confidence", 60))
 	c.expectation = int(d.get("expectation", 8))
 	c.trophies = d.get("trophies", []).duplicate()
+	c.tactics = d.get("tactics", {}).duplicate()
+	c.custom_lineup = d.get("custom_lineup", []).duplicate()
+	c.tactic_presets = d.get("tactic_presets", {}).duplicate()
+	c.training = d.get("training", {}).duplicate()
+	c.transfer_list = d.get("transfer_list", []).duplicate()
 	return c

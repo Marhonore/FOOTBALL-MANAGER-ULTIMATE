@@ -20,6 +20,8 @@ var season := START_SEASON
 var week := 1
 var id_counters := {}
 var season_finished := false
+var transfers: Array = []
+var incoming_offers: Array = []
 
 
 func new_id(prefix: String) -> String:
@@ -119,6 +121,8 @@ func to_dict() -> Dictionary:
 		"week": week,
 		"id_counters": id_counters,
 		"season_finished": season_finished,
+		"transfers": transfers.duplicate(),
+		"incoming_offers": incoming_offers.duplicate(),
 	}
 
 
@@ -147,4 +151,6 @@ static func from_dict(d: Dictionary) -> GameState:
 	gs.week = int(d.get("week", 1))
 	gs.id_counters = d.get("id_counters", {}).duplicate()
 	gs.season_finished = bool(d.get("season_finished", false))
+	gs.transfers = d.get("transfers", []).duplicate()
+	gs.incoming_offers = d.get("incoming_offers", []).duplicate()
 	return gs

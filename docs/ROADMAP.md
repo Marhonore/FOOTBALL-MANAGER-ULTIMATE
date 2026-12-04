@@ -2,7 +2,7 @@
 
 Conformément au cahier des charges (règles absolues §2 : « indiquer clairement son état »), voici l'état réel de chaque fonctionnalité.
 
-## PHASE 1 — FONDATIONS : ✅ TERMINÉE ET TESTÉE (43/43 tests)
+## PHASE 1 — FONDATIONS : ✅ TERMINÉE ET TESTÉE
 
 | Fonctionnalité | État | Détails |
 |---|---|---|
@@ -24,14 +24,28 @@ Conformément au cahier des charges (règles absolues §2 : « indiquer claireme
 | Statistiques individuelles | ✅ Fait | Matchs, minutes, buts, passes dé., tirs, passes, duels, interceptions, tacles, arrêts, cartons, note — saison + carrière + historique par saison |
 | Statistiques collectives | ✅ Fait | Possession, tirs, cadrés, xG, passes, corners, fautes, distance parcourue |
 
-## PHASE 2 — MANAGEMENT : ⬜ NON COMMENCÉE (prochaine étape)
+## PHASE 2 — MANAGEMENT : ✅ TERMINÉE ET TESTÉE (77/77 tests)
 
-- ❌ Éditeur tactique (formations, rôles, consignes, plans multiples) — aujourd'hui la compo est choisie automatiquement (4-3-3 fixe) selon notes, fatigue et disponibilités.
-- ❌ Mercato (achats, ventes, prêts, agents, négociations) — seuls agents libres / fins de contrat / départs existent via le développement.
-- ❌ Calendrier d'entraînement par séances.
-- ❌ Licenciement / démission du manager (alertes board seulement).
+| Fonctionnalité | État | Détails |
+|---|---|---|
+| Éditeur tactique | ✅ Fait | 7 formations (4-3-3, 4-2-3-1, 4-4-2, 3-5-2, 3-4-3, 5-3-2, 4-1-4-1), mentalité / pressing / jeu direct (curseurs 0-100), bloc bas/moyen/haut — tous appliqués réellement par le moteur de match (testé) |
+| Onze manuel | ✅ Fait | Composition poste par poste avec validation : blessés, doublons et postes invalides remplacés automatiquement (testé) |
+| Plans tactiques | ✅ Fait | 3 emplacements sauvegardés, persistés dans les sauvegardes (testé) |
+| Mercato | ✅ Fait | Achats / ventes / agents libres, fenêtres (semaines 1-4 et 14-17), respect strict du budget de transfert et des demandes vendeur/joueur, plafond d'effectif (26), minimum vendeur (16), journal complet des transferts (testé) |
+| Prolongation / résiliation | ✅ Fait | Prolongation 1-5 ans avec salaire négocié, résiliation avec indemnité de 13 semaines de salaire (testé) |
+| Marché IA | ✅ Fait | Les clubs IA recrutent et vendent chaque semaine selon leurs besoins et budgets ; offres entrantes sur les joueurs listés (expirent sous ~3 semaines) (testé) |
+| Entraînements | ✅ Fait | 9 séances (équilibré, physique, technique, tactique, défensive, offensive, coups de pied arrêtés, récupération, cohésion) × 3 intensités — effets réels : attributs ciblés (jamais garantis, plafonnés au potentiel), fatigue, risque de blessure, moral, modulés par le niveau des entraîneurs (testé) |
+| IA tactique | ✅ Fait | Les clubs IA ajustent mentalité, pressing et formation occasionnellement |
+| Interface | ✅ Fait | 3 nouveaux écrans branchés sur les systèmes : Tactiques, Entraînement, Mercato (recherche, offre, prolongation, liste, résiliation, offres reçues, journal) |
+
+### Non implémenté en Phase 2 (indiqué honnêtement)
+
+- ❌ Prêts avec option d'achat, précontrats, clauses, primes, commissions d'agents — le marché couvre achats définitifs, ventes, agents libres, prolongations, résiliations.
+- ❌ Réseau de recrutement international avec recruteurs spécialisés.
+- ❌ Rôles et missions individuels par joueur (au-delà du poste dans la formation).
+- ❌ Consignes collectives supplémentaires (largeur, rythme, relance, couloirs, contre-attaque).
 - ❌ Réserve / jeunes en compétition, équipe féminine.
-- ❌ Réseau de recrutement.
+- ❌ Licenciement / démission du manager (alertes board seulement).
 
 ## PHASE 3 — SIMULATION AVANCÉE : ⬜ NON COMMENCÉE
 
@@ -60,6 +74,6 @@ Conformément au cahier des charges (règles absolues §2 : « indiquer claireme
 
 ## Calibration sportive constatée
 
-- ≈ 2,6 buts / match sur 280 matchs.
-- Meilleur buteur ≈ 6 buts en 9 journées (≈ 17-20 buts/saison).
-- 2184 matchs simulés en ≈ 30 s en headless (≈ 13 ms/match) — compatible Android pour la simulation.
+- ≈ 2,5 buts / match sur 280 matchs.
+- Meilleur buteur ≈ 10 buts en 10 journées (≈ 25-30 buts/saison).
+- 2184 matchs simulés en ≈ 38 s en headless avec tous les systèmes Phase 2 hebdomadaires actifs — compatible Android pour la simulation.

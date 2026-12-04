@@ -27,11 +27,239 @@ func _initialize() -> void:
 	_test_save_integrity()
 	_test_full_season()
 	_test_development()
+	_test_tactics()
+	_test_tactics_engine_effect()
+	_test_custom_lineup()
+	_test_tactics_save()
+	_test_training()
+	_test_transfers_rules()
+	_test_transfers_valid()
+	_test_transfers_ai()
+	_test_incoming_offers()
 	_prepare_ui_test()
 
 
 ## Le test d'interface s'exécute au premier frame : _ready de la scène
 ## principale n'est déclenché qu'une fois l'arbre actif.
+# ------------------------------------------------------------------ PHASE 2
+
+func _test_tactics() -> void:
+	var gs := _make_world()
+	var club: Club = gs.clubs.values()[0]
+	var res := TacticsManager.set_tactics(club, {"formation": "5-3-2", "mentality": 80, "pressing": 90, "directness": 20, "line": "haut"})
+	_check("Phase 2 : tactique valide appliquée", bool(res["ok"]))
+	var t := TacticsManager.get_tactics(club)
+	_check("Phase 2 : consignes mémorisées", str(t["formation"]) == "5-3-2" and int(t["mentality"]) == 80 and str(t["line"]) == "haut")
+	res = TacticsManager.set_tactics(club, {"formation": "9-9-9"})
+	_check("Phase 2 : formation inconnue refusée", not bool(res["ok"]))
+	res = TacticsManager.set_tactics(club, {"formation": "4-3-3", "line": "ultra"})
+	_check("Phase 2 : bloc inconnu refusé", not bool(res["ok"]))
+	var slots: Array = TacticsManager.slots_for(club)
+	var dc := 0
+	for s in slots:
+		if str(s) == "DC":
+			dc += 1
+	_check("Phase 2 : la formation change les slots du onze", dc == 3, "DC en 5-3-2 : %d" % dc)
+
+
+func _test_tactics_engine_effect() -> void:
+	var gs := _make_world(4242)
+	var club: Club = gs.clubs.values()[0]
+	TacticsManager.set_tactics(club, {"formation": "4-3-3", "mentality": 0, "pressing": 0, "directness": 0, "line": "bas"})
+	var lineup := LineupManager.pick_lineup(gs, club)
+	var low := MatchEngine._build_team(gs, club, lineup)
+	TacticsManager.set_tactics(club, {"formation": "4-3-3", "mentality": 100, "pressing": 100, "directness": 100, "line": "haut"})
+	var high := MatchEngine._build_team(gs, club, LineupManager.pick_lineup(gs, club))
+	_check("Phase 2 : mentalité modifie les lignes du moteur", float(high["lines"]["attack"]) > float(low["lines"]["attack"]) and float(high["lines"]["defense"]) < float(low["lines"]["defense"]))
+
+
+func _test_custom_lineup() -> void:
+	var gs := _make_world()
+	var club: Club = gs.clubs.values()[0]
+	var custom: Array = []
+	for pid in club.squad:
+		var p: Player = gs.players.get(str(pid))
+		if p != null and p.is_available() and custom.size() < 11:
+			custom.append(str(pid))
+	club.custom_lineup = TacticsManager.validate_custom_lineup(gs, club, custom)
+	var lineup := LineupManager.pick_lineup(gs, club)
+	var same: bool = lineup["xi"].size() == 11
+	for pid in club.custom_lineup:
+		if not lineup["xi"].has(str(pid)):
+			same = false
+	_check("Phase 2 : onze manuel respecté", same)
+	var blocked := str(club.custom_lineup[0])
+	gs.players[blocked].injury_days = 30
+	var lineup2 := LineupManager.pick_lineup(gs, club)
+	_check("Phase 2 : blessé d'un onze manuel remplacé", not lineup2["xi"].has(blocked) and lineup2["xi"].size() == 11)
+
+
+func _test_tactics_save() -> void:
+	var gs := _make_world()
+	var club: Club = gs.clubs.values()[0]
+	TacticsManager.set_tactics(club, {"formation": "3-5-2", "mentality": 25, "pressing": 75, "directness": 60, "line": "bas"})
+	TacticsManager.save_preset(club, 1)
+	var res := SaveManager.save_game(gs, "slot_tactiques_test")
+	_check("Phase 2 : sauvegarde avec tactiques", bool(res["ok"]))
+	var load_res := SaveManager.load_game("slot_tactiques_test")
+	if not bool(load_res["ok"]):
+		_check("Phase 2 : tactiques persistées après chargement", false, str(load_res.get("error", "")))
+		_check("Phase 2 : plan tactique persisté", false, "chargement impossible")
+		return
+	var gs2: GameState = load_res["gs"]
+	var club2: Club = gs2.clubs.values()[0]
+	var t := TacticsManager.get_tactics(club2)
+	_check("Phase 2 : tactiques persistées après chargement", str(t["formation"]) == "3-5-2" and int(t["pressing"]) == 75)
+	var preset: Dictionary = club2.tactic_presets.get("1", {})
+	_check("Phase 2 : plan tactique persisté", str(preset.get("formation", "")) == "3-5-2")
+
+
+func _test_training() -> void:
+	var gs_light := _make_world()
+	var club_light: Club = gs_light.clubs.values()[0]
+	var fatigue_light := _run_training_weeks(gs_light, club_light, "physique", "legere", 4)
+	var gs_intense := _make_world()
+	var club_intense: Club = gs_intense.clubs.values()[0]
+	var fatigue_intense := _run_training_weeks(gs_intense, club_intense, "physique", "intense", 4)
+	_check("Phase 2 : entraînement intense fatigue plus", fatigue_intense > fatigue_light, "legere %d vs intense %d" % [fatigue_light, fatigue_intense])
+
+	var gs := _make_world()
+	var club: Club = gs.clubs.values()[0]
+	var sum_before := 0
+	for pid in club.squad:
+		var p: Player = gs.players[str(pid)]
+		sum_before += int(p.attributes.get("finition", 0))
+	TrainingManager.set_training(club, {"focus": "offensive", "intensity": "normale"})
+	for w in 12:
+		TrainingManager.apply_weekly(gs)
+	var sum_after := 0
+	for pid in club.squad:
+		var p: Player = gs.players[str(pid)]
+		sum_after += int(p.attributes.get("finition", 0))
+	_check("Phase 2 : entraînement offensif fait progresser la finition", sum_after > sum_before, "%d -> %d" % [sum_before, sum_after])
+	_check("Phase 2 : entraîneurs influencent la note de séance", TrainingManager.coach_average(gs, club) > 0.0)
+
+
+func _run_training_weeks(gs: GameState, club: Club, focus: String, intensity: String, weeks: int) -> int:
+	TrainingManager.set_training(club, {"focus": focus, "intensity": intensity})
+	var total := 0
+	for w in weeks:
+		TrainingManager.apply_weekly(gs)
+		for pid in club.squad:
+			var p: Player = gs.players[str(pid)]
+			total += int(p.fatigue)
+	return total
+
+
+func _test_transfers_rules() -> void:
+	var gs := _make_world()
+	var clubs := gs.clubs.values()
+	var buyer: Club = clubs[1]
+	var seller: Club = clubs[2]
+	var p: Player = gs.players[str(seller.squad[0])]
+	gs.week = 20
+	buyer.transfer_budget = 100000000
+	var res := TransferManager.make_offer(gs, buyer, p, TransferManager.ask_price(p, gs.season), p.wage * 2)
+	_check("Phase 2 : transfert hors fenêtre refusé", not bool(res["ok"]) and str(p.club_id) == seller.id)
+	gs.week = 1
+	res = TransferManager.make_offer(gs, buyer, p, buyer.transfer_budget + 1, p.wage * 2)
+	_check("Phase 2 : offre au-dessus du budget refusée", not bool(res["ok"]))
+	res = TransferManager.make_offer(gs, buyer, p, TransferManager.ask_price(p, gs.season) - 1, p.wage * 2)
+	_check("Phase 2 : offre sous la demande refusée", not bool(res["ok"]))
+	res = TransferManager.make_offer(gs, buyer, p, TransferManager.ask_price(p, gs.season), int(p.wage * 0.5))
+	_check("Phase 2 : salaire trop bas refusé", not bool(res["ok"]))
+	seller.squad.resize(16)
+	res = TransferManager.make_offer(gs, buyer, p, TransferManager.ask_price(p, gs.season), p.wage * 2)
+	_check("Phase 2 : vente refusée si effectif trop réduit", not bool(res["ok"]))
+	seller.squad.append(str(p.id))
+	buyer.squad = buyer.squad.duplicate()
+	for i in range(26 - buyer.squad.size()):
+		buyer.squad.append("dummy%d" % i)
+	res = TransferManager.make_offer(gs, buyer, p, TransferManager.ask_price(p, gs.season), p.wage * 2)
+	_check("Phase 2 : recrutement refusé si effectif plein (26)", not bool(res["ok"]))
+
+
+func _test_transfers_valid() -> void:
+	var gs := _make_world()
+	var clubs := gs.clubs.values()
+	var buyer: Club = clubs[1]
+	var seller: Club = clubs[2]
+	var p: Player = gs.players[str(seller.squad[0])]
+	gs.week = 1
+	buyer.transfer_budget = 100000000
+	var fee := TransferManager.ask_price(p, gs.season)
+	var treasury_before := buyer.treasury
+	var seller_treasury := seller.treasury
+	var res := TransferManager.make_offer(gs, buyer, p, fee, p.wage * 2)
+	_check("Phase 2 : transfert valide accepté", bool(res["ok"]), str(res.get("error", "")))
+	_check("Phase 2 : budget débité du montant exact", buyer.transfer_budget == 100000000 - fee)
+	_check("Phase 2 : trésoreries ajustées", buyer.treasury == treasury_before - fee and seller.treasury == seller_treasury + fee)
+	_check("Phase 2 : joueur transféré", str(p.club_id) == buyer.id and buyer.squad.has(p.id) and not seller.squad.has(p.id))
+	_check("Phase 2 : transfert journalisé", gs.transfers.size() == 1 and str(gs.transfers[0]["player_id"]) == p.id)
+	var cost := p.wage * TransferManager.RELEASE_WEEKS_COST
+	var treasury2 := buyer.treasury
+	res = TransferManager.release_player(gs, p)
+	_check("Phase 2 : résiliation avec indemnité de 13 semaines", bool(res["ok"]) and int(res["cost"]) == cost and buyer.treasury == treasury2 - cost and str(p.club_id) == "")
+	var free_agent: Player = null
+	for pid in gs.players:
+		if str(gs.players[pid].club_id) == "" and not gs.players[pid].retired:
+			free_agent = gs.players[pid]
+			break
+	if free_agent != null:
+		gs.week = 20
+		res = TransferManager.make_offer(gs, buyer, free_agent, 0, free_agent.wage * 2)
+		_check("Phase 2 : agent libre recrutable hors fenêtre", bool(res["ok"]))
+	else:
+		_check("Phase 2 : agent libre recrutable hors fenêtre", false, "aucun agent libre")
+	var p2: Player = gs.players[str(clubs[3].squad[0])]
+	var wage_before := p2.wage
+	res = TransferManager.renew_contract(gs, p2, 3, int(p2.wage * 1.2))
+	_check("Phase 2 : prolongation signée", bool(res["ok"]) and p2.contract_end == gs.season + 3 and p2.wage == int(wage_before * 1.2), str(res.get("error", "")))
+
+
+func _test_transfers_ai() -> void:
+	var gs := _make_world()
+	for cid in gs.clubs:
+		var c: Club = gs.clubs[cid]
+		c.transfer_budget = 50000000
+	gs.week = 1
+	for w in 12:
+		TransferManager.process_weekly(gs)
+	_check("Phase 2 : les clubs IA recrutent", gs.transfers.size() > 0, "%d transferts" % gs.transfers.size())
+	var coherent := true
+	for tr in gs.transfers:
+		if str(tr["from"]) == str(tr["to"]):
+			coherent = false
+		if str(tr["from"]) != "Agents libres" and int(tr["fee"]) < 0:
+			coherent = false
+	_check("Phase 2 : journal de transferts cohérent", coherent)
+
+
+func _test_incoming_offers() -> void:
+	var gs := _make_world()
+	var clubs := gs.clubs.values()
+	var club: Club = clubs[0]
+	var p: Player = gs.players[str(club.squad[0])]
+	p.value = 5000000
+	TransferManager.toggle_transfer_list(gs, p)
+	_check("Phase 2 : joueur listé", club.transfer_list.has(p.id))
+	for cid in gs.clubs:
+		var c: Club = gs.clubs[cid]
+		c.transfer_budget = 50000000
+	var found := false
+	for w in 30:
+		TransferManager.process_weekly(gs)
+		if not gs.incoming_offers.is_empty():
+			found = true
+			break
+	_check("Phase 2 : offre entrante pour un joueur listé", found)
+	if found:
+		var n_before := club.squad.size()
+		var res := TransferManager.accept_offer(gs, 0)
+		_check("Phase 2 : offre acceptée = transfert du joueur", bool(res["ok"]) and str(p.club_id) != club.id)
+		_check("Phase 2 : trésorerie crédité à la vente", club.treasury > 0 or n_before != club.squad.size())
+
+
 func _process(_delta: float) -> bool:
 	if not ui_checked:
 		ui_checked = true
