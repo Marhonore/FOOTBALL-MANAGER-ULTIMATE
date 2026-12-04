@@ -28,20 +28,78 @@ const DEFENSIVE_WEIGHTS := {
 }
 
 
+## API incrémentale : un match peut être simulé d'un coup (simulate) ou
+## minute par minute (start / advance / finalize). La présentation en direct
+## et la vue 3D consomment le même état : un match dirigé en direct et le
+## même match simulé instantanément produisent les mêmes règles et données.
 static func simulate(gs: GameState, home: Club, away: Club, comp_label: String) -> Dictionary:
-	var lineup_home := LineupManager.pick_lineup(gs, home)
-	var lineup_away := LineupManager.pick_lineup(gs, away)
-	var th := _build_team(gs, home, lineup_home)
-	var ta := _build_team(gs, away, lineup_away)
+	var state := start(gs, home, away, comp_label)
+	advance(state, 90)
+	return finalize(state)
+
+
+static func start(gs: GameState, home: Club, away: Club, comp_label: String) -> Dictionary:
+	var th := _build_team(gs, home, LineupManager.pick_lineup(gs, home))
+	var ta := _build_team(gs, away, LineupManager.pick_lineup(gs, away))
 	_apply_home_advantage(th)
+	th["base_lines"] = th["lines"].duplicate(true)
+	ta["base_lines"] = ta["lines"].duplicate(true)
+	_apply_tactics(th["lines"], th["tactics"])
+	_apply_tactics(ta["lines"], ta["tactics"])
+	return {
+		"gs": gs, "home": home, "away": away, "competition": comp_label,
+		"th": th, "ta": ta, "events": [], "minute": 0, "finished": false,
+		"ball_side": "midfield",
+	}
 
-	var events: Array = []
-	for minute in range(1, 91):
-		_simulate_minute(gs, th, ta, events, minute)
-		_simulate_minute(gs, ta, th, events, minute)
-		_maybe_substitute(gs, th, events, minute)
-		_maybe_substitute(gs, ta, events, minute)
 
+static func advance(state: Dictionary, minutes: int) -> void:
+	var gs: GameState = state["gs"]
+	var th: Dictionary = state["th"]
+	var ta: Dictionary = state["ta"]
+	for i in minutes:
+		if state["finished"]:
+			return
+		state["minute"] = int(state["minute"]) + 1
+		var minute := int(state["minute"])
+		var before_home := int(th["possession_minutes"])
+		_simulate_minute(gs, th, ta, state["events"], minute)
+		if int(th["possession_minutes"]) > before_home:
+			state["ball_side"] = "home"
+		var before_away := int(ta["possession_minutes"])
+		_simulate_minute(gs, ta, th, state["events"], minute)
+		if int(ta["possession_minutes"]) > before_away:
+			state["ball_side"] = "away"
+		_maybe_substitute(gs, th, state["events"], minute)
+		_maybe_substitute(gs, ta, state["events"], minute)
+		if minute >= 90:
+			state["finished"] = true
+
+
+## Changement de consignes en plein match (contrôle en direct) : affecte le
+## reste de la rencontre uniquement, sans modifier les tactiques du club.
+static func set_live_tactics(state: Dictionary, side: String, t: Dictionary) -> void:
+	var team: Dictionary = state[side]
+	var validated := {
+		"formation": str(team["tactics"].get("formation", "4-3-3")),
+		"mentality": clampi(int(t.get("mentality", 50)), 0, 100),
+		"pressing": clampi(int(t.get("pressing", 50)), 0, 100),
+		"directness": clampi(int(t.get("directness", 50)), 0, 100),
+		"line": str(t.get("line", "moyen")) if str(t.get("line", "moyen")) in TacticsManager.BLOCKS else "moyen",
+	}
+	team["tactics"] = validated
+	var lines: Dictionary = team["base_lines"].duplicate(true)
+	_apply_tactics(lines, validated)
+	team["lines"] = lines
+
+
+static func finalize(state: Dictionary) -> Dictionary:
+	var gs: GameState = state["gs"]
+	var home: Club = state["home"]
+	var away: Club = state["away"]
+	var th: Dictionary = state["th"]
+	var ta: Dictionary = state["ta"]
+	var events: Array = state["events"]
 	var hg := int(th["goals"])
 	var ag := int(ta["goals"])
 	_finalize_ratings(th, hg, ag)
@@ -54,7 +112,7 @@ static func simulate(gs: GameState, home: Club, away: Club, comp_label: String) 
 
 	var result := {
 		"home_id": home.id, "away_id": away.id, "hg": hg, "ag": ag,
-		"competition": comp_label, "week": gs.week, "season": gs.season,
+		"competition": state["competition"], "week": gs.week, "season": gs.season,
 		"events": events,
 		"stats": {"home": th["stats"], "away": ta["stats"]},
 		"player_stats": _merge_player_stats(th, ta),
@@ -81,7 +139,6 @@ static func _build_team(gs: GameState, club: Club, lineup: Dictionary) -> Dictio
 	for pid in lineup["xi"]:
 		players[str(pid)] = _player_state(gs, gs.players[str(pid)], slots[str(pid)], true)
 	var lines := _compute_lines(lineup["xi"], slots, players)
-	_apply_tactics(lines, TacticsManager.get_tactics(club))
 	return {
 		"club": club, "club_id": club.id, "xi_ids": lineup["xi"].duplicate(),
 		"bench_ids": lineup["bench"].duplicate(), "slots": slots, "players": players,

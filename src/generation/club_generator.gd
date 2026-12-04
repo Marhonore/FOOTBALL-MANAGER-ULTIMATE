@@ -11,14 +11,17 @@ const SQUAD_PROFILE := [
 ]
 
 
-static func generate_club(gs: GameState, nation_id: String, city: String, level: float) -> Club:
+static func generate_club(gs: GameState, nation_id: String, city: String, level: float, club_name := "") -> Club:
 	var c := Club.new()
 	c.id = gs.new_id("C")
-	var prefixes := NameGenerator.club_prefixes(nation_id)
-	var prefix := ""
-	if not prefixes.is_empty():
-		prefix = str(prefixes[gs.rng.randi_range(0, prefixes.size() - 1)])
-	c.name = ("%s %s" % [prefix, city]).strip_edges()
+	if club_name != "":
+		c.name = club_name
+	else:
+		var prefixes := NameGenerator.club_prefixes(nation_id)
+		var prefix := ""
+		if not prefixes.is_empty():
+			prefix = str(prefixes[gs.rng.randi_range(0, prefixes.size() - 1)])
+		c.name = ("%s %s" % [prefix, city]).strip_edges()
 	c.short_name = c.name.substr(0, mini(3, c.name.length())).to_upper()
 	c.city = city
 	c.country = NameGenerator.nationality_label(nation_id)

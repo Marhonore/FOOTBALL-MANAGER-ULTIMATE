@@ -4,7 +4,7 @@ extends RefCounted
 ## Finances : recettes de match, droits TV, sponsors, salaires hebdomadaires,
 ## trésorerie et historique financier par club.
 
-const WEEKS_PER_SEASON := 30
+const WEEKS_PER_SEASON := 38
 
 
 static func process_matchday(gs: GameState, club: Club, is_home: bool, result: Dictionary) -> void:

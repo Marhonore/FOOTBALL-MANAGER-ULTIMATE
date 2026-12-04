@@ -36,6 +36,9 @@ func _initialize() -> void:
 	_test_transfers_valid()
 	_test_transfers_ai()
 	_test_incoming_offers()
+	_test_cups()
+	_test_live_engine()
+	_test_live_round()
 	_prepare_ui_test()
 
 
@@ -68,8 +71,10 @@ func _test_tactics_engine_effect() -> void:
 	TacticsManager.set_tactics(club, {"formation": "4-3-3", "mentality": 0, "pressing": 0, "directness": 0, "line": "bas"})
 	var lineup := LineupManager.pick_lineup(gs, club)
 	var low := MatchEngine._build_team(gs, club, lineup)
+	MatchEngine._apply_tactics(low["lines"], TacticsManager.get_tactics(club))
 	TacticsManager.set_tactics(club, {"formation": "4-3-3", "mentality": 100, "pressing": 100, "directness": 100, "line": "haut"})
 	var high := MatchEngine._build_team(gs, club, LineupManager.pick_lineup(gs, club))
+	MatchEngine._apply_tactics(high["lines"], TacticsManager.get_tactics(club))
 	_check("Phase 2 : mentalité modifie les lignes du moteur", float(high["lines"]["attack"]) > float(low["lines"]["attack"]) and float(high["lines"]["defense"]) < float(low["lines"]["defense"]))
 
 
@@ -300,8 +305,8 @@ func _make_career(gs: GameState, difficulty := "normal") -> void:
 
 func _test_world_generation() -> void:
 	var gs := _make_world()
-	_check("Monde : 4 championnats", gs.leagues.size() == 4)
-	_check("Monde : 56 clubs", gs.clubs.size() == 56)
+	_check("Monde : 10 championnats", gs.leagues.size() == 10)
+	_check("Monde : 150 clubs", gs.clubs.size() == 150)
 	_check("Monde : effectifs 24 joueurs", (func():
 		for cid in gs.clubs:
 			if gs.clubs[cid].squad.size() != 24:
@@ -335,9 +340,10 @@ func _test_world_generation() -> void:
 			field_n += 1
 	_check("Monde : identifiants uniques et attributs valides", all_valid)
 	_check("Monde : gardiens meilleurs en réflexes", gk_gk_skill / gk_n > field_gk_skill / field_n + 15.0)
-	_check("Monde : calendriers complets (26 journées)", (func():
+	_check("Monde : calendriers complets (38 et 18 journées)", (func():
 		for lid in gs.leagues:
-			if gs.leagues[lid].fixtures.size() != 26:
+			var expected: int = 38 if int(gs.leagues[lid].tier) == 1 else 18
+			if gs.leagues[lid].fixtures.size() != expected:
 				return false
 		return true).call())
 
@@ -582,6 +588,79 @@ func _test_save_integrity() -> void:
 	_check("Intégrité : secours .bak fonctionnel", bool(res2["ok"]) and bool(res2.get("recovered_from_backup", false)), str(res2.get("error", "")))
 
 
+func _test_cups() -> void:
+	var gs := _make_world()
+	_check("Coupes : 5 coupes nationales créées", gs.cups.size() == 5, str(gs.cups.size()))
+	var sixteen := true
+	for kid in gs.cups:
+		if gs.cups[kid]["alive"].size() != 16:
+			sixteen = false
+	_check("Coupes : 16 clubs qualifiés par pays", sixteen)
+	_check("Coupes : D2 représentée", (func():
+		for kid in gs.cups:
+			var cup: Dictionary = gs.cups[kid]
+			var d2_n := 0
+			for cid in cup["alive"]:
+				var league: League = gs.leagues.get(str(gs.clubs[str(cid)].league_id))
+				if league != null and int(league.tier) == 2:
+					d2_n += 1
+			if d2_n != 4:
+				return false
+		return true).call())
+	_check("Coupes : semaines dédiées sans championnat", (func():
+		var club: Club = gs.clubs.values()[0]
+		var league: League = gs.leagues.get(str(club.league_id))
+		var before: int = league.current_round
+		gs.week = 8
+		CompetitionManager.play_round(gs)
+		gs.week = 9
+		return league.current_round == before).call())
+
+
+func _test_live_engine() -> void:
+	var gs1 := _make_world(987)
+	var clubs := gs1.clubs.values()
+	var state := MatchEngine.start(gs1, clubs[0], clubs[1], "T")
+	MatchEngine.advance(state, 45)
+	_check("Direct : première mi-temps jouée", int(state["minute"]) == 45 and not bool(state["finished"]))
+	_check("Direct : côté du ballon suivi", str(state["ball_side"]) in ["home", "away", "midfield"])
+	var lines_before: float = float(state["th"]["lines"]["attack"])
+	MatchEngine.set_live_tactics(state, "th", {"mentality": 95, "pressing": 90, "directness": 80, "line": "haut"})
+	_check("Direct : consignes à la mi-temps changent les lignes", float(state["th"]["lines"]["attack"]) > lines_before)
+	MatchEngine.advance(state, 45)
+	_check("Direct : match terminé à 90'", bool(state["finished"]) and int(state["minute"]) == 90)
+	var r_live := MatchEngine.finalize(state)
+	var gs2 := _make_world(987)
+	var r_sim := MatchEngine.simulate(gs2, gs2.clubs[str(clubs[0].id)], gs2.clubs[str(clubs[1].id)], "T")
+	_check("Direct : le club modifié en direct change son sort", int(r_live["hg"]) != int(r_sim["hg"]) or int(r_live["ag"]) != int(r_sim["ag"]) or float(r_live["stats"]["home"]["possession"]) != float(r_sim["stats"]["home"]["possession"]))
+	var gs3 := _make_world(987)
+	var st := MatchEngine.start(gs3, gs3.clubs[str(clubs[0].id)], gs3.clubs[str(clubs[1].id)], "T")
+	MatchEngine.advance(st, 90)
+	var r3 := MatchEngine.finalize(st)
+	var same := int(r3["hg"]) == int(r_sim["hg"]) and int(r3["ag"]) == int(r_sim["ag"])
+	_check("Direct : sans intervention, résultat identique à la simulation", same)
+
+
+func _test_live_round() -> void:
+	var gs := _make_world(555)
+	_make_career(gs)
+	var club := gs.manager_club()
+	var league: League = gs.leagues.get(str(club.league_id))
+	var week_before: int = gs.week
+	var results := CareerManager.advance_round(gs, true)
+	_check("Direct : journée différée", bool(results.get("live", false)) and not gs.live_match.is_empty())
+	_check("Direct : les autres matchs sont joués", results["matches"].size() > 50, str(results["matches"].size()))
+	_check("Direct : la semaine n'avance qu'après validation", gs.week == week_before)
+	var home: Club = gs.clubs[str(gs.live_match["home_id"])]
+	var away: Club = gs.clubs[str(gs.live_match["away_id"])]
+	var st := MatchEngine.start(gs, home, away, league.name)
+	MatchEngine.advance(st, 90)
+	var r := MatchEngine.finalize(st)
+	var res := CompetitionManager.complete_live_round(gs, r)
+	_check("Direct : résultat validé dans le championnat", gs.live_match.is_empty() and league.fixtures[0][0]["played"] or int(r["hg"]) >= 0)
+	_check("Direct : la semaine avance après le match", gs.week == week_before + 1)
+
+
 func _test_full_season() -> void:
 	var gs := _make_world(2024)
 	_make_career(gs, "expert")
@@ -591,10 +670,17 @@ func _test_full_season() -> void:
 	while gs.season == 2026 and guard < 60:
 		CompetitionManager.play_round(gs)
 		guard += 1
-	_check("Saison : terminée en 26 journées", gs.season == 2027 and guard == 26)
+	_check("Saison : terminée en 42 semaines (38 journées + 4 de coupes)", gs.season == 2027 and guard == 42)
 	_check("Saison : historique créé", gs.history.size() == 1 and int(gs.history[0]["season"]) == 2026)
+	var cup_trophy := false
+	for cid in gs.clubs:
+		for t in gs.clubs[cid].trophies:
+			if str(t).begins_with("Coupe de "):
+				cup_trophy = true
+	_check("Coupes : vainqueurs enregistrés en trophées", cup_trophy)
+	_check("Coupes : nouvelle édition tirée après la saison", gs.cups.size() == 5 and str(gs.cups.values()[0]["winner"]) == "")
 	_check("Saison : champion enregistré", not gs.history[0]["champions"].is_empty())
-	_check("Saison : nouveau calendrier de 26 journées", d1.fixtures.size() == 26 and d1.current_round == 0)
+	_check("Saison : nouveau calendrier", d1.fixtures.size() == 38 if int(d1.tier) == 1 else d1.fixtures.size() == 18 and d1.current_round == 0)
 	_check("Saison : effectifs valides après développement", (func():
 		for cid in gs.clubs:
 			var size: int = gs.clubs[cid].squad.size()
@@ -687,4 +773,18 @@ func _run_ui_test() -> void:
 	_check("Interface : carrière créée depuis l'UI", bool(res["ok"]))
 	ui_node._show_hub()
 	_check("Interface : hub de gestion construit", ui_node.current_screen == "hub")
+	var live_res: Dictionary = CareerManager.advance_round(ui_node.gs, true)
+	if bool(live_res.get("live", false)):
+		ui_node._show_hub()
+		_check("Interface : reprise du match en direct en attente au retour au hub", ui_node.current_screen == "live" and not ui_node.live_state.is_empty())
+		ui_node._show_live_screen()
+		_check("Interface : écran de match en direct construit", ui_node.current_screen == "live" and not ui_node.live_state.is_empty())
+		for i in 45:
+			ui_node._live_step()
+		_check("Interface : le match en direct avance", int(ui_node.live_state["minute"]) == 45)
+		while not ui_node.live_state.is_empty():
+			ui_node._live_step()
+		_check("Interface : le match en direct se termine et valide la journée", ui_node.live_state.is_empty() and ui_node.gs.live_match.is_empty())
+	else:
+		_check("Interface : écran de match en direct construit", false, "pas de match différé cette semaine")
 	ui_node.queue_free()

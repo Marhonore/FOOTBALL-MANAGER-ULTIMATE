@@ -1,0 +1,644 @@
+{
+ "countries": [
+  {
+   "label": "Angleterre",
+   "id": "england",
+   "d1": [
+    [
+     "London",
+     "Thameside FC"
+    ],
+    [
+     "London",
+     "Islington Athletic"
+    ],
+    [
+     "London",
+     "Hackney Marsh FC"
+    ],
+    [
+     "Manchester",
+     "Manchester Ironsides"
+    ],
+    [
+     "Liverpool",
+     "Liverpool Mariners"
+    ],
+    [
+     "Birmingham",
+     "Birmingham Victoria"
+    ],
+    [
+     "Leeds",
+     "Leeds White Rose"
+    ],
+    [
+     "Newcastle",
+     "Newcastle Coalport"
+    ],
+    [
+     "Sheffield",
+     "Sheffield Steelworks"
+    ],
+    [
+     "Nottingham",
+     "Nottingham Sherwood"
+    ],
+    [
+     "Southampton",
+     "Southampton Harbour"
+    ],
+    [
+     "Portsmouth",
+     "Portsmouth Admirals"
+    ],
+    [
+     "Bristol",
+     "Bristol Avon FC"
+    ],
+    [
+     "Coventry",
+     "Coventry Phoenix"
+    ],
+    [
+     "Norwich",
+     "Norwich Fenland"
+    ],
+    [
+     "Leicester",
+     "Leicester Wygston"
+    ],
+    [
+     "Brighton",
+     "Brighton Regency"
+    ],
+    [
+     "Wolverhampton",
+     "Wolverhampton Black Country"
+    ],
+    [
+     "Sunderland",
+     "Sunderland Wearside"
+    ],
+    [
+     "Stoke",
+     "Stoke Pottery FC"
+    ]
+   ],
+   "d2": [
+    [
+     "Derby",
+     "Derby Ramsdale"
+    ],
+    [
+     "Preston",
+     "Preston Guildhall"
+    ],
+    [
+     "Hull",
+     "Hull Humberside"
+    ],
+    [
+     "Blackburn",
+     "Blackburn Oakhill"
+    ],
+    [
+     "Middlesbrough",
+     "Middlesbrough Teesport"
+    ],
+    [
+     "Bolton",
+     "Bolton Ironworks"
+    ],
+    [
+     "Ipswich",
+     "Ipswich Gainsborough"
+    ],
+    [
+     "Cardiff",
+     "Cardiff Bay FC"
+    ],
+    [
+     "Swansea",
+     "Swansea Tawe"
+    ],
+    [
+     "Plymouth",
+     "Plymouth Mayflower"
+    ]
+   ]
+  },
+  {
+   "label": "Espagne",
+   "id": "spain",
+   "d1": [
+    [
+     "Madrid",
+     "Madrid Castizo"
+    ],
+    [
+     "Madrid",
+     "Madrid Chamberí"
+    ],
+    [
+     "Barcelona",
+     "Barcelona Marítim"
+    ],
+    [
+     "Barcelona",
+     "Barcelona Gràcia"
+    ],
+    [
+     "Valencia",
+     "Valencia Turia"
+    ],
+    [
+     "Sevilla",
+     "Sevilla Giralda"
+    ],
+    [
+     "Zaragoza",
+     "Zaragoza Pilar"
+    ],
+    [
+     "Málaga",
+     "Málaga Costa"
+    ],
+    [
+     "Bilbao",
+     "Bilbao Ibaizabal"
+    ],
+    [
+     "Santander",
+     "Santander Bahía"
+    ],
+    [
+     "Gijón",
+     "Gijón Cimavilla"
+    ],
+    [
+     "Vigo",
+     "Vigo Olívico"
+    ],
+    [
+     "A Coruña",
+     "Coruña Hércules"
+    ],
+    [
+     "Granada",
+     "Granada Albaicín"
+    ],
+    [
+     "Córdoba",
+     "Córdoba Medina"
+    ],
+    [
+     "Murcia",
+     "Murcia Segura"
+    ],
+    [
+     "Valladolid",
+     "Valladolid Pisuerga"
+    ],
+    [
+     "Cádiz",
+     "Cádiz Gaditana"
+    ],
+    [
+     "Salamanca",
+     "Salamanca Tormes"
+    ],
+    [
+     "Tenerife",
+     "Tenerife Teide"
+    ]
+   ],
+   "d2": [
+    [
+     "Oviedo",
+     "Oviedo Fontán"
+    ],
+    [
+     "Zamora",
+     "Zamora Duero"
+    ],
+    [
+     "Albacete",
+     "Albacete La Mancha"
+    ],
+    [
+     "Logroño",
+     "Logroño Ebro"
+    ],
+    [
+     "Pamplona",
+     "Pamplona Navarra"
+    ],
+    [
+     "Huelva",
+     "Huelva Columbina"
+    ],
+    [
+     "Almería",
+     "Almería Indálico"
+    ],
+    [
+     "Las Palmas",
+     "Las Palmas Vegueta"
+    ],
+    [
+     "Elche",
+     "Elche Palmeral"
+    ],
+    [
+     "Girona",
+     "Girona Ter"
+    ]
+   ]
+  },
+  {
+   "label": "Allemagne",
+   "id": "germany",
+   "d1": [
+    [
+     "München",
+     "München Isar"
+    ],
+    [
+     "München",
+     "München Giesing"
+    ],
+    [
+     "Berlin",
+     "Berlin Spree"
+    ],
+    [
+     "Berlin",
+     "Berlin Köpenick"
+    ],
+    [
+     "Hamburg",
+     "Hamburg Elbe"
+    ],
+    [
+     "Hamburg",
+     "Hamburg Altona"
+    ],
+    [
+     "Dortmund",
+     "Dortmund Nordstadt"
+    ],
+    [
+     "Köln",
+     "Köln Deutz"
+    ],
+    [
+     "Frankfurt",
+     "Frankfurt Mainufer"
+    ],
+    [
+     "Stuttgart",
+     "Stuttgart Rosenstein"
+    ],
+    [
+     "Leipzig",
+     "Leipzig Auwald"
+    ],
+    [
+     "Bremen",
+     "Bremer Weser"
+    ],
+    [
+     "Hannover",
+     "Hannover Maschsee"
+    ],
+    [
+     "Nürnberg",
+     "Nürnberg Lorenz"
+    ],
+    [
+     "Duisburg",
+     "Duisburg Marxloh"
+    ],
+    [
+     "Bochum",
+     "Bochum Wittringen"
+    ],
+    [
+     "Mainz",
+     "Mainz Gutenberg"
+    ],
+    [
+     "Freiburg",
+     "Freiburg Schwarzwald"
+    ],
+    [
+     "Augsburg",
+     "Augsburg Fugger"
+    ],
+    [
+     "Kiel",
+     "Kiel Förde"
+    ]
+   ],
+   "d2": [
+    [
+     "Darmstadt",
+     "Darmstadt Jugendstil"
+    ],
+    [
+     "Heidenheim",
+     "Heidenheim Hellenstein"
+    ],
+    [
+     "Paderborn",
+     "Paderborn Libori"
+    ],
+    [
+     "Braunschweig",
+     "Braunschweig Riddagshausen"
+    ],
+    [
+     "Saarbrücken",
+     "Saarbrücken Staden"
+    ],
+    [
+     "Kaiserslautern",
+     "Kaiserslautern Barbarossa"
+    ],
+    [
+     "Erfurt",
+     "Erfurt Domplatz"
+    ],
+    [
+     "Rostock",
+     "Rostock Warnemünde"
+    ],
+    [
+     "Cottbus",
+     "Cottbus Spreeauen"
+    ],
+    [
+     "Aachen",
+     "Aachen Carolus"
+    ]
+   ]
+  },
+  {
+   "label": "Italie",
+   "id": "italy",
+   "d1": [
+    [
+     "Milano",
+     "Milano Naviglio"
+    ],
+    [
+     "Milano",
+     "Milano Porta Romana"
+    ],
+    [
+     "Roma",
+     "Roma Trastevere"
+    ],
+    [
+     "Roma",
+     "Roma Aurelia"
+    ],
+    [
+     "Torino",
+     "Torino Gran Madre"
+    ],
+    [
+     "Napoli",
+     "Napoli Vesuvio"
+    ],
+    [
+     "Firenze",
+     "Firenze Giglio"
+    ],
+    [
+     "Bologna",
+     "Bologna Rossini"
+    ],
+    [
+     "Verona",
+     "Verona Scaligera"
+    ],
+    [
+     "Genova",
+     "Genova Lanterna"
+    ],
+    [
+     "Palermo",
+     "Palermo Oreto"
+    ],
+    [
+     "Bari",
+     "Bari Petruzzelli"
+    ],
+    [
+     "Cagliari",
+     "Cagliari Poetto"
+    ],
+    [
+     "Parma",
+     "Parma Ducale"
+    ],
+    [
+     "Bergamo",
+     "Bergamo Colleoni"
+    ],
+    [
+     "Lecce",
+     "Lecce Barocco"
+    ],
+    [
+     "Udine",
+     "Udine Castello"
+    ],
+    [
+     "Salerno",
+     "Salerno Arechi"
+    ],
+    [
+     "Monza",
+     "Monza Villa Reale"
+    ],
+    [
+     "Como",
+     "Como Lario"
+    ]
+   ],
+   "d2": [
+    [
+     "Empoli",
+     "Empoli Ceramica"
+    ],
+    [
+     "Frosinone",
+     "Frosinone Ciociaria"
+    ],
+    [
+     "Perugia",
+     "Perugia Grifone"
+    ],
+    [
+     "Vicenza",
+     "Vicenza Palladio"
+    ],
+    [
+     "Pisa",
+     "Pisa Lungarni"
+    ],
+    [
+     "Catania",
+     "Catania Etna"
+    ],
+    [
+     "Foggia",
+     "Foggia Daunia"
+    ],
+    [
+     "Trento",
+     "Trento Buonconsiglio"
+    ],
+    [
+     "Trieste",
+     "Trieste Barcola"
+    ],
+    [
+     "Padova",
+     "Padova Santo"
+    ]
+   ]
+  },
+  {
+   "label": "France",
+   "id": "france",
+   "d1": [
+    [
+     "Paris",
+     "Paris Panthéon"
+    ],
+    [
+     "Paris",
+     "Paris Batignolles"
+    ],
+    [
+     "Marseille",
+     "Marseille Vieux-Port"
+    ],
+    [
+     "Lyon",
+     "Lyon Presqu'île"
+    ],
+    [
+     "Lille",
+     "Lille Beffroi"
+    ],
+    [
+     "Bordeaux",
+     "Bordeaux Garonne"
+    ],
+    [
+     "Toulouse",
+     "Toulouse Violet"
+    ],
+    [
+     "Nantes",
+     "Nantes Erdre"
+    ],
+    [
+     "Nice",
+     "Nice Azur"
+    ],
+    [
+     "Rennes",
+     "Rennes Vilaine"
+    ],
+    [
+     "Strasbourg",
+     "Strasbourg Ill"
+    ],
+    [
+     "Montpellier",
+     "Montpellier Écusson"
+    ],
+    [
+     "Lens",
+     "Lens Mineurs"
+    ],
+    [
+     "Metz",
+     "Metz Esplanade"
+    ],
+    [
+     "Reims",
+     "Reims Sacre"
+    ],
+    [
+     "Brest",
+     "Brest Rade"
+    ],
+    [
+     "Le Havre",
+     "Le Havre Jetée"
+    ],
+    [
+     "Clermont",
+     "Clermont Puy"
+    ],
+    [
+     "Dijon",
+     "Dijon Ouche"
+    ],
+    [
+     "Grenoble",
+     "Grenoble Bastille"
+    ]
+   ],
+   "d2": [
+    [
+     "Annecy",
+     "Annecy Lac"
+    ],
+    [
+     "Nîmes",
+     "Nîmes Antonine"
+    ],
+    [
+     "Tours",
+     "Tours Cher"
+    ],
+    [
+     "Angers",
+     "Angers Maine"
+    ],
+    [
+     "Caen",
+     "Caen Orne"
+    ],
+    [
+     "Chambéry",
+     "Chambéry Savoie"
+    ],
+    [
+     "Auxerre",
+     "Auxerre Bourgogne"
+    ],
+    [
+     "Valence",
+     "Valence Rhône"
+    ],
+    [
+     "Béziers",
+     "Béziers Nine"
+    ],
+    [
+     "Niort",
+     "Niort Sèvre"
+    ]
+   ]
+  }
+ ]
+}

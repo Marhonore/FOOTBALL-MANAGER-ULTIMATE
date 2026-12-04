@@ -166,11 +166,54 @@ static func toggle_transfer_list(gs: GameState, p: Player) -> bool:
 
 
 ## Semaine type du marché : offres entrantes sur les joueurs listés du manager
-## (expirent après ~3 semaines) et activité des clubs IA.
+## (expirent après ~3 semaines), listing de joueurs de complément par les IA,
+## acceptation ou refus d'offres entre clubs IA, et recrutement.
 static func process_weekly(gs: GameState) -> void:
 	_expire_offers(gs)
 	_ai_incoming_offers(gs)
+	_ai_accept_offers(gs)
+	_ai_list_players(gs)
 	_ai_recruit(gs)
+
+
+## Les clubs IA mettent en vente leurs joueurs de complément quand l'effectif
+## est large, ce qui alimente le marché et fait circuler les joueurs.
+static func _ai_list_players(gs: GameState) -> void:
+	var manager_club_id := str(gs.career.get("club_id", ""))
+	for cid in gs.clubs:
+		if cid == manager_club_id:
+			continue
+		var club: Club = gs.clubs[cid]
+		if club.squad.size() <= 22 or gs.rng.randf() > 0.12:
+			continue
+		var weakest: Player = null
+		for pid in club.squad:
+			var p: Player = gs.players.get(str(pid))
+			if p == null or p.retired or club.transfer_list.has(p.id):
+				continue
+			if weakest == null or p.overall() < weakest.overall():
+				weakest = p
+		if weakest != null and weakest.overall() < club.reputation:
+			club.transfer_list.append(weakest.id)
+
+
+## Les clubs IA vendent les joueurs listés lorsqu'une offre tient la route.
+static func _ai_accept_offers(gs: GameState) -> void:
+	var manager_club_id := str(gs.career.get("club_id", ""))
+	for i in range(gs.incoming_offers.size() - 1, -1, -1):
+		var offer: Dictionary = gs.incoming_offers[i]
+		var p: Player = gs.players.get(str(offer.get("player_id", "")))
+		var seller: Club = gs.clubs.get(str(p.club_id)) if p != null else null
+		if p == null or seller == null or seller.id == manager_club_id:
+			continue
+		if not seller.transfer_list.has(p.id):
+			gs.incoming_offers.remove_at(i)
+			continue
+		if gs.rng.randf() < 0.4:
+			var buyer: Club = gs.clubs.get(str(offer.get("from_id", "")))
+			if buyer != null and buyer.squad.size() < MAX_SQUAD:
+				_execute_transfer(gs, buyer, p, int(offer["fee"]), int(offer["wage"]), gs.season + gs.rng.randi_range(2, 4))
+			gs.incoming_offers.remove_at(i)
 
 
 static func _expire_offers(gs: GameState) -> void:

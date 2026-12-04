@@ -6,6 +6,8 @@ extends RefCounted
 
 const PROMOTION_SLOTS := 2
 const RELEGATION_SLOTS := 2
+## Semaines de coupes nationales (aucun match de championnat ces semaines-là).
+const CUP_WEEKS := [8, 16, 24, 32]
 
 
 static func build_fixtures(gs: GameState, league: League) -> void:
@@ -39,8 +41,22 @@ static func build_fixtures(gs: GameState, league: League) -> void:
 	league.current_round = 0
 
 
-static func play_round(gs: GameState) -> Dictionary:
+## Simule une semaine. Si defer_manager est vrai, le match du manager n'est
+## pas joué : il est stocké dans gs.live_match pour être dirigé en direct,
+## puis validé avec complete_live_round().
+static func play_round(gs: GameState, defer_manager := false) -> Dictionary:
 	var results := {"matches": [], "season_ended": false}
+	var manager_club_id := str(gs.career.get("club_id", ""))
+	if gs.week in CUP_WEEKS:
+		results["cup_matches"] = CupManager.play_week(gs)
+		for cm in results["cup_matches"]:
+			if str(cm["home_id"]) == manager_club_id or str(cm["away_id"]) == manager_club_id:
+				results["manager_match"] = cm["result"]
+		_end_of_week(gs, results)
+		return results
+
+	var deferred_fixture = null
+	var deferred_league: League = null
 	for lid in gs.leagues:
 		var league: League = gs.leagues[lid]
 		if league.current_round >= league.fixtures.size():
@@ -53,28 +69,80 @@ static func play_round(gs: GameState) -> Dictionary:
 			var away: Club = gs.clubs.get(str(fixture["away"]))
 			if home == null or away == null:
 				continue
-			var result := MatchEngine.simulate(gs, home, away, league.name)
-			fixture["played"] = true
-			fixture["hg"] = int(result["hg"])
-			fixture["ag"] = int(result["ag"])
-			league.apply_result(str(fixture["home"]), str(fixture["away"]), int(result["hg"]), int(result["ag"]))
-			FinanceManager.process_matchday(gs, home, true, result)
-			FinanceManager.process_matchday(gs, away, false, result)
-			_update_form(home, result, true)
-			_update_form(away, result, false)
-			if str(gs.career.get("club_id", "")) == home.id or str(gs.career.get("club_id", "")) == away.id:
-				results["manager_match"] = result
-			results["matches"].append({
-				"league": league.name, "home": home.name, "away": away.name,
-				"hg": int(result["hg"]), "ag": int(result["ag"]),
-			})
+			if defer_manager and deferred_fixture == null and (home.id == manager_club_id or away.id == manager_club_id):
+				deferred_fixture = fixture
+				deferred_league = league
+				continue
+			_play_fixture(gs, league, fixture, results)
 		league.current_round += 1
+	if deferred_fixture != null:
+		gs.live_match = {
+			"home_id": str(deferred_fixture["home"]), "away_id": str(deferred_fixture["away"]),
+			"league_id": str(deferred_league.id),
+		}
+		results["live"] = true
+	else:
+		_end_of_week(gs, results)
+	return results
+
+
+static func _play_fixture(gs: GameState, league: League, fixture: Dictionary, results: Dictionary) -> void:
+	var home: Club = gs.clubs.get(str(fixture["home"]))
+	var away: Club = gs.clubs.get(str(fixture["away"]))
+	if home == null or away == null:
+		return
+	var result := MatchEngine.simulate(gs, home, away, league.name)
+	_apply_result(gs, league, fixture, result, results)
+
+
+static func _apply_result(gs: GameState, league: League, fixture: Dictionary, result: Dictionary, results: Dictionary) -> void:
+	var home: Club = gs.clubs.get(str(result["home_id"]))
+	var away: Club = gs.clubs.get(str(result["away_id"]))
+	fixture["played"] = true
+	fixture["hg"] = int(result["hg"])
+	fixture["ag"] = int(result["ag"])
+	league.apply_result(str(result["home_id"]), str(result["away_id"]), int(result["hg"]), int(result["ag"]))
+	FinanceManager.process_matchday(gs, home, true, result)
+	FinanceManager.process_matchday(gs, away, false, result)
+	_update_form(home, result, true)
+	_update_form(away, result, false)
+	var manager_club_id := str(gs.career.get("club_id", ""))
+	if home != null and (home.id == manager_club_id or away.id == manager_club_id):
+		results["manager_match"] = result
+	results["matches"].append({
+		"league": league.name, "home": home.name, "away": away.name,
+		"hg": int(result["hg"]), "ag": int(result["ag"]),
+	})
+
+
+## Valide le match dirigé en direct (résultat produit par l'UI via
+## MatchEngine.finalize), puis termine la semaine comme un tour classique.
+static func complete_live_round(gs: GameState, result: Dictionary) -> Dictionary:
+	var results := {"matches": [], "season_ended": false}
+	var league: League = gs.leagues.get(str(gs.live_match.get("league_id", "")))
+	if league != null:
+		var fixture = null
+		for round_fixtures in league.fixtures:
+			for f in round_fixtures:
+				if not bool(f.get("played", false)) and str(f["home"]) == str(result["home_id"]) and str(f["away"]) == str(result["away_id"]):
+					fixture = f
+					break
+			if fixture != null:
+				break
+		if fixture != null:
+			_apply_result(gs, league, fixture, result, results)
+			results["manager_match"] = result
+	gs.live_match = {}
+	_end_of_week(gs, results)
+	return results
+
+
+static func _end_of_week(gs: GameState, results: Dictionary) -> void:
 	gs.week += 1
 	BoardManager.weekly_review(gs)
-	if _all_leagues_finished(gs):
+	if _all_leagues_finished(gs) and CupManager.all_finished(gs):
 		finish_season(gs)
 		results["season_ended"] = true
-	return results
 
 
 static func _update_form(club: Club, result: Dictionary, is_home: bool) -> void:
@@ -126,6 +194,8 @@ static func finish_season(gs: GameState) -> void:
 		build_fixtures(gs, league)
 	FinanceManager.season_reset(gs)
 	gs.incoming_offers = []
+	CupManager.create_cups(gs)
+	gs.live_match = {}
 	gs.season += 1
 	gs.week = 1
 	gs.add_news("Nouvelle saison %s : les calendriers sont tirés." % gs.season_label())

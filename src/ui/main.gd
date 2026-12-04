@@ -14,6 +14,16 @@ var screens := {}
 var current_screen := ""
 var squad_sort := "overall"
 var settings := {"fullscreen": false}
+var live_state := {}
+var live_speed := 1.0
+var live_running := false
+var live_accum := 0.0
+var live_3d: Match3DView = null
+var live_side := "th"
+var live_log: RichTextLabel = null
+var live_score_label: Label = null
+var live_minute_label: Label = null
+var live_event_label: Label = null
 
 @onready var root_box: VBoxContainer = VBoxContainer.new()
 
@@ -96,7 +106,7 @@ func _show_menu() -> void:
 		title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		center.add_child(title)
 		var subtitle := Label.new()
-		subtitle.text = "Phase 1 — Fondations (monde, simulation, carrière manager, sauvegardes)"
+		subtitle.text = "Phases 1 à 4 (base) — état détaillé et honnête dans l’écran État du projet"
 		subtitle.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		subtitle.add_theme_color_override("font_color", Color(0.7, 0.76, 0.85))
 		center.add_child(subtitle)
@@ -312,6 +322,7 @@ func _start_career(options: Dictionary, world_seed: int) -> Dictionary:
 # ---------------------------------------------------------------- HUB
 
 func _show_hub() -> void:
+	var resume_live := not gs.live_match.is_empty()
 	_show_screen("hub", func(parent: Control):
 		var v := VBoxContainer.new()
 		v.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -379,19 +390,211 @@ func _show_hub() -> void:
 		show_panel.call("accueil", _build_home_panel)
 
 		sim_btn.pressed.connect(func():
-			var results := CareerManager.advance_round(gs)
+			var results := CareerManager.advance_round(gs, true)
 			SaveManager.autosave(gs)
-			if results.has("manager_match"):
+			if results.get("live", false):
+				_show_live_screen()
+			elif results.has("manager_match"):
 				_show_match_popup(results["manager_match"])
 			elif results.get("season_ended", false):
 				_toast("Saison terminée ! Consultez les actualités et les trophées.")
-			_show_hub())
+			if not results.get("live", false):
+				_show_hub())
 		save_btn.pressed.connect(func():
 			var res := SaveManager.save_game(gs, "slot_%s_%d" % [gs.manager_club().short_name, gs.season])
 			_toast("Sauvegarde : %s" % ("OK" if res["ok"] else str(res["error"])))
 			_show_hub())
 		load_btn.pressed.connect(_on_open_load_dialog)
 	)
+	if resume_live:
+		_show_live_screen()
+		_toast("Match en direct en attente depuis la dernière sauvegarde : le coup d’envoi est relancé.")
+
+
+# ------------------------------------------------- MATCH EN DIRECT
+
+func _process(delta: float) -> void:
+	if not live_running or live_state.is_empty():
+		return
+	live_accum += delta * live_speed
+	while live_accum >= 0.25 and live_running and not live_state.is_empty():
+		live_accum -= 0.25
+		_live_step()
+
+
+func _show_live_screen() -> void:
+	var home: Club = gs.clubs[str(gs.live_match["home_id"])]
+	var away: Club = gs.clubs[str(gs.live_match["away_id"])]
+	var league: League = gs.leagues.get(str(gs.live_match["league_id"]))
+	live_state = MatchEngine.start(gs, home, away, league.name if league != null else "Match")
+	live_side = "th" if home.id == str(gs.career.get("club_id", "")) else "ta"
+	live_running = false
+	live_accum = 0.0
+	live_speed = 1.0
+	_show_screen("live", func(parent: Control):
+		var v := VBoxContainer.new()
+		v.set_anchors_preset(Control.PRESET_FULL_RECT)
+		v.add_theme_constant_override("separation", 6)
+		parent.add_child(v)
+
+		var top := HBoxContainer.new()
+		v.add_child(top)
+		var home_l := Label.new()
+		home_l.text = home.name
+		home_l.add_theme_font_size_override("font_size", 22)
+		home_l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		top.add_child(home_l)
+		live_score_label = Label.new()
+		live_score_label.text = "0 - 0"
+		live_score_label.add_theme_font_size_override("font_size", 26)
+		live_score_label.add_theme_color_override("font_color", COLOR_ACCENT)
+		top.add_child(live_score_label)
+		var away_l := Label.new()
+		away_l.text = away.name
+		away_l.add_theme_font_size_override("font_size", 22)
+		away_l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		away_l.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+		top.add_child(away_l)
+		live_minute_label = Label.new()
+		live_minute_label.text = "0'"
+		live_minute_label.add_theme_font_size_override("font_size", 18)
+		v.add_child(live_minute_label)
+		live_event_label = Label.new()
+		live_event_label.add_theme_color_override("font_color", COLOR_GOLD)
+		v.add_child(live_event_label)
+
+		var log_scroll := ScrollContainer.new()
+		log_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		v.add_child(log_scroll)
+		live_log = RichTextLabel.new()
+		live_log.bbcode_enabled = false
+		live_log.custom_minimum_size = Vector2(900, 260)
+		live_log.scroll_following = true
+		log_scroll.add_child(live_log)
+
+		var controls := HBoxContainer.new()
+		v.add_child(controls)
+		var kick_btn := Button.new()
+		kick_btn.text = "Coup d'envoi"
+		kick_btn.add_theme_color_override("font_color", COLOR_ACCENT)
+		controls.add_child(kick_btn)
+		var pause_btn := Button.new()
+		pause_btn.text = "Pause / Reprendre"
+		controls.add_child(pause_btn)
+		var speed := OptionButton.new()
+		for s in ["x1", "x3", "x8"]:
+			speed.add_item(s)
+		speed.select(0)
+		controls.add_child(speed)
+		var skip_btn := Button.new()
+		skip_btn.text = "Passer à la fin"
+		controls.add_child(skip_btn)
+		var view3d_btn := Button.new()
+		view3d_btn.text = "Vue 3D"
+		controls.add_child(view3d_btn)
+
+		var threed_holder := PanelContainer.new()
+		threed_holder.custom_minimum_size = Vector2(0, 340)
+		threed_holder.visible = false
+		v.add_child(threed_holder)
+
+		var tact_box := VBoxContainer.new()
+		v.add_child(tact_box)
+		tact_box.add_child(_header("Consignes en direct (effectives pour le reste du match)"))
+		var sliders := {}
+		var labels := {"mentality": "Mentalité", "pressing": "Pressing", "directness": "Jeu direct"}
+		for key in ["mentality", "pressing", "directness"]:
+			var sl := HSlider.new()
+			sl.min_value = 0
+			sl.max_value = 100
+			sl.value = int(TacticsManager.get_tactics(gs.manager_club())[key])
+			sl.custom_minimum_size = Vector2(260, 18)
+			var h := _row(str(labels[key]), sl)
+			tact_box.add_child(h)
+			sliders[key] = sl
+		var apply_t := Button.new()
+		apply_t.text = "Appliquer les consignes"
+		tact_box.add_child(apply_t)
+		apply_t.pressed.connect(func():
+			if live_state.is_empty():
+				return
+			MatchEngine.set_live_tactics(live_state, live_side, {
+				"mentality": int(sliders["mentality"].value),
+				"pressing": int(sliders["pressing"].value),
+				"directness": int(sliders["directness"].value),
+			})
+			_toast("Consignes appliquées."))
+
+		var quit_btn := Button.new()
+		quit_btn.text = "Quitter (le match sera joué jusqu'au bout)"
+		v.add_child(quit_btn)
+		quit_btn.pressed.connect(func():
+			if not live_state.is_empty():
+				while not bool(live_state["finished"]):
+					MatchEngine.advance(live_state, 1)
+				_live_finish())
+
+		kick_btn.pressed.connect(func():
+			live_running = true
+			_toast("Le match commence !"))
+		pause_btn.pressed.connect(func(): live_running = not live_running)
+		speed.item_selected.connect(func(idx: int): live_speed = [1.0, 3.0, 8.0][idx])
+		skip_btn.pressed.connect(func():
+			while not bool(live_state["finished"]):
+				MatchEngine.advance(live_state, 1)
+			_live_finish())
+		view3d_btn.pressed.connect(func():
+			if live_3d == null:
+				live_3d = Match3DView.new()
+				var svp := SubViewportContainer.new()
+				svp.stretch = true
+				svp.size_flags_vertical = Control.SIZE_EXPAND_FILL
+				var svp_v := SubViewport.new()
+				svp_v.own_world_3d = true
+				svp.add_child(svp_v)
+				svp_v.add_child(live_3d)
+				live_3d.setup(live_state)
+				threed_holder.add_child(svp)
+				threed_holder.visible = true)
+	)
+
+
+func _live_step() -> void:
+	if live_state.is_empty() or bool(live_state["finished"]):
+		return
+	var before := (live_state["events"] as Array).size()
+	MatchEngine.advance(live_state, 1)
+	var events: Array = live_state["events"]
+	if live_score_label != null:
+		live_score_label.text = "%d - %d" % [int(live_state["th"]["goals"]), int(live_state["ta"]["goals"])]
+		live_minute_label.text = "%d'" % int(live_state["minute"])
+	for i in range(before, events.size()):
+		var e: Dictionary = events[i]
+		if str(e["type"]) in ["but", "arret", "carton_jaune", "carton_rouge", "blessure", "remplacement", "tirs_au_but"]:
+			live_log.append_text("%d' — %s\n" % [int(e["minute"]), str(e["text"])])
+		if live_event_label != null and str(e["type"]) in ["but", "carton_rouge", "tirs_au_but"]:
+			live_event_label.text = str(e["text"])
+	if live_3d != null:
+		live_3d.state = live_state
+	if bool(live_state["finished"]):
+		_live_finish()
+
+
+func _live_finish() -> void:
+	live_running = false
+	if live_state.is_empty():
+		return
+	var result := MatchEngine.finalize(live_state)
+	live_state = {}
+	var res := CompetitionManager.complete_live_round(gs, result)
+	SaveManager.autosave(gs)
+	if live_3d != null:
+		live_3d.queue_free()
+		live_3d = null
+	if res.get("season_ended", false):
+		_toast("Saison terminée !")
+	_show_match_popup(result)
+	_show_hub()
 
 
 func _nav_button(parent: Control, label: String, action: Callable) -> void:
@@ -1083,10 +1286,23 @@ func _show_match_popup(result: Dictionary) -> void:
 		home_stats["fouls"], away_stats["fouls"], home_stats["distance"], away_stats["distance"]]))
 
 	box.add_child(_header("Chronologie"))
+	var chrono := VBoxContainer.new()
+	box.add_child(chrono)
+	var key_types: Array = ["but", "carton_rouge", "blessure", "suspension"]
 	var my_club_id := str(gs.career.get("club_id", ""))
-	for e in result["events"]:
-		if e["type"] in ["but", "carton_rouge", "blessure", "suspension"] or str(e["team"]) == my_club_id:
-			box.add_child(_label("%02d' %s" % [e["minute"], e["text"]]))
+	var render_chrono := func(highlights_only: bool) -> void:
+		for child in chrono.get_children():
+			chrono.remove_child(child)
+			child.queue_free()
+		for e in result["events"]:
+			if not highlights_only or e["type"] in key_types or str(e["team"]) == my_club_id:
+				chrono.add_child(_label("%02d' %s" % [e["minute"], e["text"]]))
+	render_chrono.call(true)
+	var filter_btn := CheckButton.new()
+	filter_btn.text = "Temps forts uniquement"
+	filter_btn.button_pressed = true
+	filter_btn.toggled.connect(func(on: bool): render_chrono.call(on))
+	box.add_child(filter_btn)
 
 	box.add_child(_header("Meilleures notes"))
 	var ratings: Array = []

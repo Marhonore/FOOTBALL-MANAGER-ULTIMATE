@@ -3,11 +3,15 @@ extends SceneTree
 func _initialize() -> void:
 	var gs := GameState.new()
 	WorldGenerator.generate_world(gs, 2027)
-	CareerManager.create_career(gs, {"manager_name": "Q", "nationality": "Valdoria", "age": 40, "difficulty": "normal", "club_id": str(gs.clubs.values()[0].id)})
+	CareerManager.create_career(gs, {"manager_name": "Q", "nationality": "France", "age": 40, "difficulty": "normal", "club_id": str(gs.clubs.values()[0].id)})
 	for i in 10:
 		CompetitionManager.play_round(gs)
 	var leagues := gs.leagues.values()
 	var l: League = leagues[0]
+	for lg in leagues:
+		if int(lg.tier) == 1:
+			l = lg
+			break
 	var rows := l.sorted_table()
 	print("=== %s après 10 journées ===" % l.name)
 	for i in 6:

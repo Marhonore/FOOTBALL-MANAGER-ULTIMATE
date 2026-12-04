@@ -1,4 +1,4 @@
-# GUIDE D'UTILISATION — FOOTBALL MANAGER ULTIMATE (Phases 1 et 2)
+# GUIDE D'UTILISATION — FOOTBALL MANAGER ULTIMATE (Phases 1 à 4, base)
 
 ## Menu principal
 
@@ -17,22 +17,38 @@ Barre supérieure : club, date, saison, confiance du board.
 
 - **Accueil** : prochain match, 5 derniers résultats, extrait du classement, objectif du board, indisponibles, finances, actualités.
 - **Effectif** : liste complète triable (note, âge, valeur, poste). Cliquez deux fois sur un joueur pour sa fiche : 32 attributs, contrat, saison, carrière, historique saison par saison.
-- **Classement** : tableaux complets des 4 championnats.
-- **Calendrier** : vos 26 journées avec résultats.
+- **Classement** : tableaux complets des 10 championnats (5 pays × 2 divisions, 150 clubs).
+- **Calendrier** : vos 38 journées avec résultats, plus les 4 tours de coupe nationale (semaines 8, 16, 24 et 32 — pas de championnat ces semaines-là).
 - **Finances** : trésorerie, budget transferts, masse salariale, stade, dernières écritures.
 - **Staff** : manager, DS, entraîneurs (leur niveau influence le développement des jeunes et la qualité des séances d'entraînement), médecin, kiné, analystes, recruteurs.
 - **Tactiques** : formation (7 disponibles), mentalité, pressing, jeu direct (curseurs 0-100), bloc défensif (bas / moyen / haut) — tout est réellement appliqué par le moteur de match. Composez votre onze poste par poste (les indisponibles sont remplacés automatiquement) et sauvegardez jusqu'à 3 plans tactiques.
 - **Entraînement** : séance hebdomadaire (équilibrée, physique, technique, tactique, défensive, offensive, coups de pied arrêtés, récupération, cohésion) et intensité (légère / normale / intense). Effets réels chaque semaine : attributs ciblés (jamais garantis), fatigue, risque de blessure, moral.
 - **Mercato** : état de la fenêtre (semaines 1-4 et 14-17, agents libres toute l'année), budget, recherche de joueurs avec filtre par poste, offre avec indemnité et salaire (respect strict du budget et des demandes), prolongations, mise sur la liste de transfert, résiliation (indemnité = 13 semaines de salaire), offres reçues à accepter/refuser, journal des transferts du monde.
 
-Bouton **Simuler la journée** : joue une journée entière dans les 4 championnats (tous les clubs évoluent même si vous ne les regardez pas), met à jour classements, statistiques, finances, blessures et sauvegarde automatiquement. Le détail de votre match s'affiche (chronologie, stats, xG, meilleures notes).
+Bouton **Simuler la journée** : joue une journée entière dans les 10 championnats (tous les clubs évoluent même si vous ne les regardez pas), met à jour classements, statistiques, finances, blessures et sauvegarde automatiquement. Votre match n'est pas joué à l'avance : il bascule sur l'écran **Match en direct** (voir ci-dessous). Les semaines de coupe jouent les 16èmes, 8èmes, quarts et demi-finales (puis la finale) des 5 coupes nationales.
+
+## Match en direct
+
+Votre match se dirige en temps réel :
+
+- **Coup d'envoi / Pause / Passer à la fin**, vitesses x1, x3, x8.
+- **Consignes à chaud** : mentalité, pressing, jeu direct et bloc défensif modifiables en cours de match (ils influencent le reste du match uniquement).
+- **Journal** : temps forts (buts, cartons rouges, blessures, occasions de votre club).
+- **Vue 3D** : basculez vers la présentation 3D du terrain (22 joueurs positionnés par formation, ballon, caméra TV). La vue 3D affiche l'état réel du moteur — elle ne peut pas changer le résultat.
+- Quitter l'écran joue automatiquement le match jusqu'à la fin et valide la journée.
+
+Après le coup de sifflet final : résumé complet (chronologie filtrable « temps forts », stats, xG, meilleures notes), puis la semaine avance.
+
+## Coupes nationales
+
+Chaque pays a sa coupe : 16 clubs (les 12 mieux classés de D1 + 4 de D2 selon la réputation), tirage au sort à chaque tour, match unique, **tirs au but** en cas de nul. Vainqueur : 2,5 M€ et un trophée ; finaliste : 1 M€. Une nouvelle édition est tirée à chaque saison.
 
 ## Règles du sport simulé
 
 - Compos : votre onze manuel si vous en définissez un (sinon automatique), 11 titulaires + 7 banc, un seul gardien, blessés et suspendus non sélectionnables, 3 remplacements (minutes 60/68/76 ou sur blessure).
 - Les consignes tactiques influencent réellement le match : mentalité (attaque/défense), pressing (interceptions, tacles, fautes, fatigue), jeu direct (occasions, passes), bloc (qualité des occasions).
 - Cartons : 3 suspensions automatiques (cumul 5, 8, 11 jaunes), rouge = 2 matchs.
-- Fin de saison : champion, meilleur buteur, montées/descentes (2↔2), progression/déclin des joueurs (dépend de l'âge, du temps de jeu et des entraîneurs — jamais garantie), retraites, arrivée de jeunes formés, reconduction ou expiration des contrats, nouveaux calendriers.
+- Fin de saison : champions et vainqueurs de coupes, meilleurs buteurs, montées/descentes (2↔2), progression/déclin des joueurs (dépend de l'âge, du temps de jeu et des entraîneurs — jamais garantie), retraites, arrivée de jeunes formés, reconduction ou expiration des contrats, nouveaux calendriers.
 - Une carrière peut durer des décennies : les générations se renouvellent.
 
 ## Sauvegardes
@@ -40,4 +56,6 @@ Bouton **Simuler la journée** : joue une journée entière dans les 4 championn
 - Auto à chaque journée + à la création de carrière.
 - Manuelle : bouton *Sauvegarder* (emplacement nommé club + saison).
 - Intégrité vérifiée à chaque écriture et lecture (SHA-256) ; si un fichier est corrompu, la copie `.bak` est restaurée automatiquement.
+- Si une sauvegarde contient un match en direct en attente, il est **relancé automatiquement** au retour au hub : aucune journée ne peut être perdue ou jouée deux fois.
+- Les sauvegardes créées avant l'arrivée du monde européen (anciens pays fictifs) ne sont plus compatibles : relancez une nouvelle carrière.
 - Les fichiers sont dans le dossier utilisateur Godot : `user://saves/` (sur Windows : `%APPDATA%/Godot/app_userdata/Football Manager Ultimate/saves/`).
