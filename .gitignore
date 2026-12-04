@@ -1,0 +1,5 @@
+.godot/
+*.tmp
+export/*.exe
+export/*.apk
+saves/
