@@ -3,12 +3,12 @@
  "full_name": "Faris Moumbagna",
  "display_name": "Faris Moumbagna",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "2000-07-01",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 26,
  "nationality": {
   "value": "Cameroun",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 185,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

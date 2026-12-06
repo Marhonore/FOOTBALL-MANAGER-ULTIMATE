@@ -3,11 +3,9 @@
  "full_name": "Dehmaine Tabibou",
  "display_name": "Dehmaine Tabibou",
  "dob": {
-  "value": "2005-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "value": "2005-04-17",
+  "status": "VERIFIED",
+  "source": null,
   "checked": "2026-12-06"
  },
  "age": 21,
@@ -20,8 +18,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 181,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

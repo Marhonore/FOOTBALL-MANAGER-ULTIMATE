@@ -3,12 +3,12 @@
  "full_name": "Dani Vivian",
  "display_name": "Dani Vivian",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "1999-07-05",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 27,
  "nationality": {
   "value": "Espagne",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 183,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

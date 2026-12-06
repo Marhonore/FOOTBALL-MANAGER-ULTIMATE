@@ -3,12 +3,12 @@
  "full_name": "Nikita Contini",
  "display_name": "Nikita Contini",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "1996-05-21",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 30,
  "nationality": {
   "value": "Ukraine",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 190,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -83,63 +83,63 @@
  "loan": null,
  "attributes": {
   "vitesse": {
-   "value": 53,
+   "value": 51,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "acceleration": {
-   "value": 54,
+   "value": 52,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "endurance": {
-   "value": 56,
+   "value": 54,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "force": {
-   "value": 67,
+   "value": 65,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "controle": {
-   "value": 60,
+   "value": 58,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "dribble": {
-   "value": 35,
+   "value": 33,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "passe_courte": {
-   "value": 61,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "passe_longue": {
    "value": 59,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
+  "passe_longue": {
+   "value": 57,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
   "vision": {
-   "value": 56,
+   "value": 54,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -153,49 +153,49 @@
    "checked": "2026-12-06"
   },
   "puissance_tir": {
-   "value": 53,
+   "value": 51,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "jeu_de_tete": {
-   "value": 62,
+   "value": 60,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "tacle": {
-   "value": 35,
+   "value": 33,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "interception": {
-   "value": 49,
+   "value": 47,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "placement": {
-   "value": 81,
+   "value": 79,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "reactivite": {
-   "value": 82,
+   "value": 80,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "gardiennage": {
-   "value": 76,
+   "value": 74,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -205,28 +205,28 @@
  "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
  "evaluation": {
   "overall": {
-   "value": 62,
+   "value": 60,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 64,
+   "value": 60,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "market_value_eur": {
-   "value": 441000,
+   "value": 200000,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "wage_week_eur": {
-   "value": 10780,
+   "value": 7920,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

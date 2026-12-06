@@ -8,18 +8,22 @@ DB = os.path.join(BASE, "..", "FOOTBALL_MANAGER_ULTIMATE_DATABASE")
 CONSULTED = "2026-12-06"
 UA = {"User-Agent": "FMU-database-research/1.0 (contact: local script)"}
 
-# 1) joueurs à compléter (nat OU dob OU taille manquantes)
+# 1) joueurs à compléter (nat OU dob OU taille manquantes) — FUSION avec les données existantes
 players = {}
+if os.path.exists(OUT):
+    players = json.load(open(OUT, encoding="utf-8"))
 pd = os.path.join(DB, "players")
+_added = 0
 for fn in os.listdir(pd):
     p = json.load(open(os.path.join(pd, fn)))
     need = (p["nationality"]["status"] == "UNKNOWN" or p["dob"]["status"] == "UNKNOWN"
             or p["height_cm"]["status"] == "UNKNOWN")
-    if need:
+    if need and p["full_name"] not in players:
         players[p["full_name"]] = {"club": p["club"]["current"], "nat": None, "dob": None,
                                    "height": None, "foot": None, "qid": None,
                                    "known_dob": p["dob"].get("value")}
-print("joueurs à compléter :", len(players))
+        _added += 1
+print("joueurs existants : %d | ajoutés depuis la base : %d" % (len(players) - _added, _added))
 
 NAMES = sorted(players)
 BATCH = 80

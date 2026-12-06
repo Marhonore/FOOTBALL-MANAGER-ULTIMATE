@@ -10,16 +10,17 @@
  },
  "age": 23,
  "nationality": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
-  "checked": "2026-12-06"
+  "value": "Brésil",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Wesley_(footballer,_born_2003)",
+  "checked": "2026-12-06",
+  "note": "Source consultée directement ; joueur identifié par correspondance de sa date de naissance."
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 178,
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Wesley_(footballer,_born_2003)",
   "checked": "2026-12-06"
  },
  "birthplace": {

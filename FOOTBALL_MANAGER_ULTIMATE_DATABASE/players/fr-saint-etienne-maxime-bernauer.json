@@ -4,10 +4,8 @@
  "display_name": "Maxime Bernauer",
  "dob": {
   "value": "1998-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q107691799",
   "checked": "2026-12-06"
  },
  "age": 28,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 186,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q107691799",
   "checked": "2026-12-06"
  },
  "birthplace": {

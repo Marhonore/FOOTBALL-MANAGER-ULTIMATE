@@ -3,12 +3,12 @@
  "full_name": "Javi Rueda",
  "display_name": "Javi Rueda",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "2002-05-08",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 24,
  "nationality": {
   "value": "Espagne",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 177,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -212,7 +212,7 @@
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 67,
+   "value": 70,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

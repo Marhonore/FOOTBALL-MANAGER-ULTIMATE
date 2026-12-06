@@ -1,0 +1,247 @@
+{
+ "id": "fr-lyon-malick-fofana",
+ "full_name": "Malick Fofana",
+ "display_name": "Malick Fofana",
+ "dob": {
+  "value": "2005-03-31",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q113133054,Q130458383",
+  "checked": "2026-12-06"
+ },
+ "age": 21,
+ "nationality": {
+  "value": "Belgique",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q113133054,Q130458383",
+  "checked": "2026-12-06"
+ },
+ "secondary_nationalities": [],
+ "height_cm": {
+  "value": 169,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q113133054,Q130458383",
+  "checked": "2026-12-06"
+ },
+ "birthplace": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "strong_foot": {
+  "value": "gauche",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "positions": {
+  "main": {
+   "value": "LW",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "secondary": {
+   "value": [
+    "RW"
+   ],
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club": {
+  "current": "Lyon",
+  "owner": null,
+  "id": "fr-lyon"
+ },
+ "shirt_number": {
+  "value": 11,
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "joined_date": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "previous_club": {
+  "value": "Gent",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "status": "squad",
+ "squad_role": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "loan": null,
+ "attributes": {
+  "vitesse": {
+   "value": 85,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "acceleration": {
+   "value": 75,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "endurance": {
+   "value": 75,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "force": {
+   "value": 58,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "controle": {
+   "value": 74,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "dribble": {
+   "value": 79,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_courte": {
+   "value": 66,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_longue": {
+   "value": 59,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "vision": {
+   "value": 72,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "finition": {
+   "value": 67,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "puissance_tir": {
+   "value": 68,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "jeu_de_tete": {
+   "value": 49,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "tacle": {
+   "value": 30,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "interception": {
+   "value": 45,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "placement": {
+   "value": 53,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "reactivite": {
+   "value": 60,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "gardiennage": {
+   "value": 30,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
+ "evaluation": {
+  "overall": {
+   "value": 61,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "potential": {
+   "value": 70,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "market_value_eur": {
+   "value": 22482500,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "wage_week_eur": {
+   "value": 9295,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "known_transfer_fee": {
+   "value": "€17M",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club_career": null,
+ "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+ "source_checked": "2026-12-06"
+}

@@ -3,11 +3,9 @@
  "full_name": "Yacine Titraoui",
  "display_name": "Yacine Titraoui",
  "dob": {
-  "value": "2003-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "value": "2003-07-26",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q109986890",
   "checked": "2026-12-06"
  },
  "age": 23,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 180,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q109986890",
   "checked": "2026-12-06"
  },
  "birthplace": {

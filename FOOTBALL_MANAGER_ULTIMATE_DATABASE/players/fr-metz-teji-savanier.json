@@ -3,11 +3,9 @@
  "full_name": "Téji Savanier",
  "display_name": "Téji Savanier",
  "dob": {
-  "value": "1992-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "value": "1991-12-22",
+  "status": "VERIFIED",
+  "source": null,
   "checked": "2026-12-06"
  },
  "age": 34,
@@ -20,8 +18,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 172,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

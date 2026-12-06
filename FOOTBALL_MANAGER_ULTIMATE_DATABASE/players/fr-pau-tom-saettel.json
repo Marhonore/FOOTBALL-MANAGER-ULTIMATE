@@ -3,11 +3,9 @@
  "full_name": "Tom Saettel",
  "display_name": "Tom Saettel",
  "dob": {
-  "value": "2005-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "value": "2005-06-19",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q112192572",
   "checked": "2026-12-06"
  },
  "age": 21,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 167,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q112192572",
   "checked": "2026-12-06"
  },
  "birthplace": {

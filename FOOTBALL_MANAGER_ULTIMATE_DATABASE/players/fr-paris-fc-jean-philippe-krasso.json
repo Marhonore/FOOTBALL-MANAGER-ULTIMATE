@@ -3,11 +3,9 @@
  "full_name": "Jean-Philippe Krasso",
  "display_name": "Jean-Philippe Krasso",
  "dob": {
-  "value": "1997-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/111817-paris-fc/",
+  "value": "1997-07-17",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q97349446",
   "checked": "2026-12-06"
  },
  "age": 29,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 187,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q97349446",
   "checked": "2026-12-06"
  },
  "birthplace": {

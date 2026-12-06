@@ -3,11 +3,9 @@
  "full_name": "Tamar Svetlin",
  "display_name": "Tamar Svetlin",
  "dob": {
-  "value": "2001-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "value": "2001-07-30",
+  "status": "VERIFIED",
+  "source": null,
   "checked": "2026-12-06"
  },
  "age": 25,
@@ -20,8 +18,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 177,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

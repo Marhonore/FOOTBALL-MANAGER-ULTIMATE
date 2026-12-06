@@ -3,14 +3,12 @@
  "full_name": "Ethan Ampadu",
  "display_name": "Ethan Ampadu",
  "dob": {
-  "value": "2001-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/8-leeds-united/",
+  "value": "2000-09-14",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q26250324",
   "checked": "2026-12-06"
  },
- "age": 25,
+ "age": 26,
  "nationality": {
   "value": "Pays de Galles",
   "status": "VERIFIED",
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 182,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q26250324",
   "checked": "2026-12-06"
  },
  "birthplace": {

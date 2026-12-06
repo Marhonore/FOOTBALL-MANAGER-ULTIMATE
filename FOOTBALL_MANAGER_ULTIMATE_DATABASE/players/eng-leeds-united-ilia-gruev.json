@@ -3,11 +3,9 @@
  "full_name": "Ilia Gruev",
  "display_name": "Ilia Gruev",
  "dob": {
-  "value": "2000-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/8-leeds-united/",
+  "value": "2000-05-06",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q66433945",
   "checked": "2026-12-06"
  },
  "age": 26,

@@ -3,12 +3,12 @@
  "full_name": "Federico Valverde",
  "display_name": "Federico Valverde",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "1998-07-22",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 28,
  "nationality": {
   "value": "Uruguay",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 182,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

@@ -3,11 +3,9 @@
  "full_name": "Jérémy Le Douaron",
  "display_name": "Jérémy Le Douaron",
  "dob": {
-  "value": "1998-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "value": "1998-04-21",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q95382799",
   "checked": "2026-12-06"
  },
  "age": 28,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 189,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q95382799",
   "checked": "2026-12-06"
  },
  "birthplace": {

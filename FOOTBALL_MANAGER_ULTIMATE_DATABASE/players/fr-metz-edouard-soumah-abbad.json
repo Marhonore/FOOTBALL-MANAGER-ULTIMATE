@@ -3,11 +3,9 @@
  "full_name": "Édouard Soumah-Abbad",
  "display_name": "Édouard Soumah-Abbad",
  "dob": {
-  "value": "2003-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "value": "2003-03-31",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q141496695",
   "checked": "2026-12-06"
  },
  "age": 23,

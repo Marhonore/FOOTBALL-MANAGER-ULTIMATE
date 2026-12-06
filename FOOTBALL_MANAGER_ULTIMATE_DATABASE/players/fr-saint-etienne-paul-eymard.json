@@ -3,11 +3,9 @@
  "full_name": "Paul Eymard",
  "display_name": "Paul Eymard",
  "dob": {
-  "value": "2008-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "value": "2008-01-05",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q134608437",
   "checked": "2026-12-06"
  },
  "age": 18,

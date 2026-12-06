@@ -3,11 +3,9 @@
  "full_name": "Kyllian Antonio",
  "display_name": "Kyllian Antonio",
  "dob": {
-  "value": "2008-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "value": "2008-01-04",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q133733095",
   "checked": "2026-12-06"
  },
  "age": 18,

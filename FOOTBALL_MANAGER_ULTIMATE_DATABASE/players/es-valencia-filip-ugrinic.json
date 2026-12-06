@@ -3,12 +3,12 @@
  "full_name": "Filip Ugrinić",
  "display_name": "Filip Ugrinić",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "1999-01-05",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 27,
  "nationality": {
   "value": "Suisse",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 184,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

@@ -3,11 +3,9 @@
  "full_name": "Brandon Bokangu",
  "display_name": "Brandon Bokangu",
  "dob": {
-  "value": "2000-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/62-en-avant-guingamp/",
+  "value": "1999-12-10",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q139709804",
   "checked": "2026-12-06"
  },
  "age": 26,

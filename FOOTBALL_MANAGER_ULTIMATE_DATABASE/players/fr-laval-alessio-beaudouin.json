@@ -3,11 +3,9 @@
  "full_name": "Alessio Beaudouin",
  "display_name": "Alessio Beaudouin",
  "dob": {
-  "value": "2005-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1814-laval-mfc/",
+  "value": "2005-04-30",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q122234770",
   "checked": "2026-12-06"
  },
  "age": 21,

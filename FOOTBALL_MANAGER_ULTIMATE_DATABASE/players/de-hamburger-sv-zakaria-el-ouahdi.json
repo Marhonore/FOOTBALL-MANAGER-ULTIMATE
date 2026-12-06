@@ -3,11 +3,9 @@
  "full_name": "Zakaria El Ouahdi",
  "display_name": "Zakaria El Ouahdi",
  "dob": {
-  "value": "2002-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/28-hamburger-sv/",
+  "value": "2001-12-31",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q108156269",
   "checked": "2026-12-06"
  },
  "age": 24,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 175,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q108156269",
   "checked": "2026-12-06"
  },
  "birthplace": {

@@ -3,12 +3,12 @@
  "full_name": "Urko González de Zárate",
  "display_name": "Urko González de Zárate",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "2001-03-20",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 25,
  "nationality": {
   "value": "Espagne",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 189,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

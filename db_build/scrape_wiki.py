@@ -161,6 +161,10 @@ def parse_squad(page, url):
             def g(ci):
                 return tds[ci] if ci is not None and ci < len(tds) else None
             play = g(c_play if c_play is not None else 1)
+            # retirer les notes de prêt/destinations AVANT l'extraction du nom :
+            # sans cela, cell_link attrape le lien du club destinataire
+            # quand le joueur n'a pas de lien wiki (ex. "(at Carrarese until 30 June 2027)")
+            play = re.sub(r"\s*\(\s*(?:<[^>]*>\s*)*at\b[^)]*\)", "", play)
             name = cell_link(play) or cell_text(play)
             if not name: continue
             name = re.sub(r"\s*\((?:footballer|soccer)[^)]*\)\s*$", "", name)

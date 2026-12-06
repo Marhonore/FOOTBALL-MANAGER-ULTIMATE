@@ -3,11 +3,9 @@
  "full_name": "Giulio Vinciati",
  "display_name": "Giulio Vinciati",
  "dob": {
-  "value": "2007-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "value": "2007-08-29",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q140855766",
   "checked": "2026-12-06"
  },
  "age": 19,

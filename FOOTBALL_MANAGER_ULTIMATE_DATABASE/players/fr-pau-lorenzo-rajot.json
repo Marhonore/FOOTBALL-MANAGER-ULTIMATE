@@ -3,14 +3,12 @@
  "full_name": "Lorenzo Rajot",
  "display_name": "Lorenzo Rajot",
  "dob": {
-  "value": "1998-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "value": "1997-10-13",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q38523692",
   "checked": "2026-12-06"
  },
- "age": 28,
+ "age": 29,
  "nationality": {
   "value": "France",
   "status": "VERIFIED",
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 180,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q38523692",
   "checked": "2026-12-06"
  },
  "birthplace": {

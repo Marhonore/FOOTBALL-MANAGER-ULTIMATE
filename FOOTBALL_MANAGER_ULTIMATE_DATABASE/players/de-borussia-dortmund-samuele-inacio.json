@@ -3,12 +3,12 @@
  "full_name": "Samuele Inácio",
  "display_name": "Samuele Inácio",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "2008-04-02",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 18,
  "nationality": {
   "value": "Italie",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 176,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -83,84 +83,84 @@
  "loan": null,
  "attributes": {
   "vitesse": {
-   "value": 76,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "acceleration": {
-   "value": 75,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "endurance": {
    "value": 68,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
+  "acceleration": {
+   "value": 67,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "endurance": {
+   "value": 60,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
   "force": {
-   "value": 73,
+   "value": 65,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "controle": {
-   "value": 80,
+   "value": 72,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "dribble": {
-   "value": 79,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "passe_courte": {
-   "value": 70,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "passe_longue": {
-   "value": 63,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "vision": {
    "value": 71,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
+  "passe_courte": {
+   "value": 62,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_longue": {
+   "value": 55,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "vision": {
+   "value": 63,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
   "finition": {
-   "value": 88,
+   "value": 80,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "puissance_tir": {
-   "value": 77,
+   "value": 69,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "jeu_de_tete": {
-   "value": 70,
+   "value": 62,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -174,21 +174,21 @@
    "checked": "2026-12-06"
   },
   "interception": {
-   "value": 36,
+   "value": 30,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "placement": {
-   "value": 77,
+   "value": 69,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "reactivite": {
-   "value": 70,
+   "value": 62,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -205,28 +205,28 @@
  "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
  "evaluation": {
   "overall": {
-   "value": 67,
+   "value": 60,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 69,
+   "value": 72,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "market_value_eur": {
-   "value": 1296000,
+   "value": 337500,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "wage_week_eur": {
-   "value": 19855,
+   "value": 7920,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

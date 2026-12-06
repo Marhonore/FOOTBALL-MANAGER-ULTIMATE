@@ -3,24 +3,23 @@
  "full_name": "Junior Dina Ebimbe",
  "display_name": "Junior Dina Ebimbe",
  "dob": {
-  "value": "2000-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge publié ; jour et mois inconnus.",
+  "value": "2000-11-21",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
  "age": 26,
  "nationality": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
-  "checked": "2026-12-06"
+  "value": "France",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q65951999",
+  "checked": "2026-12-06",
+  "note": "Source consultée directement ; joueur identifié par correspondance de sa date de naissance."
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 183,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

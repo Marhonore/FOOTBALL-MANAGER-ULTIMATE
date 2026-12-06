@@ -10,10 +10,11 @@
  },
  "age": 29,
  "nationality": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
-  "checked": "2026-12-06"
+  "value": "France",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q21621180",
+  "checked": "2026-12-06",
+  "note": "Source consultée directement ; joueur identifié par correspondance de sa date de naissance."
  },
  "secondary_nationalities": [],
  "height_cm": {

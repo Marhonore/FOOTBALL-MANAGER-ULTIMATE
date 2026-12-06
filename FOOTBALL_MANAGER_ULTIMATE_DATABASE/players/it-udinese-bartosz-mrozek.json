@@ -3,11 +3,9 @@
  "full_name": "Bartosz Mrozek",
  "display_name": "Bartosz Mrozek",
  "dob": {
-  "value": "2000-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "value": "2000-02-23",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q113170833",
   "checked": "2026-12-06"
  },
  "age": 26,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 191,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q113170833",
   "checked": "2026-12-06"
  },
  "birthplace": {

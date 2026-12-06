@@ -3,11 +3,9 @@
  "full_name": "Thibaud Garondo",
  "display_name": "Thibaud Garondo",
  "dob": {
-  "value": "2006-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "value": "2006-01-12",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q136309635",
   "checked": "2026-12-06"
  },
  "age": 20,

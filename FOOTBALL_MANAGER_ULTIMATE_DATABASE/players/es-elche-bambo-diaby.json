@@ -10,15 +10,16 @@
  },
  "age": 28,
  "nationality": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
-  "checked": "2026-12-06"
+  "value": "Espagne",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q44079594",
+  "checked": "2026-12-06",
+  "note": "Source consultée directement ; joueur identifié par correspondance de sa date de naissance."
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 188,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

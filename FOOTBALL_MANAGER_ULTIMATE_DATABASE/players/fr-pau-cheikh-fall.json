@@ -3,11 +3,9 @@
  "full_name": "Cheikh Fall",
  "display_name": "Cheikh Fall",
  "dob": {
-  "value": "2004-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "value": "2004-02-25",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q123553186",
   "checked": "2026-12-06"
  },
  "age": 22,

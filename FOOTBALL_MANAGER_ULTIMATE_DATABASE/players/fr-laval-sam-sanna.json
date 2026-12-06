@@ -3,11 +3,9 @@
  "full_name": "Sam Sanna",
  "display_name": "Sam Sanna",
  "dob": {
-  "value": "1999-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1814-laval-mfc/",
+  "value": "1999-03-08",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q97350737",
   "checked": "2026-12-06"
  },
  "age": 27,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 170,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q97350737",
   "checked": "2026-12-06"
  },
  "birthplace": {

@@ -10,10 +10,11 @@
  },
  "age": 22,
  "nationality": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
-  "checked": "2026-12-06"
+  "value": "Paraguay",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Julio_Enciso_(footballer,_born_2004)",
+  "checked": "2026-12-06",
+  "note": "Source consultée directement ; joueur identifié par correspondance de sa date de naissance."
  },
  "secondary_nationalities": [],
  "height_cm": {

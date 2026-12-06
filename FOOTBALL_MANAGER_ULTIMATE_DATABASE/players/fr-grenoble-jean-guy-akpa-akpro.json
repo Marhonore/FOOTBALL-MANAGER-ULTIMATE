@@ -3,11 +3,9 @@
  "full_name": "Jean-Guy Akpa Akpro",
  "display_name": "Jean-Guy Akpa Akpro",
  "dob": {
-  "value": "2005-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1805-grenoble-foot-38/",
+  "value": "2005-05-27",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q140953823",
   "checked": "2026-12-06"
  },
  "age": 21,

@@ -348,17 +348,6 @@
    "reliability": "fiable ; non officiel"
   },
   {
-   "id": "wiki-angers-2026-27",
-   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
-   "publisher": "Wikipedia (EN)",
-   "consulted": "2026-12-06",
-   "data": [
-    "effectif Angers : 34 joueurs (effectif publié)"
-   ],
-   "mode": "squad",
-   "reliability": "fiable ; non officiel"
-  },
-  {
    "id": "wiki-auxerre-2026-27",
    "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
    "publisher": "Wikipedia (EN)",
@@ -392,6 +381,17 @@
    "reliability": "fiable ; non officiel"
   },
   {
+   "id": "wiki-lens-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Lens : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
    "id": "wiki-lille-2026-27",
    "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
    "publisher": "Wikipedia (EN)",
@@ -403,23 +403,12 @@
    "reliability": "fiable ; non officiel"
   },
   {
-   "id": "wiki-lorient-2026-27",
-   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
-   "publisher": "Wikipedia (EN)",
-   "consulted": "2026-12-06",
-   "data": [
-    "effectif Lorient : 34 joueurs (effectif publié)"
-   ],
-   "mode": "squad",
-   "reliability": "fiable ; non officiel"
-  },
-  {
    "id": "wiki-lyon-2026-27",
-   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
    "publisher": "Wikipedia (EN)",
    "consulted": "2026-12-06",
    "data": [
-    "effectif Lyon : 34 joueurs (effectif publié)"
+    "effectif Lyon : 43 joueurs (effectif publié)"
    ],
    "mode": "squad",
    "reliability": "fiable ; non officiel"
@@ -442,6 +431,28 @@
    "consulted": "2026-12-06",
    "data": [
     "effectif Rennes : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-strasbourg-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Strasbourg : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-toulouse-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Toulouse : 34 joueurs (effectif publié)"
    ],
    "mode": "squad",
    "reliability": "fiable ; non officiel"
@@ -793,7 +804,7 @@
    "publisher": "Wikipedia (EN)",
    "consulted": "2026-12-06",
    "data": [
-    "effectif TSG Hoffenheim : 37 joueurs (effectif publié)"
+    "effectif TSG Hoffenheim : 38 joueurs (effectif publié)"
    ],
    "mode": "squad",
    "reliability": "fiable ; non officiel"
@@ -860,17 +871,6 @@
    "consulted": "2026-12-06",
    "data": [
     "effectif VfB Stuttgart : 36 joueurs (effectif publié)"
-   ],
-   "mode": "squad",
-   "reliability": "fiable ; non officiel"
-  },
-  {
-   "id": "wiki-dunkerque-2026-27",
-   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
-   "publisher": "Wikipedia (EN)",
-   "consulted": "2026-12-06",
-   "data": [
-    "effectif Dunkerque : 34 joueurs (effectif publié)"
    ],
    "mode": "squad",
    "reliability": "fiable ; non officiel"

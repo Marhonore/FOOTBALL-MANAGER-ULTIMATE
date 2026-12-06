@@ -3,14 +3,12 @@
  "full_name": "Fernando Dickes",
  "display_name": "Fernando Dickes",
  "dob": {
-  "value": "2008-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/28-hamburger-sv/",
+  "value": "2007-10-13",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q135393114",
   "checked": "2026-12-06"
  },
- "age": 18,
+ "age": 19,
  "nationality": {
   "value": "Allemagne",
   "status": "VERIFIED",

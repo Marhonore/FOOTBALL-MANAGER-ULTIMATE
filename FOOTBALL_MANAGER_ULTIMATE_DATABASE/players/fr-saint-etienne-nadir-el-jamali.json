@@ -3,11 +3,9 @@
  "full_name": "Nadir El Jamali",
  "display_name": "Nadir El Jamali",
  "dob": {
-  "value": "2007-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "value": "2007-04-17",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q135683215",
   "checked": "2026-12-06"
  },
  "age": 19,

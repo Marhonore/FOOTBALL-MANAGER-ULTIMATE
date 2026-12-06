@@ -3,11 +3,9 @@
  "full_name": "Jean-Tryfose Mambuku",
  "display_name": "Jean-Tryfose Mambuku",
  "dob": {
-  "value": "2008-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "value": "2008-07-08",
+  "status": "VERIFIED",
+  "source": null,
   "checked": "2026-12-06"
  },
  "age": 18,
@@ -20,8 +18,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 179,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

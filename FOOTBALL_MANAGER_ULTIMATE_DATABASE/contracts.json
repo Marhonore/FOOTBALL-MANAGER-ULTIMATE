@@ -2511,6 +2511,15 @@
   "checked": "2026-12-06"
  },
  {
+  "player_id": "fr-lyon-malick-fofana",
+  "player": "Malick Fofana",
+  "club": "Lyon",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
   "player_id": "es-barcelona-joan-garcia",
   "player": "Joan Garcia",
   "club": "Barcelona",
@@ -3822,6 +3831,258 @@
   "contract_end": "2031",
   "status": "VERIFIED",
   "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-dominik-greif",
+  "player": "Dominik Greif",
+  "club": "Lyon",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-justin-bengui",
+  "player": "Justin Bengui",
+  "club": "Lyon",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-remy-descamps",
+  "player": "Rémy Descamps",
+  "club": "Lyon",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-lassine-diarra",
+  "player": "Lassine Diarra",
+  "club": "Lyon",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-nicolas-tagliafico",
+  "player": "Nicolás Tagliafico",
+  "club": "Lyon",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-zachary-athekame",
+  "player": "Zachary Athekame",
+  "club": "Lyon",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-abner",
+  "player": "Abner",
+  "club": "Lyon",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-moussa-niakhate",
+  "player": "Moussa Niakhaté",
+  "club": "Lyon",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-felix-bacher",
+  "player": "Felix Bacher",
+  "club": "Lyon",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-ruben-kluivert",
+  "player": "Ruben Kluivert",
+  "club": "Lyon",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-clinton-mata",
+  "player": "Clinton Mata",
+  "club": "Lyon",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-mohamed-ouedraogo",
+  "player": "Mohamed Ouédraogo",
+  "club": "Lyon",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-noham-kamara",
+  "player": "Noham Kamara",
+  "club": "Lyon",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-mads-bidstrup",
+  "player": "Mads Bidstrup",
+  "club": "Lyon",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-tanner-tessmann",
+  "player": "Tanner Tessmann",
+  "club": "Lyon",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-corentin-tolisso",
+  "player": "Corentin Tolisso",
+  "club": "Lyon",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-pavel-sulc",
+  "player": "Pavel Šulc",
+  "club": "Lyon",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-khalis-merah",
+  "player": "Khalis Merah",
+  "club": "Lyon",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-tyler-morton",
+  "player": "Tyler Morton",
+  "club": "Lyon",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-noah-nartey",
+  "player": "Noah Nartey",
+  "club": "Lyon",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-ernest-nuamah",
+  "player": "Ernest Nuamah",
+  "club": "Lyon",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-keito-nakamura",
+  "player": "Keito Nakamura",
+  "club": "Lyon",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-lois-openda",
+  "player": "Loïs Openda",
+  "club": "Lyon",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-julien-duranville",
+  "player": "Julien Duranville",
+  "club": "Lyon",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-kail-boudache",
+  "player": "Kaïl Boudache",
+  "club": "Lyon",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-alejandro-gomes-rodriguez",
+  "player": "Alejandro Gomes Rodríguez",
+  "club": "Lyon",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-remi-himbert",
+  "player": "Rémi Himbert",
+  "club": "Lyon",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lyon-mathys-de-carvalho",
+  "player": "Mathys De Carvalho",
+  "club": "Lyon",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
   "checked": "2026-12-06"
  },
  {
@@ -9931,15 +10192,6 @@
   "player": "Jacopo Fazzini",
   "club": "Cagliari",
   "contract_end": "2030",
-  "status": "VERIFIED",
-  "source": "https://fifaindex.com/teams/1842-cagliari-calcio/",
-  "checked": "2026-12-06"
- },
- {
-  "player_id": "it-cagliari-alessandro-romano",
-  "player": "Alessandro Romano",
-  "club": "Cagliari",
-  "contract_end": "2027",
   "status": "VERIFIED",
   "source": "https://fifaindex.com/teams/1842-cagliari-calcio/",
   "checked": "2026-12-06"

@@ -10,16 +10,17 @@
  },
  "age": 21,
  "nationality": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
-  "checked": "2026-12-06"
+  "value": "Serbie",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Miodrag_Pivaš",
+  "checked": "2026-12-06",
+  "note": "Source consultée directement ; joueur identifié par correspondance de sa date de naissance."
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 188,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q127867854",
   "checked": "2026-12-06"
  },
  "birthplace": {

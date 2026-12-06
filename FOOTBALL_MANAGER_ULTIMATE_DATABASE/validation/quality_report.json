@@ -5,9 +5,9 @@
   "countries": 5,
   "competitions": 7,
   "clubs": 138,
-  "clubs_with_squad": 89,
-  "players": 2739,
-  "contracts": 1150,
+  "clubs_with_squad": 90,
+  "players": 2779,
+  "contracts": 1178,
   "loans": 24,
   "free_agents": 8,
   "staff": 16,
@@ -30,12 +30,13 @@
    "Manchester City": 26,
    "Newcastle United": 41,
    "Nottingham Forest": 32,
-   "Sunderland": 28,
+   "Sunderland": 27,
    "Tottenham Hotspur": 36,
-   "Angers": 33,
+   "Auxerre": 33,
    "Le Havre": 27,
    "Le Mans": 29,
    "Lens": 29,
+   "Lyon": 42,
    "Marseille": 22,
    "Monaco": 30,
    "Paris FC": 26,
@@ -59,7 +60,7 @@
    "Deportivo A Coruña": 29,
    "Elche": 28,
    "Espanyol": 28,
-   "Getafe": 35,
+   "Getafe": 34,
    "Málaga": 26,
    "Osasuna": 27,
    "Racing Santander": 26,
@@ -72,7 +73,7 @@
    "Villarreal": 30,
    "Atalanta": 26,
    "Bologna": 28,
-   "Cagliari": 28,
+   "Cagliari": 27,
    "Como": 26,
    "Fiorentina": 23,
    "Genoa": 48,
@@ -93,7 +94,7 @@
    "Eintracht Frankfurt": 35,
    "SC Freiburg": 26,
    "Hamburger SV": 29,
-   "TSG Hoffenheim": 37,
+   "TSG Hoffenheim": 38,
    "1. FC Köln": 32,
    "RB Leipzig": 36,
    "Bayer Leverkusen": 38,
@@ -132,15 +133,16 @@
   "Juventus": "squad",
   "AC Milan": "squad",
   "Napoli": "squad",
-  "Angers": "squad",
   "Auxerre": "squad",
   "Brest": "squad",
   "Le Havre": "squad",
+  "Lens": "squad",
   "Lille": "squad",
-  "Lorient": "squad",
   "Lyon": "squad",
   "Nice": "squad",
   "Rennes": "squad",
+  "Strasbourg": "squad",
+  "Toulouse": "squad",
   "Alavés": "squad",
   "Athletic Bilbao": "squad",
   "Celta Vigo": "squad",
@@ -179,7 +181,6 @@
   "Borussia Mönchengladbach": "squad",
   "Schalke 04": "squad",
   "VfB Stuttgart": "squad",
-  "Dunkerque": "squad",
   "Bournemouth": "apps_fallback"
  },
  "scraped_failures": [
@@ -203,6 +204,13 @@
    "error": "HTTP Error 404: Not Found"
   },
   {
+   "club": "Angers",
+   "title": [
+    "2026–27 Angers season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
    "club": "Le Mans",
    "title": [
     "2026–27 Le Mans season"
@@ -210,9 +218,9 @@
    "error": "aucune page avec effectif exploitable"
   },
   {
-   "club": "Lens",
+   "club": "Lorient",
    "title": [
-    "2026–27 Lens season"
+    "2026–27 Lorient season"
    ],
    "error": "aucune page avec effectif exploitable"
   },
@@ -220,20 +228,6 @@
    "club": "Paris FC",
    "title": [
     "2026–27 Paris FC season"
-   ],
-   "error": "aucune page avec effectif exploitable"
-  },
-  {
-   "club": "Strasbourg",
-   "title": [
-    "2026–27 Strasbourg season"
-   ],
-   "error": "aucune page avec effectif exploitable"
-  },
-  {
-   "club": "Toulouse",
-   "title": [
-    "2026–27 Toulouse season"
    ],
    "error": "aucune page avec effectif exploitable"
   },
@@ -347,6 +341,14 @@
    "error": "aucune page avec effectif exploitable"
   },
   {
+   "club": "Dunkerque",
+   "title": [
+    "2026–27 USL Dunkerque season",
+    "2026–27 Dunkerque season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
    "club": "Grenoble",
    "title": [
     "2026–27 Grenoble season"
@@ -378,8 +380,7 @@
   {
    "club": "Montpellier",
    "title": [
-    "2026–27 Montpellier season",
-    "2026–27 Top 14 season"
+    "2026–27 Montpellier season"
    ],
    "error": "aucune page avec effectif exploitable"
   },
@@ -458,9 +459,9 @@
   }
  ],
  "status_counts_all_fields": {
-  "VERIFIED": 18196,
-  "ESTIMATED": 58723,
-  "UNKNOWN": 16359
+  "VERIFIED": 21183,
+  "ESTIMATED": 59191,
+  "UNKNOWN": 14252
  },
  "notes": [
   "Effectifs issus des tableaux First-team squad des pages saison Wikipedia ; quand la page ne publie pas d'effectif, repli sur le tableau d'apparitions (joueurs transférés sortants exclus) — mode apps_fallback.",

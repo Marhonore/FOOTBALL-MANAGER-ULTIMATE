@@ -3,14 +3,12 @@
  "full_name": "Donatien Gomis",
  "display_name": "Donatien Gomis",
  "dob": {
-  "value": "1995-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/62-en-avant-guingamp/",
+  "value": "1994-11-07",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q113412899",
   "checked": "2026-12-06"
  },
- "age": 31,
+ "age": 32,
  "nationality": {
   "value": "Sénégal",
   "status": "VERIFIED",
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 188,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q113412899",
   "checked": "2026-12-06"
  },
  "birthplace": {

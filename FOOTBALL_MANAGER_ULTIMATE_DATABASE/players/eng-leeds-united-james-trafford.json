@@ -3,14 +3,12 @@
  "full_name": "James Trafford",
  "display_name": "James Trafford",
  "dob": {
-  "value": "2003-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/8-leeds-united/",
+  "value": "2002-10-10",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q107985608",
   "checked": "2026-12-06"
  },
- "age": 23,
+ "age": 24,
  "nationality": {
   "value": "Angleterre",
   "status": "VERIFIED",
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 197,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q107985608",
   "checked": "2026-12-06"
  },
  "birthplace": {

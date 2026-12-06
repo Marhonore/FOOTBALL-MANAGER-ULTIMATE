@@ -3,11 +3,9 @@
  "full_name": "Pape Moussa Fall",
  "display_name": "Pape Moussa Fall",
  "dob": {
-  "value": "2004-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "value": "2004-07-04",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q135401555",
   "checked": "2026-12-06"
  },
  "age": 22,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 203,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q135401555",
   "checked": "2026-12-06"
  },
  "birthplace": {

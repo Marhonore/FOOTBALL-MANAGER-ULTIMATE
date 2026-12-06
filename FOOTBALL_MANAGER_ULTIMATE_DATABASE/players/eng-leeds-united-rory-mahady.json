@@ -3,11 +3,9 @@
  "full_name": "Rory Mahady",
  "display_name": "Rory Mahady",
  "dob": {
-  "value": "2006-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/8-leeds-united/",
+  "value": "2006-08-16",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q132732272",
   "checked": "2026-12-06"
  },
  "age": 20,

@@ -3,14 +3,12 @@
  "full_name": "Thibault Delphis",
  "display_name": "Thibault Delphis",
  "dob": {
-  "value": "2003-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "value": "2002-10-05",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q131631660",
   "checked": "2026-12-06"
  },
- "age": 23,
+ "age": 24,
  "nationality": {
   "value": "France",
   "status": "VERIFIED",

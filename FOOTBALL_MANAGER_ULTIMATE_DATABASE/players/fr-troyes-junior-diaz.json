@@ -3,11 +3,9 @@
  "full_name": "Junior Diaz",
  "display_name": "Junior Diaz",
  "dob": {
-  "value": "2003-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "value": "2003-07-23",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q129259885",
   "checked": "2026-12-06"
  },
  "age": 23,

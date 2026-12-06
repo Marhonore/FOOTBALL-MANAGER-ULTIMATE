@@ -3,11 +3,9 @@
  "full_name": "Ruben Aguilar",
  "display_name": "Ruben Aguilar",
  "dob": {
-  "value": "1993-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "value": "1993-04-26",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q20090069",
   "checked": "2026-12-06"
  },
  "age": 33,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 170,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q20090069",
   "checked": "2026-12-06"
  },
  "birthplace": {

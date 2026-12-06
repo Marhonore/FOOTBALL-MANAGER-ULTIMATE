@@ -3,10 +3,8 @@
  "full_name": "Àlex Campos",
  "display_name": "Àlex Campos",
  "dob": {
-  "value": "2008-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge publié ; jour et mois inconnus.",
+  "value": "2008-02-02",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -19,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 185,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

@@ -603,7 +603,17 @@ for _nm, _rs in _by_name.items():
                                  "kept_club": _keep["club"],
                                  "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"})
 P = newP
+# filet de sécurité : aucune fiche joueur ne peut porter le nom d'un club connu
+# (artefact de parsing des sections de prêts, si le correctif du scraper passe à côté)
+_clubnames = set(norm(c["name"]) for c in CLUBS)
+for _lg in SCR["leagues"].values():
+    for _t in _lg["teams"]:
+        _clubnames.add(norm(_t["name"]))
+_badclub = [r for r in P if norm(r["name"]) in _clubnames and not r.get("dob")]
+if _badclub:
+    P = [r for r in P if not (norm(r["name"]) in _clubnames and not r.get("dob"))]
 used_ids = {}
+ENR_DOB_IDS = set()  # joueurs dont la date de naissance vient d'une entrée Wikidata appariée par nom seul
 for rec in P:
     club_name = rec["club"]; cid = CLUB_IDS[club_name]
     src = SCR_SRC.get(club_name) or {"Arsenal": SRC_ARS, "Liverpool": SRC_LIV, "Hull City": SRC_HUL}[club_name]
@@ -622,11 +632,18 @@ for rec in P:
     _qurl = ("https://www.wikidata.org/wiki/%s" % enr["qid"]) if (enr and enr.get("qid")) else None
     if enr:
         _conflict = bool(enr.get("known_dob") and rec["dob"] and str(enr["known_dob"])[:4] != str(rec["dob"])[:4])
-        if not _conflict:
+        # garde anti-homonymes : si l'âge de la source contredit l'entrée Wikidata de plus de 2 ans,
+        # il s'agit probablement d'une autre personne (ex. deux "Alessandro Romano") -> on n'enrichit pas
+        if (not _conflict and enr.get("dob") and isinstance(rec.get("age"), int)
+                and abs(age(enr["dob"]) - rec["age"]) > 2):
+            enr = None
+            _qurl = None
+        if enr and not _conflict:
             if enr.get("nat") and not rec["nat"]:
                 rec["nat"] = NAT_EN2FR.get(enr["nat"], enr["nat"])
             if enr.get("dob") and not rec["dob"]:
                 rec["dob"] = enr["dob"]
+                rec["_enr_dob"] = True  # date venue d'une entrée Wikidata appariée par nom seul (susceptible d'homonymie)
             if enr.get("height") and not rec["h"]:
                 rec["h"] = enr["height"]
     a = age(rec["dob"]) if rec["dob"] else rec.get("age")
@@ -686,6 +703,8 @@ for rec in P:
                             "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
                             "source": None, "checked": CONSULTED}
     players.append(p)
+    if rec.get("_enr_dob"):
+        ENR_DOB_IDS.add(pid)
     if contract_extra or rec["cend"]:
         contracts.append({"player_id": pid, "player": rec["name"], "club": club_name,
                           "contract_end": (contract_extra or rec["cend"]),
@@ -750,6 +769,17 @@ if os.path.isdir(FIFA_DIR):
                             or abs((_q.get("age") or 0) - rec["age"]) <= 1):
                         ex = _q
                         break
+            if not ex:
+                # collision d'homonymes Wikidata : la date collée par nom seul est contredite
+                # par un écart d'âge > 15 ans avec FC 27 -> on fusionne et on réestime l'âge
+                for _q in GLOB.get(norm(nm), []):
+                    if (_q["id"] in ENR_DOB_IDS and isinstance(rec.get("age"), int)
+                            and _q.get("age") is not None and abs(_q["age"] - rec["age"]) > 15):
+                        ex = _q
+                        ex["dob"] = {"value": None, "status": "UNKNOWN", "source": None, "checked": CONSULTED,
+                                     "note": "Date de naissance Wikidata écartée : elle correspondait à un homonyme (écart d'âge incompatible avec FC 27)."}
+                        ex["age"] = None
+                        break
             if ex:
                 ex["evaluation"]["overall"] = {"value": rec["ovr"], "status": "VERIFIED",
                                                "note": "Note globale FC 27 (EA Sports) via FIFA Index.",
@@ -783,7 +813,14 @@ if os.path.isdir(FIFA_DIR):
                 pid_base = "%s-%s" % (cid, slug(nm))
                 used_ids[pid_base] = used_ids.get(pid_base, 0) + 1
                 npid = pid_base if used_ids[pid_base] == 1 else "%s-%d" % (pid_base, used_ids[pid_base])
+                enr2 = ENR_BY_KEY.get(norm(nm))
+                # garde anti-homonymes : l'entrée Wikidata doit correspondre à l'âge FC 27
+                if (enr2 and enr2.get("dob") and isinstance(rec.get("age"), int)
+                        and abs(age(enr2["dob"]) - rec["age"]) > 2):
+                    enr2 = None
                 aa = rec.get("age")
+                if enr2 and enr2.get("dob"):
+                    aa = age(enr2["dob"])  # date de naissance vérifiée Wikidata/Wikipedia
                 attrs = estimate_attributes(npid, mp, aa)
                 # recalage : la moyenne pondérée des attributs suit la note FC 27 vérifiée
                 _ov0 = overall_of(attrs, mp)
@@ -793,15 +830,26 @@ if os.path.isdir(FIFA_DIR):
                         attrs[_k]["value"] = max(30, min(95, attrs[_k]["value"] + _delta))
                 np = {
                     "id": npid, "full_name": nm, "display_name": nm,
-                    "dob": ({"value": "%d-07-01" % (2026 - aa), "status": "ESTIMATED", "confidence": "low",
+                    "dob": ({"value": enr2["dob"], "status": "VERIFIED",
+                             "source": ("https://www.wikidata.org/wiki/%s" % enr2["qid"]) if enr2.get("qid") else None,
+                             "checked": CONSULTED}
+                            if (enr2 and enr2.get("dob")) else
+                            {"value": "%d-07-01" % (2026 - aa), "status": "ESTIMATED", "confidence": "low",
                              "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
                              "source": furl, "checked": CONSULTED} if isinstance(aa, int) else U()),
                     "age": aa,
                     "nationality": ({"value": NAT_EN2FR.get(rec["nat"], rec["nat"]), "status": "VERIFIED",
                                      "note": "FIFA Index (FC 27).", "source": furl, "checked": CONSULTED}
-                                    if rec.get("nat") else U()),
+                                    if rec.get("nat") else
+                                    {"value": NAT_EN2FR.get(enr2["nat"], enr2["nat"]), "status": "VERIFIED",
+                                     "source": ("https://www.wikidata.org/wiki/%s" % enr2["qid"]) if enr2.get("qid") else None,
+                                     "checked": CONSULTED}
+                                    if (enr2 and enr2.get("nat")) else U()),
                     "secondary_nationalities": [],
-                    "height_cm": U(), "birthplace": U(),
+                    "height_cm": ({"value": enr2["height"], "status": "VERIFIED",
+                                   "source": ("https://www.wikidata.org/wiki/%s" % enr2["qid"]) if enr2.get("qid") else None,
+                                   "checked": CONSULTED} if (enr2 and enr2.get("height")) else U()),
+                    "birthplace": U(),
                     "strong_foot": {"value": ("droit" if (h32(npid + "foot") % 100) < 74 else "gauche"),
                                     "status": "ESTIMATED", "confidence": "low",
                                     "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels).",
@@ -850,6 +898,29 @@ if os.path.isdir(FIFA_DIR):
     w("clubs.json", CLUBS)
     for c in CLUBS:
         w("clubs/%s.json" % c["id"], c)
+
+# corrections ciblées Wikidata/Wikipedia (nationalité résiduelle, et dob/height vérifiées au passage)
+_OV_F = os.path.join(os.path.dirname(os.path.abspath(__file__)), "scraped", "nat_overrides.json")
+if os.path.exists(_OV_F):
+    _OV = json.load(open(_OV_F, encoding="utf-8"))
+    for p in players:
+        _o = _OV.get(norm(p["full_name"]))
+        if not _o:
+            continue
+        _osrc = _o.get("source") or (("https://www.wikidata.org/wiki/%s" % _o["qid"]) if _o.get("qid") else None)
+        if p["nationality"]["status"] == "UNKNOWN" and _o.get("nat"):
+            _nnote = "Source consultée directement ; joueur identifié par correspondance de sa date de naissance."
+            if _o.get("note"):
+                _nnote += " " + _o["note"]
+            p["nationality"] = {"value": NAT_EN2FR.get(_o["nat"], _o["nat"]), "status": "VERIFIED",
+                                "source": _osrc, "checked": CONSULTED, "note": _nnote}
+        if _o.get("dob") and (p["dob"]["status"] != "VERIFIED" or p["dob"].get("value") != _o["dob"]):
+            _old = p["dob"].get("value")
+            p["dob"] = {"value": _o["dob"], "status": "VERIFIED", "source": _osrc, "checked": CONSULTED,
+                        "note": ("Corrigée : les sources discordaient (valeur précédente : %s)." % _old) if _old else None}
+            p["age"] = age(_o["dob"])
+        if _o.get("height") and p["height_cm"]["status"] == "UNKNOWN":
+            p["height_cm"] = {"value": int(_o["height"]), "status": "VERIFIED", "source": _osrc, "checked": CONSULTED}
 
 with_squad_ids = set(p["club"]["id"] for p in players)
 w("players.json", players)
@@ -1038,6 +1109,7 @@ w("validation/missing_data.json", {
     "squads_derived_from_appearances": [cn for cn, m in SCR_MODES.items() if m == "apps_fallback"],
     "scraped_duplicates_skipped": SKIPPED_DUP,
     "multi_club_players_merged": MULTI_CLUB_DUPES,
+    "records_with_club_name_dropped": ("%d lignes de prêt écartées : le nom extrait était un club (artefact de parsing)" % len(_badclub)),
     "partially_covered_countries": partially_covered,
     "known_field_gaps": missing[:400],
     "known_field_gaps_count": len(missing),

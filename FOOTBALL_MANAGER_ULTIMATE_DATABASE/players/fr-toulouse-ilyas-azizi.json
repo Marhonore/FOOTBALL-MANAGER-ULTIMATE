@@ -3,11 +3,9 @@
  "full_name": "Ilyas Azizi",
  "display_name": "Ilyas Azizi",
  "dob": {
-  "value": "2008-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "value": "2008-04-13",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q134570389",
   "checked": "2026-12-06"
  },
  "age": 18,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 173,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q134570389",
   "checked": "2026-12-06"
  },
  "birthplace": {

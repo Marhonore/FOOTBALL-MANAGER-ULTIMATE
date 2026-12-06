@@ -3,11 +3,9 @@
  "full_name": "Alexis Mirbach",
  "display_name": "Alexis Mirbach",
  "dob": {
-  "value": "2005-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "value": "2005-03-04",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q129193095",
   "checked": "2026-12-06"
  },
  "age": 21,

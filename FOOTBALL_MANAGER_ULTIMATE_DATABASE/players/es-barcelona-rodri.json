@@ -3,16 +3,18 @@
  "full_name": "Rodri",
  "display_name": "Rodri",
  "dob": {
-  "value": "1934-03-08",
-  "status": "VERIFIED",
-  "source": "https://www.wikidata.org/wiki/Q101251126,Q113826249,Q118105376,Q1442198,Q20994118,Q2411076,Q40128338,Q7357450",
+  "value": "1996-07-01",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Année de naissance déduite de l'âge publié ; jour et mois inconnus.",
+  "source": null,
   "checked": "2026-12-06"
  },
- "age": 92,
+ "age": 30,
  "nationality": {
   "value": "Espagne",
   "status": "VERIFIED",
-  "source": "https://www.wikidata.org/wiki/Q101251126,Q113826249,Q118105376,Q1442198,Q20994118,Q2411076,Q40128338,Q7357450",
+  "source": null,
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -83,112 +85,112 @@
  "loan": null,
  "attributes": {
   "vitesse": {
-   "value": 60,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "acceleration": {
-   "value": 60,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "endurance": {
-   "value": 74,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "force": {
    "value": 63,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
+  "acceleration": {
+   "value": 63,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "endurance": {
+   "value": 77,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "force": {
+   "value": 66,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
   "controle": {
-   "value": 74,
+   "value": 77,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "dribble": {
-   "value": 71,
+   "value": 74,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "passe_courte": {
-   "value": 78,
+   "value": 81,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "passe_longue": {
-   "value": 75,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "vision": {
    "value": 78,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
+  "vision": {
+   "value": 81,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
   "finition": {
-   "value": 48,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "puissance_tir": {
-   "value": 62,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "jeu_de_tete": {
    "value": 51,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
+  "puissance_tir": {
+   "value": 65,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "jeu_de_tete": {
+   "value": 54,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
   "tacle": {
-   "value": 56,
+   "value": 59,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "interception": {
-   "value": 57,
+   "value": 60,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "placement": {
-   "value": 68,
+   "value": 71,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "reactivite": {
-   "value": 67,
+   "value": 70,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -205,14 +207,14 @@
  "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
  "evaluation": {
   "overall": {
-   "value": 63,
+   "value": 66,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 63,
+   "value": 66,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -226,7 +228,7 @@
    "checked": "2026-12-06"
   },
   "wage_week_eur": {
-   "value": 12375,
+   "value": 17820,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

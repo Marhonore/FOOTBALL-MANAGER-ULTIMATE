@@ -3,14 +3,12 @@
  "full_name": "Adam El Ouali",
  "display_name": "Adam El Ouali",
  "dob": {
-  "value": "2007-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "value": "2006-10-14",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q140633402",
   "checked": "2026-12-06"
  },
- "age": 19,
+ "age": 20,
  "nationality": {
   "value": "France",
   "status": "VERIFIED",
@@ -200,7 +198,7 @@
    "checked": "2026-12-06"
   },
   "gardiennage": {
-   "value": 31,
+   "value": 30,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

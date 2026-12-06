@@ -3,14 +3,12 @@
  "full_name": "Yoan Koré",
  "display_name": "Yoan Koré",
  "dob": {
-  "value": "2005-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/111817-paris-fc/",
+  "value": "2004-11-16",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q108649628",
   "checked": "2026-12-06"
  },
- "age": 21,
+ "age": 22,
  "nationality": {
   "value": "France",
   "status": "VERIFIED",
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 187,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q108649628",
   "checked": "2026-12-06"
  },
  "birthplace": {

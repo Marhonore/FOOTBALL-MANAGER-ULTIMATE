@@ -3,12 +3,12 @@
  "full_name": "José Gragera",
  "display_name": "José Gragera",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "2000-05-14",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 26,
  "nationality": {
   "value": "Espagne",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 186,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

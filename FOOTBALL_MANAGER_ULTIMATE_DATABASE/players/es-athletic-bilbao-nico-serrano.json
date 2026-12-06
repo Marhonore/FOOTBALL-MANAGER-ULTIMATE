@@ -3,12 +3,12 @@
  "full_name": "Nico Serrano",
  "display_name": "Nico Serrano",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "2003-03-05",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 23,
  "nationality": {
   "value": "Espagne",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 176,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -212,14 +212,14 @@
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 68,
+   "value": 71,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "market_value_eur": {
-   "value": 1089000,
+   "value": 1633500,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

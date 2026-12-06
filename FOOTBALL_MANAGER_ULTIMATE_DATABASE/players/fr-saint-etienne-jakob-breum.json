@@ -3,14 +3,12 @@
  "full_name": "Jakob Breum",
  "display_name": "Jakob Breum",
  "dob": {
-  "value": "2004-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "value": "2003-11-17",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q96361481",
   "checked": "2026-12-06"
  },
- "age": 22,
+ "age": 23,
  "nationality": {
   "value": "Danemark",
   "status": "VERIFIED",
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 178,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q96361481",
   "checked": "2026-12-06"
  },
  "birthplace": {
@@ -200,7 +198,7 @@
    "checked": "2026-12-06"
   },
   "gardiennage": {
-   "value": 43,
+   "value": 39,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

@@ -3,12 +3,12 @@
  "full_name": "Pepelu",
  "display_name": "Pepelu",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "1998-08-11",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 28,
  "nationality": {
   "value": "Espagne",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 185,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

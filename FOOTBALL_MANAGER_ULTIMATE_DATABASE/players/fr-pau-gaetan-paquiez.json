@@ -3,11 +3,9 @@
  "full_name": "Gaëtan Paquiez",
  "display_name": "Gaëtan Paquiez",
  "dob": {
-  "value": "1994-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "value": "1994-02-15",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q23884525",
   "checked": "2026-12-06"
  },
  "age": 32,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 182,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q23884525",
   "checked": "2026-12-06"
  },
  "birthplace": {

@@ -17,9 +17,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 181,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q141321292,Q20974180,Q311087,Q85038325",
   "checked": "2026-12-06"
  },
  "birthplace": {

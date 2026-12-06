@@ -3,14 +3,12 @@
  "full_name": "Daniel Heuer Fernandes",
  "display_name": "Daniel Heuer Fernandes",
  "dob": {
-  "value": "1993-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/28-hamburger-sv/",
+  "value": "1992-11-13",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q15120696",
   "checked": "2026-12-06"
  },
- "age": 33,
+ "age": 34,
  "nationality": {
   "value": "Portugal",
   "status": "VERIFIED",
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 188,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q15120696",
   "checked": "2026-12-06"
  },
  "birthplace": {

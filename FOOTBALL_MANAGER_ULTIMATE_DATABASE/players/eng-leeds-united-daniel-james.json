@@ -3,14 +3,12 @@
  "full_name": "Daniel James",
  "display_name": "Daniel James",
  "dob": {
-  "value": "1998-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/8-leeds-united/",
+  "value": "1997-11-10",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q30689579",
   "checked": "2026-12-06"
  },
- "age": 28,
+ "age": 29,
  "nationality": {
   "value": "Pays de Galles",
   "status": "VERIFIED",

@@ -3,12 +3,12 @@
  "full_name": "Mujaid Sadick",
  "display_name": "Mujaid Sadick",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "2000-03-14",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 26,
  "nationality": {
   "value": "Espagne",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 185,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

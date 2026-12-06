@@ -3,12 +3,12 @@
  "full_name": "Arnau Tenas",
  "display_name": "Arnau Tenas",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "2001-05-30",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 25,
  "nationality": {
   "value": "Espagne",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 185,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

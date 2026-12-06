@@ -5,20 +5,20 @@
  "dob": {
   "value": "1997-01-30",
   "status": "VERIFIED",
-  "source": "https://www.wikidata.org/wiki/Q37506695",
+  "source": null,
   "checked": "2026-12-06"
  },
  "age": 29,
  "nationality": {
   "value": "Espagne",
   "status": "VERIFIED",
-  "source": "https://www.wikidata.org/wiki/Q37506695",
+  "source": null,
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 186,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },

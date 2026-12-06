@@ -3,11 +3,9 @@
  "full_name": "Louis Mafouta",
  "display_name": "Louis Mafouta",
  "dob": {
-  "value": "1994-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1739-le-mans-fc/",
+  "value": "1994-07-02",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q50505421",
   "checked": "2026-12-06"
  },
  "age": 32,
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 186,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q50505421",
   "checked": "2026-12-06"
  },
  "birthplace": {

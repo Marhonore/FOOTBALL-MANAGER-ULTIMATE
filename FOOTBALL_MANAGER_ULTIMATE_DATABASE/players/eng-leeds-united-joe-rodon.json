@@ -3,14 +3,12 @@
  "full_name": "Joe Rodon",
  "display_name": "Joe Rodon",
  "dob": {
-  "value": "1998-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/8-leeds-united/",
+  "value": "1997-10-22",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q47658470",
   "checked": "2026-12-06"
  },
- "age": 28,
+ "age": 29,
  "nationality": {
   "value": "Pays de Galles",
   "status": "VERIFIED",
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 193,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q47658470",
   "checked": "2026-12-06"
  },
  "birthplace": {

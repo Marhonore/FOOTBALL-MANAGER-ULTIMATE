@@ -3,12 +3,12 @@
  "full_name": "Emil Audero",
  "display_name": "Emil Audero",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "1997-01-18",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 29,
  "nationality": {
   "value": "IDN",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 192,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -212,7 +212,7 @@
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 65,
+   "value": 63,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

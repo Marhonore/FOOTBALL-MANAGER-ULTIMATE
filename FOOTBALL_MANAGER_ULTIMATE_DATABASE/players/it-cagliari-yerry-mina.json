@@ -3,14 +3,12 @@
  "full_name": "Yerry Mina",
  "display_name": "Yerry Mina",
  "dob": {
-  "value": "1995-07-01",
-  "status": "ESTIMATED",
-  "confidence": "low",
-  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
-  "source": "https://fifaindex.com/teams/1842-cagliari-calcio/",
+  "value": "1994-09-23",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q16648816",
   "checked": "2026-12-06"
  },
- "age": 31,
+ "age": 32,
  "nationality": {
   "value": "Colombie",
   "status": "VERIFIED",
@@ -20,9 +18,9 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": 195,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q16648816",
   "checked": "2026-12-06"
  },
  "birthplace": {

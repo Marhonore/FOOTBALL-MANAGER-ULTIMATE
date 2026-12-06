@@ -3,12 +3,12 @@
  "full_name": "Hamed Traorè",
  "display_name": "Hamed Traorè",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "2000-02-16",
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 26,
  "nationality": {
   "value": "Côte d'Ivoire",
   "status": "VERIFIED",
@@ -17,8 +17,8 @@
  },
  "secondary_nationalities": [],
  "height_cm": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": 184,
+  "status": "VERIFIED",
   "source": null,
   "checked": "2026-12-06"
  },
