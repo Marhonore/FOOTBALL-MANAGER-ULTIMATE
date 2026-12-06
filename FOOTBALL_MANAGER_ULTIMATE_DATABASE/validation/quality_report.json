@@ -1,0 +1,39 @@
+{
+ "generated": "2026-12-06",
+ "lot": "Lot 1 — Angleterre, Premier League 2026-27",
+ "counts": {
+  "countries": 1,
+  "competitions": 1,
+  "clubs": 20,
+  "players": 95,
+  "contracts": 62,
+  "loans": 24,
+  "free_agents": 8,
+  "staff": 16,
+  "national_teams": 0,
+  "players_by_club": {
+   "Arsenal": 27,
+   "Hull City": 33,
+   "Liverpool": 35
+  }
+ },
+ "status_counts_all_fields": {
+  "VERIFIED": 964,
+  "ESTIMATED": 1995,
+  "UNKNOWN": 557
+ },
+ "notes": [
+  "VERIFIED = confirmé par une source listée dans sources.json (consultée le 2026-12-06).",
+  "ESTIMATED = estimation clairement identifiée (attributs de jeu, note, potentiel, valeur, salaire) — jamais des données officielles.",
+  "UNKNOWN = information indisponible dans les sources ; remplacée par aucune invention."
+ ],
+ "controls": {
+  "doublons_ids": true,
+  "doublons_joueurs": true,
+  "clubs_valides": true,
+  "dates_naissance_valides": true,
+  "attributs_dans_bornes": true,
+  "erreurs": [],
+  "doublons": []
+ }
+}

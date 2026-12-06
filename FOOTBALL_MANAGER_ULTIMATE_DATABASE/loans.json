@@ -1,0 +1,218 @@
+[
+ {
+  "player": "Ethan Nwaneri",
+  "owner": "Arsenal",
+  "current": "Borussia Dortmund",
+  "since": "2026-09-01",
+  "until": "fin de saison 2026-27",
+  "fee": "4.3M GBP",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+ },
+ {
+  "player": "Tommy Setford",
+  "owner": "Arsenal",
+  "current": "Stevenage",
+  "since": "2026",
+  "until": "fin de saison 2026-27",
+  "fee": "gratuit",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+ },
+ {
+  "player": "Ismeal Kabia",
+  "owner": "Arsenal",
+  "current": "St Mirren",
+  "since": "2026-08-15",
+  "until": "fin de saison 2026-27",
+  "fee": "gratuit",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+ },
+ {
+  "player": "Khari Ranson",
+  "owner": "Arsenal",
+  "current": "Billericay Town",
+  "since": "2026-11-10",
+  "until": "2026-12-08",
+  "fee": "gratuit",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+ },
+ {
+  "player": "Archie Stevens",
+  "owner": "Arsenal",
+  "current": "Sutton United",
+  "since": "2026-11-20",
+  "until": "2027-01-10",
+  "fee": "gratuit",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+ },
+ {
+  "player": "Ronald Araújo",
+  "owner": "Barcelona",
+  "current": "Liverpool",
+  "since": "2026-08-10",
+  "until": "2027-06-30",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Ármin Pécsi",
+  "owner": "Liverpool",
+  "current": "TSV Hartberg",
+  "since": "2026-07-23",
+  "until": "2027-06-30",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Ifeanyi Ndukwe",
+  "owner": "Liverpool",
+  "current": "Levante",
+  "since": "2026-08-22",
+  "until": "2027-06-30",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Calvin Ramsay",
+  "owner": "Liverpool",
+  "current": "St Mirren",
+  "since": "2026-08-25",
+  "until": "2027-05-31",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Harvey Elliott",
+  "owner": "Liverpool",
+  "current": "Valencia",
+  "since": "2026-09-01",
+  "until": "2027-06-30",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Djylian N'Guessan",
+  "owner": "Liverpool",
+  "current": "Brest",
+  "since": "2027-01-01",
+  "until": "2027-06-30",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Kyle Kelly",
+  "owner": "Liverpool",
+  "current": "Forest Green Rovers",
+  "since": "2026-07-22",
+  "until": "2027-01-04",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Amara Nallo",
+  "owner": "Liverpool",
+  "current": "HJK",
+  "since": "2026-07-24",
+  "until": "résilié 2026-10-06",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Calum Scanlon",
+  "owner": "Liverpool",
+  "current": "Cardiff City",
+  "since": "2026-08-15",
+  "until": "2027-05-31",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Kieran Morrison",
+  "owner": "Liverpool",
+  "current": "Sheffield Wednesday",
+  "since": "2026-08-20",
+  "until": "2027-05-31",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Kornel Miściur",
+  "owner": "Liverpool",
+  "current": "Leek Town",
+  "since": "2026-08-28",
+  "until": "2027-01-02",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Keyrol Figueroa",
+  "owner": "Liverpool",
+  "current": "Port Vale",
+  "since": "2026-09-01",
+  "until": "2027-05-31",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "player": "Matty Jacob",
+  "owner": "Hull City",
+  "current": "Newport County",
+  "since": "2026-09-02",
+  "until": "2027-01-02",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ },
+ {
+  "player": "Harvey Cartwright",
+  "owner": "Hull City",
+  "current": "Grimsby Town",
+  "since": "2026",
+  "until": "fin de saison 2026-27",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ },
+ {
+  "player": "Tyrell Sellars-Fleming",
+  "owner": "Hull City",
+  "current": "Scunthorpe United",
+  "since": "2026-09-03",
+  "until": "fin de saison 2026-27",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ },
+ {
+  "player": "Cathal McCarthy",
+  "owner": "Hull City",
+  "current": "Kilmarnock",
+  "since": "2026-08-18",
+  "until": "fin de saison 2026-27",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ },
+ {
+  "player": "Mason Burstow",
+  "owner": "Hull City",
+  "current": "Sheffield Wednesday",
+  "since": "2026-07-31",
+  "until": null,
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ },
+ {
+  "player": "Liam Millar",
+  "owner": "Hull City",
+  "current": "Birmingham City",
+  "since": "2026-09-01",
+  "until": "fin de saison 2026-27",
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ },
+ {
+  "player": "Thimothée Lo-Tutala",
+  "owner": "Hull City",
+  "current": "Colchester United",
+  "since": "2026-08-06",
+  "until": null,
+  "fee": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ }
+]

@@ -1,0 +1,89 @@
+{
+ "competition": "eng-premier-league",
+ "season": "2026-27",
+ "as_of": "2026-12-05",
+ "top_scorers": [
+  {
+   "rank": 1,
+   "player": "Erling Haaland",
+   "club": "Manchester City",
+   "goals": {
+    "value": 11,
+    "status": "VERIFIED",
+    "source": null,
+    "checked": "2026-12-06"
+   }
+  },
+  {
+   "rank": 2,
+   "player": "Dominic Calvert-Lewin",
+   "club": "Leeds United",
+   "goals": {
+    "value": 8,
+    "status": "VERIFIED",
+    "source": null,
+    "checked": "2026-12-06"
+   }
+  },
+  {
+   "rank": 3,
+   "player": "Alexander Isak",
+   "club": "Liverpool",
+   "goals": {
+    "value": 7,
+    "status": "VERIFIED",
+    "source": null,
+    "checked": "2026-12-06"
+   }
+  },
+  {
+   "rank": 4,
+   "player": "Harvey Barnes",
+   "club": "Newcastle United",
+   "goals": {
+    "value": 6,
+    "status": "VERIFIED",
+    "source": null,
+    "checked": "2026-12-06"
+   }
+  }
+ ],
+ "clean_sheets": [
+  {
+   "rank": 1,
+   "player": "Bart Verbruggen",
+   "club": "Brighton & Hove Albion",
+   "clean_sheets": {
+    "value": 8,
+    "status": "VERIFIED",
+    "source": null,
+    "checked": "2026-12-06"
+   }
+  },
+  {
+   "rank": 2,
+   "player": "David Raya",
+   "club": "Arsenal",
+   "clean_sheets": {
+    "value": 7,
+    "status": "VERIFIED",
+    "source": null,
+    "checked": "2026-12-06"
+   }
+  },
+  {
+   "rank": 3,
+   "player": "Antonín Kinský",
+   "club": "Tottenham Hotspur",
+   "clean_sheets": {
+    "value": 6,
+    "status": "VERIFIED",
+    "source": null,
+    "checked": "2026-12-06"
+   }
+  }
+ ],
+ "league_table": "Non intégré dans ce lot (table non étiquetée dans la source) — à compléter.",
+ "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+ "checked": "2026-12-06"
+}

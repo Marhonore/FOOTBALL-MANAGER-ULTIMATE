@@ -1,0 +1,1602 @@
+{
+ "generated": "2026-12-06",
+ "countries_not_covered": [
+  {
+   "country": "Albanie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Allemagne",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Andorre",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Arménie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Autriche",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Azerbaïdjan",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Belgique",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Biélorussie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Bosnie-Herzégovine",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Bulgarie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Chypre",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Croatie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Danemark",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Écosse",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Espagne",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Estonie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Finlande",
+   "status": "PLANNED"
+  },
+  {
+   "country": "France",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Galles",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Géorgie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Grèce",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Hongrie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Îles Féroé",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Irlande",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Islande",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Israël",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Italie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Kazakhstan",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Kosovo",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Lettonie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Liechtenstein",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Lituanie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Luxembourg",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Macédoine du Nord",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Malte",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Moldavie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Monténégro",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Norvège",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Pays-Bas",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Pologne",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Portugal",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Roumanie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Russie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Saint-Marin",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Serbie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Slovaquie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Slovénie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Suède",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Suisse",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Tchéquie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Turquie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Ukraine",
+   "status": "PLANNED"
+  }
+ ],
+ "england_divisions_not_covered": [
+  "EFL Championship (D2)",
+  "EFL League One (D3)"
+ ],
+ "pl_clubs_without_squad": [
+  "Aston Villa",
+  "Bournemouth",
+  "Brentford",
+  "Brighton & Hove Albion",
+  "Chelsea",
+  "Coventry City",
+  "Crystal Palace",
+  "Everton",
+  "Fulham",
+  "Ipswich Town",
+  "Leeds United",
+  "Manchester City",
+  "Manchester United",
+  "Newcastle United",
+  "Nottingham Forest",
+  "Sunderland",
+  "Tottenham Hotspur"
+ ],
+ "known_field_gaps": [
+  {
+   "entity": "eng-arsenal",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-arsenal",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-arsenal",
+   "field": "president"
+  },
+  {
+   "entity": "eng-arsenal",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-arsenal",
+   "field": "website"
+  },
+  {
+   "entity": "eng-aston-villa",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-aston-villa",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-aston-villa",
+   "field": "president"
+  },
+  {
+   "entity": "eng-aston-villa",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-aston-villa",
+   "field": "website"
+  },
+  {
+   "entity": "eng-bournemouth",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-bournemouth",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-bournemouth",
+   "field": "president"
+  },
+  {
+   "entity": "eng-bournemouth",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-bournemouth",
+   "field": "website"
+  },
+  {
+   "entity": "eng-brentford",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-brentford",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-brentford",
+   "field": "president"
+  },
+  {
+   "entity": "eng-brentford",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-brentford",
+   "field": "website"
+  },
+  {
+   "entity": "eng-brighton-hove-albion",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-brighton-hove-albion",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-brighton-hove-albion",
+   "field": "president"
+  },
+  {
+   "entity": "eng-brighton-hove-albion",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-brighton-hove-albion",
+   "field": "website"
+  },
+  {
+   "entity": "eng-chelsea",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-chelsea",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-chelsea",
+   "field": "president"
+  },
+  {
+   "entity": "eng-chelsea",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-chelsea",
+   "field": "website"
+  },
+  {
+   "entity": "eng-coventry-city",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-coventry-city",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-coventry-city",
+   "field": "president"
+  },
+  {
+   "entity": "eng-coventry-city",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-coventry-city",
+   "field": "website"
+  },
+  {
+   "entity": "eng-crystal-palace",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-crystal-palace",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-crystal-palace",
+   "field": "president"
+  },
+  {
+   "entity": "eng-crystal-palace",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-crystal-palace",
+   "field": "website"
+  },
+  {
+   "entity": "eng-everton",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-everton",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-everton",
+   "field": "president"
+  },
+  {
+   "entity": "eng-everton",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-everton",
+   "field": "website"
+  },
+  {
+   "entity": "eng-fulham",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-fulham",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-fulham",
+   "field": "president"
+  },
+  {
+   "entity": "eng-fulham",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-fulham",
+   "field": "website"
+  },
+  {
+   "entity": "eng-hull-city",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-hull-city",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-hull-city",
+   "field": "president"
+  },
+  {
+   "entity": "eng-hull-city",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-hull-city",
+   "field": "website"
+  },
+  {
+   "entity": "eng-hull-city-abdulkadir-omur",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-abdulkadir-omur",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-abdulkadir-omur",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-brooke-norton-cuffy",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-brooke-norton-cuffy",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-brooke-norton-cuffy",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-charlie-hughes",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-charlie-hughes",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-charlie-hughes",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-christos-mouzakitis",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-christos-mouzakitis",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-christos-mouzakitis",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-darko-gyabi",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-darko-gyabi",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-darko-gyabi",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-dillon-phillips",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-dillon-phillips",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-dillon-phillips",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-eliot-matazo",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-eliot-matazo",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-eliot-matazo",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-elliot-stroud",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-elliot-stroud",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-elliot-stroud",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-hidemasa-morita",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-hidemasa-morita",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-hidemasa-morita",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-ilyas-ansah",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-ilyas-ansah",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-ilyas-ansah",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-jack-butland",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-jack-butland",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-jack-butland",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-jens-hjerto-dahl",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-jens-hjerto-dahl",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-jens-hjerto-dahl",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-joe-gelhardt",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-joe-gelhardt",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-joe-gelhardt",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-john-egan",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-john-egan",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-john-egan",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-kieran-dowell",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-kieran-dowell",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-kieran-dowell",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-konstantinos-tzolakis",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-konstantinos-tzolakis",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-konstantinos-tzolakis",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-lewie-coyle",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-lewie-coyle",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-lewie-coyle",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-lucas-gourna-douath",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-lucas-gourna-douath",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-lucas-gourna-douath",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-lucas-herrington",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-lucas-herrington",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-lucas-herrington",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-matt-crooks",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-matt-crooks",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-matt-crooks",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-matt-targett",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-matt-targett",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-matt-targett",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-mohamed-ali-cho",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-mohamed-ali-cho",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-mohamed-ali-cho",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-mohamed-belloumi",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-mohamed-belloumi",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-mohamed-belloumi",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-nobel-mendy",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-nobel-mendy",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-nobel-mendy",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-oli-mcburnie",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-oli-mcburnie",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-oli-mcburnie",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-oscar-zambrano",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-oscar-zambrano",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-oscar-zambrano",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-paddy-mcnair",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-paddy-mcnair",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-paddy-mcnair",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-regan-slater",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-regan-slater",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-regan-slater",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-robinio-vaz",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-robinio-vaz",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-robinio-vaz",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-ryan-giles",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-ryan-giles",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-ryan-giles",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-semi-ajayi",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-semi-ajayi",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-semi-ajayi",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-sorba-thomas",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-sorba-thomas",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-sorba-thomas",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-hull-city-tim-iroegbunam",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-hull-city-tim-iroegbunam",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-hull-city-tim-iroegbunam",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-ipswich-town",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-ipswich-town",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-ipswich-town",
+   "field": "president"
+  },
+  {
+   "entity": "eng-ipswich-town",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-ipswich-town",
+   "field": "website"
+  },
+  {
+   "entity": "eng-leeds-united",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-leeds-united",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-leeds-united",
+   "field": "president"
+  },
+  {
+   "entity": "eng-leeds-united",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-leeds-united",
+   "field": "website"
+  },
+  {
+   "entity": "eng-liverpool",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-liverpool",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-liverpool",
+   "field": "president"
+  },
+  {
+   "entity": "eng-liverpool",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-liverpool",
+   "field": "website"
+  },
+  {
+   "entity": "eng-liverpool-alexander-isak",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-alexander-isak",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-alexander-isak",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-alexander-isak",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-alexis-mac-allister",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-alexis-mac-allister",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-alexis-mac-allister",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-alexis-mac-allister",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-alisson-becker",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-alisson-becker",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-alisson-becker",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-alisson-becker",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-armin-pecsi",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-armin-pecsi",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-armin-pecsi",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-armin-pecsi",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-bradley-barcola",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-bradley-barcola",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-bradley-barcola",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-bradley-barcola",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-calvin-ramsay",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-calvin-ramsay",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-calvin-ramsay",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-calvin-ramsay",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-cody-gakpo",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-cody-gakpo",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-cody-gakpo",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-cody-gakpo",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-conor-bradley",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-conor-bradley",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-conor-bradley",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-conor-bradley",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-dominik-szoboszlai",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-dominik-szoboszlai",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-dominik-szoboszlai",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-dominik-szoboszlai",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-federico-chiesa",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-federico-chiesa",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-federico-chiesa",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-federico-chiesa",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-florian-wirtz",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-florian-wirtz",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-florian-wirtz",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-florian-wirtz",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-freddie-woodman",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-freddie-woodman",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-freddie-woodman",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-freddie-woodman",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-giorgi-mamardashvili",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-giorgi-mamardashvili",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-giorgi-mamardashvili",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-giorgi-mamardashvili",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-giovanni-leoni",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-giovanni-leoni",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-giovanni-leoni",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-giovanni-leoni",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-harvey-davies",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-harvey-davies",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-harvey-davies",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-harvey-davies",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-harvey-elliott",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-harvey-elliott",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-harvey-elliott",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-harvey-elliott",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-hugo-ekitike",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-hugo-ekitike",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-hugo-ekitike",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-hugo-ekitike",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-ifeanyi-ndukwe",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-ifeanyi-ndukwe",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-ifeanyi-ndukwe",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-ifeanyi-ndukwe",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-james-mcconnell",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-james-mcconnell",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-james-mcconnell",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-james-mcconnell",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-jayden-danns",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-jayden-danns",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-jayden-danns",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-jayden-danns",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-jeremie-frimpong",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-jeremie-frimpong",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-jeremie-frimpong",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-jeremie-frimpong",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-jeremy-jacquet",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-jeremy-jacquet",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-jeremy-jacquet",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-jeremy-jacquet",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-joe-gomez",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-joe-gomez",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-joe-gomez",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-joe-gomez",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-kostas-tsimikas",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-kostas-tsimikas",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-kostas-tsimikas",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-kostas-tsimikas",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-lewis-koumas",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-lewis-koumas",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-lewis-koumas",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-lewis-koumas",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-luke-chambers",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-luke-chambers",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-luke-chambers",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-luke-chambers",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-milos-kerkez",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-milos-kerkez",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-milos-kerkez",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-milos-kerkez",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-rio-ngumoha",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-rio-ngumoha",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-rio-ngumoha",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-rio-ngumoha",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-ronald-araujo",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-ronald-araujo",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-ronald-araujo",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-ronald-araujo",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-ryan-gravenberch",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-ryan-gravenberch",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-ryan-gravenberch",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-ryan-gravenberch",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-trey-nyoni",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-trey-nyoni",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-trey-nyoni",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-trey-nyoni",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-victor-munoz",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-victor-munoz",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-victor-munoz",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-victor-munoz",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-virgil-van-dijk",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-virgil-van-dijk",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-virgil-van-dijk",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-virgil-van-dijk",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-vitezslav-jaros",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-vitezslav-jaros",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-vitezslav-jaros",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-vitezslav-jaros",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-liverpool-wataru-endo",
+   "field": "height_cm"
+  },
+  {
+   "entity": "eng-liverpool-wataru-endo",
+   "field": "joined_date"
+  },
+  {
+   "entity": "eng-liverpool-wataru-endo",
+   "field": "nationality"
+  },
+  {
+   "entity": "eng-liverpool-wataru-endo",
+   "field": "strong_foot"
+  },
+  {
+   "entity": "eng-manchester-city",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-manchester-city",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-manchester-city",
+   "field": "president"
+  },
+  {
+   "entity": "eng-manchester-city",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-manchester-city",
+   "field": "website"
+  },
+  {
+   "entity": "eng-manchester-united",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-manchester-united",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-manchester-united",
+   "field": "president"
+  },
+  {
+   "entity": "eng-manchester-united",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-manchester-united",
+   "field": "website"
+  },
+  {
+   "entity": "eng-newcastle-united",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-newcastle-united",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-newcastle-united",
+   "field": "president"
+  },
+  {
+   "entity": "eng-newcastle-united",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-newcastle-united",
+   "field": "website"
+  },
+  {
+   "entity": "eng-nottingham-forest",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-nottingham-forest",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-nottingham-forest",
+   "field": "president"
+  },
+  {
+   "entity": "eng-nottingham-forest",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-nottingham-forest",
+   "field": "website"
+  },
+  {
+   "entity": "eng-sunderland",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-sunderland",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-sunderland",
+   "field": "president"
+  },
+  {
+   "entity": "eng-sunderland",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-sunderland",
+   "field": "website"
+  },
+  {
+   "entity": "eng-tottenham-hotspur",
+   "field": "budget"
+  },
+  {
+   "entity": "eng-tottenham-hotspur",
+   "field": "founded"
+  },
+  {
+   "entity": "eng-tottenham-hotspur",
+   "field": "president"
+  },
+  {
+   "entity": "eng-tottenham-hotspur",
+   "field": "squad_value"
+  },
+  {
+   "entity": "eng-tottenham-hotspur",
+   "field": "website"
+  }
+ ],
+ "known_field_gaps_count": 339,
+ "structural_gaps": [
+  "Profondeur de rôle (titulaire/remplaçant/réserve) : non publiée dans les sources — statut UNKNOWN pour tous les joueurs hors prêts.",
+  "Nationalité des joueurs de Liverpool et Hull City : non publiée dans les sources récupérées.",
+  "Taille et pied fort : vérifiés pour Arsenal uniquement.",
+  "Classement complet de Premier League : table source non étiquetée, non intégrée.",
+  "Salaires réels : non publics — uniquement des estimations."
+ ]
+}

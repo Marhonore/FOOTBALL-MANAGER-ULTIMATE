@@ -70,6 +70,12 @@ Modules indépendants, interfaces explicites, aucun autoload global :
 
 Les clubs portent leur **vraie ville** et un **nom original fictif** ; les joueurs sont entièrement fictifs. Nous avons volontairement écarté les vrais noms de clubs (même modifiés d'un caractère) pour ne pas contourner les marques déposées — c'est la pratique standard de l'industrie. `data/clubs_europe.json` et `data/names.json` sont extensibles.
 
+## Base de données réelle (en construction)
+
+Un travail parallèle construit une base de **vraies données** dans [`FOOTBALL_MANAGER_ULTIMATE_DATABASE/`](FOOTBALL_MANAGER_ULTIMATE_DATABASE/) (archive ZIP incluse). Chaque information porte un statut : VERIFIED (source URL + date de consultation), ESTIMATED (attributs de jeu, note, potentiel, valeur — jamais des données officielles), UNKNOWN (aucune invention).
+
+**Couverture actuelle (Lot 1, consulté le 2026-12-06) : Angleterre, Premier League 2026-27** — 20 clubs vérifiés (villes, stades, managers), effectifs complets vérifiés pour Arsenal (27), Liverpool (35) et Hull City (33), 62 contrats, 24 prêts, 8 agents libres, 16 membres de staff, statistiques de saison. 964 champs VERIFIED / 1 995 ESTIMATED / 557 UNKNOWN. **Mission non terminée** : 17 clubs de PL sans effectif détaillé, Championship/League One et 49 pays restants — voir `validation/missing_data.json` et `sources.json`.
+
 ## Guide d'utilisation
 
 Voir [docs/GUIDE.md](docs/GUIDE.md).

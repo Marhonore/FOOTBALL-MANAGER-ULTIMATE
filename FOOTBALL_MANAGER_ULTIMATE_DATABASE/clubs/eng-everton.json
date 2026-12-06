@@ -1,0 +1,83 @@
+{
+ "id": "eng-everton",
+ "name": "Everton",
+ "short_name": "Everton",
+ "country": "england",
+ "city": {
+  "value": "Liverpool (Vauxhall)",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "competition": "eng-premier-league",
+ "division": 1,
+ "stadium": {
+  "value": "Hill Dickinson Stadium",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "stadium_capacity": {
+  "value": 52769,
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "founded": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "coach": {
+  "value": "David Moyes",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "president": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "budget": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "squad_value": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "colors": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "kit_supplier": {
+  "value": "Castore",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "main_sponsor": {
+  "value": "CMC Markets",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "website": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "season": "2026-27",
+ "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+ "source_checked": "2026-12-06"
+}

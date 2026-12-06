@@ -1,0 +1,18 @@
+{
+ "id": "england",
+ "name": "Angleterre",
+ "code": "ENG",
+ "coverage": {
+  "divisions_planned": 3,
+  "divisions_covered": 1,
+  "covered": [
+   "Premier League 2026-27 (niveau 1, 20 clubs, noms et stades vérifiés)"
+  ],
+  "not_covered": [
+   "EFL Championship (niveau 2)",
+   "EFL League One (niveau 3)"
+  ]
+ },
+ "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+ "checked": "2026-12-06"
+}

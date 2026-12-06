@@ -1,0 +1,54 @@
+{
+ "note": "Aucune source fabriquée. Transfermarkt/FBref non utilisés : leurs conditions d'utilisation interdisent la redistribution des données — Wikipedia (CC BY-SA 4.0) a été retenu.",
+ "sources": [
+  {
+   "id": "wiki-pl-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "20 clubs, villes, stades, capacités",
+    "managers, capitaines, équipementiers, sponsors",
+    "format de la compétition, fenêtres de transfert",
+    "meilleurs buteurs / clean sheets (au 05/12/2026)"
+   ],
+   "reliability": "fiable pour les effectifs (modéré par la communauté, sources primaires citées) ; non officiel"
+  },
+  {
+   "id": "wiki-ars-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Arsenal : 27 joueurs (numéro, nationalité, poste, date de naissance, taille, pied, contrat, club précédent, frais)",
+    "staff",
+    "transferts, prêts sortants, joueurs libérés"
+   ],
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-liv-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Liverpool : 35 joueurs (numéro, poste, date de naissance, club précédent, stats de carrière au club)",
+    "staff",
+    "transferts, prêts entrants/sortants"
+   ],
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-hul-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Hull City : 32 joueurs + 7 prêts sortants (numéro, poste, lieu de naissance, date de naissance, club précédent, frais, fin de contrat)",
+    "staff",
+    "transferts, libérés"
+   ],
+   "reliability": "fiable ; non officiel"
+  }
+ ]
+}

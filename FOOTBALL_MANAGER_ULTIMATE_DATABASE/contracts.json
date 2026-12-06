@@ -1,0 +1,560 @@
+[
+ {
+  "player_id": "eng-arsenal-david-raya",
+  "player": "David Raya",
+  "club": "Arsenal",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-kepa-arrizabalaga",
+  "player": "Kepa Arrizabalaga",
+  "club": "Arsenal",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-illan-meslier",
+  "player": "Illan Meslier",
+  "club": "Arsenal",
+  "contract_end": "2028 (+1 an en option)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-william-saliba",
+  "player": "William Saliba",
+  "club": "Arsenal",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-cristhian-mosquera",
+  "player": "Cristhian Mosquera",
+  "club": "Arsenal",
+  "contract_end": "2030 (+1 an en option)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-ben-white",
+  "player": "Ben White",
+  "club": "Arsenal",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-piero-hincapie",
+  "player": "Piero Hincapié",
+  "club": "Arsenal",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-gabriel-magalhaes",
+  "player": "Gabriel Magalhães",
+  "club": "Arsenal",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-jurrien-timber",
+  "player": "Jurriën Timber",
+  "club": "Arsenal",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-ezri-konsa",
+  "player": "Ezri Konsa",
+  "club": "Arsenal",
+  "contract_end": "2030 (+1 an en option)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-riccardo-calafiori",
+  "player": "Riccardo Calafiori",
+  "club": "Arsenal",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-martin-odegaard",
+  "player": "Martin Ødegaard",
+  "club": "Arsenal",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-mikel-merino",
+  "player": "Mikel Merino",
+  "club": "Arsenal",
+  "contract_end": "2028 (+1 an en option)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-martin-zubimendi",
+  "player": "Martín Zubimendi",
+  "club": "Arsenal",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-bruno-guimaraes",
+  "player": "Bruno Guimarães",
+  "club": "Arsenal",
+  "contract_end": "2030 (+1 an en option)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-declan-rice",
+  "player": "Declan Rice",
+  "club": "Arsenal",
+  "contract_end": "2028 (+1 an en option)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-myles-lewis-skelly",
+  "player": "Myles Lewis-Skelly",
+  "club": "Arsenal",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-bukayo-saka",
+  "player": "Bukayo Saka",
+  "club": "Arsenal",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-eberechi-eze",
+  "player": "Eberechi Eze",
+  "club": "Arsenal",
+  "contract_end": "2029 (+1 an en option)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-viktor-gyokeres",
+  "player": "Viktor Gyökeres",
+  "club": "Arsenal",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-christos-tzolis",
+  "player": "Christos Tzolis",
+  "club": "Arsenal",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-noni-madueke",
+  "player": "Noni Madueke",
+  "club": "Arsenal",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-kai-havertz",
+  "player": "Kai Havertz",
+  "club": "Arsenal",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-ethan-nwaneri",
+  "player": "Ethan Nwaneri",
+  "club": "Arsenal",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-tommy-setford",
+  "player": "Tommy Setford",
+  "club": "Arsenal",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-liverpool-freddie-woodman",
+  "player": "Freddie Woodman",
+  "club": "Liverpool",
+  "contract_end": "2029-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-liverpool-luke-chambers",
+  "player": "Luke Chambers",
+  "club": "Liverpool",
+  "contract_end": "2029-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-liverpool-dominik-szoboszlai",
+  "player": "Dominik Szoboszlai",
+  "club": "Liverpool",
+  "contract_end": "2031-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-liverpool-trey-nyoni",
+  "player": "Trey Nyoni",
+  "club": "Liverpool",
+  "contract_end": "2032-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-jack-butland",
+  "player": "Jack Butland",
+  "club": "Hull City",
+  "contract_end": "2028-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-dillon-phillips",
+  "player": "Dillon Phillips",
+  "club": "Hull City",
+  "contract_end": "2027-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-konstantinos-tzolakis",
+  "player": "Konstantinos Tzolakis",
+  "club": "Hull City",
+  "contract_end": "2031-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-lewie-coyle",
+  "player": "Lewie Coyle",
+  "club": "Hull City",
+  "contract_end": "2029-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-ryan-giles",
+  "player": "Ryan Giles",
+  "club": "Hull City",
+  "contract_end": "2027-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-charlie-hughes",
+  "player": "Charlie Hughes",
+  "club": "Hull City",
+  "contract_end": "2028-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-semi-ajayi",
+  "player": "Semi Ajayi",
+  "club": "Hull City",
+  "contract_end": "2027-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-john-egan",
+  "player": "John Egan",
+  "club": "Hull City",
+  "contract_end": "2027-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-paddy-mcnair",
+  "player": "Paddy McNair",
+  "club": "Hull City",
+  "contract_end": "2027-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-brooke-norton-cuffy",
+  "player": "Brooke Norton-Cuffy",
+  "club": "Hull City",
+  "contract_end": "2031-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-lucas-herrington",
+  "player": "Lucas Herrington",
+  "club": "Hull City",
+  "contract_end": "2031-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-matt-targett",
+  "player": "Matt Targett",
+  "club": "Hull City",
+  "contract_end": "2028-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-nobel-mendy",
+  "player": "Nobel Mendy",
+  "club": "Hull City",
+  "contract_end": "2031-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-hidemasa-morita",
+  "player": "Hidemasa Morita",
+  "club": "Hull City",
+  "contract_end": "2028-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-eliot-matazo",
+  "player": "Eliot Matazo",
+  "club": "Hull City",
+  "contract_end": "2028-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-joe-gelhardt",
+  "player": "Joe Gelhardt",
+  "club": "Hull City",
+  "contract_end": "2030-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-jens-hjerto-dahl",
+  "player": "Jens Hjertø-Dahl",
+  "club": "Hull City",
+  "contract_end": "2031-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-oscar-zambrano",
+  "player": "Óscar Zambrano",
+  "club": "Hull City",
+  "contract_end": "2030-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-darko-gyabi",
+  "player": "Darko Gyabi",
+  "club": "Hull City",
+  "contract_end": "2028-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-matt-crooks",
+  "player": "Matt Crooks",
+  "club": "Hull City",
+  "contract_end": "2027-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-kieran-dowell",
+  "player": "Kieran Dowell",
+  "club": "Hull City",
+  "contract_end": "2027-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-regan-slater",
+  "player": "Regan Slater",
+  "club": "Hull City",
+  "contract_end": "2027-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-lucas-gourna-douath",
+  "player": "Lucas Gourna-Douath",
+  "club": "Hull City",
+  "contract_end": "2031-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-abdulkadir-omur",
+  "player": "Abdülkadir Ömür",
+  "club": "Hull City",
+  "contract_end": "2027-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-christos-mouzakitis",
+  "player": "Christos Mouzakitis",
+  "club": "Hull City",
+  "contract_end": "2031-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-tim-iroegbunam",
+  "player": "Tim Iroegbunam",
+  "club": "Hull City",
+  "contract_end": "2031-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-sorba-thomas",
+  "player": "Sorba Thomas",
+  "club": "Hull City",
+  "contract_end": "2030-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-oli-mcburnie",
+  "player": "Oli McBurnie",
+  "club": "Hull City",
+  "contract_end": "2028-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-mohamed-belloumi",
+  "player": "Mohamed Belloumi",
+  "club": "Hull City",
+  "contract_end": "2028-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-elliot-stroud",
+  "player": "Elliot Stroud",
+  "club": "Hull City",
+  "contract_end": "2030-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-ilyas-ansah",
+  "player": "Ilyas Ansah",
+  "club": "Hull City",
+  "contract_end": "2031-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-robinio-vaz",
+  "player": "Robinio Vaz",
+  "club": "Hull City",
+  "contract_end": "2027-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-hull-city-mohamed-ali-cho",
+  "player": "Mohamed-Ali Cho",
+  "club": "Hull City",
+  "contract_end": "2031-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ }
+]

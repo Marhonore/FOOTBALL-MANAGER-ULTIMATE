@@ -33,6 +33,12 @@ Conformément au cahier des charges (règles absolues §2 : « indiquer claireme
 - **Politique de licence assumée** : la piste « vrais noms de clubs avec 1 caractère modifié » a été écartée — c'est un contournement délibéré de marques déposées, juridiquement risqué et sans valeur ajoutée. La pratique standard de l'industrie est retenue : villes réelles, noms de clubs et de joueurs inventés.
 - `data/clubs_europe.json` (liste des clubs) et `data/names.json` (noms, villes, préfixes de stades par pays) sont modifiables pour étendre la base — l'import JSON est prévu par l'architecture.
 
+## BASE DE DONNÉES RÉELLE : 🟡 LOT 1 FAIT (mission en cours)
+
+- Travail parallèle dans `FOOTBALL_MANAGER_ULTIMATE_DATABASE/` (archive ZIP incluse, générateur `db_build/build_db.py`) : vraies données factuelles avec statut par information — VERIFIED (source URL + date de consultation), ESTIMATED (attributs de jeu, note, potentiel, valeur, salaire — jamais présentés comme officiels), UNKNOWN (aucune invention).
+- **Lot 1 (consulté le 2026-12-06) : Angleterre, Premier League 2026-27** — 20 clubs vérifiés (villes, stades, managers, capitaines), effectifs complets Arsenal (27), Liverpool (35), Hull City (33), 62 contrats, 24 prêts (propriétaire + club actuel), 8 agents libres, 16 membres de staff, statistiques de saison vérifiées. 964 champs VERIFIED / 1 995 ESTIMATED / 557 UNKNOWN. 0 erreur, 0 doublon, 339 écarts tracés.
+- **Non terminé** : effectifs détaillés des 17 autres clubs de PL, EFL Championship et League One, 49 autres pays européens, sélections nationales — suivi dans `validation/missing_data.json`, sources dans `sources.json` (Wikipedia CC BY-SA 4.0 ; Transfermarkt/FBref écartés pour leurs conditions d'utilisation).
+
 ## PHASE 2 — MANAGEMENT : ✅ TERMINÉE ET TESTÉE (77/77 tests)
 
 | Fonctionnalité | État | Détails |

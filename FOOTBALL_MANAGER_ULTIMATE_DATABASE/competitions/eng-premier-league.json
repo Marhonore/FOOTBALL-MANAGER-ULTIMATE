@@ -1,0 +1,25 @@
+{
+ "id": "eng-premier-league",
+ "name": "Premier League",
+ "country": "england",
+ "level": 1,
+ "season": "2026-27",
+ "clubs_count": {
+  "value": 20,
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "format": "Championnat aller-retour (38 journées : 33 week-ends + 5 journées en semaine)",
+ "matchdays": 38,
+ "start": "2026-08-21",
+ "end": "2027-05-27",
+ "promotion": "Aucune (1re division)",
+ "relegation": "Les 3 derniers relégués en EFL Championship",
+ "continental": {
+  "champions_league_league_phase": "Places 1 à 4",
+  "europa_league_league_phase": "5e place + vainqueur FA Cup 2026-27"
+ },
+ "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+ "checked": "2026-12-06"
+}

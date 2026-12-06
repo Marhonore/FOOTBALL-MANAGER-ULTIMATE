@@ -1,0 +1,1662 @@
+[
+ {
+  "id": "eng-arsenal",
+  "name": "Arsenal",
+  "short_name": "Arsenal",
+  "country": "england",
+  "city": {
+   "value": "London (Holloway)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Emirates Stadium",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 60704,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Mikel Arteta",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": "rouge et blanc (tenue domicile 2026-27)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Adidas",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Emirates",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-aston-villa",
+  "name": "Aston Villa",
+  "short_name": "Villa",
+  "country": "england",
+  "city": {
+   "value": "Birmingham",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Villa Park",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 36887,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Unai Emery",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Adidas",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Visit Rwanda",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-bournemouth",
+  "name": "Bournemouth",
+  "short_name": "Bournemouth",
+  "country": "england",
+  "city": {
+   "value": "Bournemouth",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Dean Court",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 12357,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Marco Rose",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Hummel",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Vitality",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-brentford",
+  "name": "Brentford",
+  "short_name": "Brentford",
+  "country": "england",
+  "city": {
+   "value": "London (Brentford)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Brentford Community Stadium",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 17250,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Keith Andrews",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Joma",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Indeed",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-brighton-hove-albion",
+  "name": "Brighton & Hove Albion",
+  "short_name": "Brighton",
+  "country": "england",
+  "city": {
+   "value": "Falmer",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Falmer Stadium",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 32176,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Fabian Hürzeler",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Nike",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "American Express",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-chelsea",
+  "name": "Chelsea",
+  "short_name": "Chelsea",
+  "country": "england",
+  "city": {
+   "value": "London (Fulham)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Stamford Bridge",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 40044,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Xabi Alonso",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Nike",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "USDC",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-coventry-city",
+  "name": "Coventry City",
+  "short_name": "Coventry",
+  "country": "england",
+  "city": {
+   "value": "Coventry",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Coventry Building Society Arena",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 32609,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Frank Lampard",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Hummel",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Monzo",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-crystal-palace",
+  "name": "Crystal Palace",
+  "short_name": "Palace",
+  "country": "england",
+  "city": {
+   "value": "London (Selhurst)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Selhurst Park",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 25194,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Thomas Frank",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Macron",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Temporal",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-everton",
+  "name": "Everton",
+  "short_name": "Everton",
+  "country": "england",
+  "city": {
+   "value": "Liverpool (Vauxhall)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Hill Dickinson Stadium",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 52769,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "David Moyes",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Castore",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "CMC Markets",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-fulham",
+  "name": "Fulham",
+  "short_name": "Fulham",
+  "country": "england",
+  "city": {
+   "value": "London (Fulham)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Craven Cottage",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 28107,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Álvaro Arbeloa",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Adidas",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Clickhouse",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-hull-city",
+  "name": "Hull City",
+  "short_name": "Hull",
+  "country": "england",
+  "city": {
+   "value": "Kingston upon Hull",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "MKM Stadium",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 24983,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Sergej Jakirović",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Oxen",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Corendon Airlines",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-ipswich-town",
+  "name": "Ipswich Town",
+  "short_name": "Ipswich",
+  "country": "england",
+  "city": {
+   "value": "Ipswich",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Portman Road",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 30056,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Gary O'Neil",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Umbro",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Halo Service Solutions",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-leeds-united",
+  "name": "Leeds United",
+  "short_name": "Leeds",
+  "country": "england",
+  "city": {
+   "value": "Leeds",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Elland Road",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 37633,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Daniel Farke",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Adidas",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Red Bull",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-liverpool",
+  "name": "Liverpool",
+  "short_name": "Liverpool",
+  "country": "england",
+  "city": {
+   "value": "Liverpool (Anfield)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Anfield",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 61276,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Andoni Iraola",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Adidas",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Standard Chartered",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-manchester-city",
+  "name": "Manchester City",
+  "short_name": "Man City",
+  "country": "england",
+  "city": {
+   "value": "Manchester (Bradford)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "City of Manchester Stadium",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 61038,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Enzo Maresca",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Puma",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Etihad Airways",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-manchester-united",
+  "name": "Manchester United",
+  "short_name": "Man United",
+  "country": "england",
+  "city": {
+   "value": "Manchester (Trafford)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Old Trafford",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 74158,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Mauricio Pochettino",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Adidas",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Qualcomm Snapdragon",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-newcastle-united",
+  "name": "Newcastle United",
+  "short_name": "Newcastle",
+  "country": "england",
+  "city": {
+   "value": "Newcastle upon Tyne",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "St James' Park",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 52729,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Matthias Jaissle",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Adidas",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "KNOX Hydrate",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-nottingham-forest",
+  "name": "Nottingham Forest",
+  "short_name": "Forest",
+  "country": "england",
+  "city": {
+   "value": "West Bridgford",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "City Ground",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 31212,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Oliver Glasner",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Adidas",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "Marex",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-sunderland",
+  "name": "Sunderland",
+  "short_name": "Sunderland",
+  "country": "england",
+  "city": {
+   "value": "Sunderland",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Stadium of Light",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 48095,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Régis Le Bris",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Hummel",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "TBC",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ },
+ {
+  "id": "eng-tottenham-hotspur",
+  "name": "Tottenham Hotspur",
+  "short_name": "Spurs",
+  "country": "england",
+  "city": {
+   "value": "London (Tottenham)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "eng-premier-league",
+  "division": 1,
+  "stadium": {
+   "value": "Tottenham Hotspur Stadium",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 62850,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": "Roberto De Zerbi",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": "Nike",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": "AIA",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "source_checked": "2026-12-06"
+ }
+]
