@@ -1,0 +1,18 @@
+{
+ "id": "france",
+ "name": "France",
+ "code": "FRA",
+ "coverage": {
+  "divisions_planned": 3,
+  "divisions_covered": 1,
+  "covered": [
+   "Ligue 1 2026-27 (niveau 1 : 18 clubs vérifiés, effectifs pour 0 clubs)"
+  ],
+  "not_covered": [
+   "D2 et D3 de France",
+   "effectifs des clubs restants"
+  ]
+ },
+ "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_1",
+ "checked": "2026-12-06"
+}

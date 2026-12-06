@@ -23,5 +23,120 @@
   },
   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "checked": "2026-12-06"
+ },
+ {
+  "id": "eng-efl-championship",
+  "name": "EFL Championship",
+  "country": "england",
+  "level": 2,
+  "season": "2026-27",
+  "clubs_count": {
+   "value": 24,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "format": null,
+  "matchdays": null,
+  "start": null,
+  "end": null,
+  "promotion": null,
+  "relegation": null,
+  "continental": null,
+  "coverage_note": "Clubs participants vérifiés ; format et règlements NON intégrés dans ce lot (statut UNKNOWN).",
+  "source": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "fr-ligue-1",
+  "name": "Ligue 1",
+  "country": "france",
+  "level": 1,
+  "season": "2026-27",
+  "clubs_count": {
+   "value": 18,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "format": null,
+  "matchdays": null,
+  "start": null,
+  "end": null,
+  "promotion": null,
+  "relegation": null,
+  "continental": null,
+  "coverage_note": "Clubs participants vérifiés ; format et règlements NON intégrés dans ce lot (statut UNKNOWN).",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_1",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "es-la-liga",
+  "name": "La Liga",
+  "country": "spain",
+  "level": 1,
+  "season": "2026-27",
+  "clubs_count": {
+   "value": 20,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "format": null,
+  "matchdays": null,
+  "start": null,
+  "end": null,
+  "promotion": null,
+  "relegation": null,
+  "continental": null,
+  "coverage_note": "Clubs participants vérifiés ; format et règlements NON intégrés dans ce lot (statut UNKNOWN).",
+  "source": "https://en.wikipedia.org/wiki/2026–27_La_Liga",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "it-serie-a",
+  "name": "Serie A",
+  "country": "italy",
+  "level": 1,
+  "season": "2026-27",
+  "clubs_count": {
+   "value": 20,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "format": null,
+  "matchdays": null,
+  "start": null,
+  "end": null,
+  "promotion": null,
+  "relegation": null,
+  "continental": null,
+  "coverage_note": "Clubs participants vérifiés ; format et règlements NON intégrés dans ce lot (statut UNKNOWN).",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Serie_A",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "de-bundesliga",
+  "name": "Bundesliga",
+  "country": "germany",
+  "level": 1,
+  "season": "2026-27",
+  "clubs_count": {
+   "value": 18,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "format": null,
+  "matchdays": null,
+  "start": null,
+  "end": null,
+  "promotion": null,
+  "relegation": null,
+  "continental": null,
+  "coverage_note": "Clubs participants vérifiés ; format et règlements NON intégrés dans ce lot (statut UNKNOWN).",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Bundesliga",
+  "checked": "2026-12-06"
  }
 ]

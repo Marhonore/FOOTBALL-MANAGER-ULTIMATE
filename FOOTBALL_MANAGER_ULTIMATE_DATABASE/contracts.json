@@ -1,5 +1,3812 @@
 [
  {
+  "player_id": "eng-aston-villa-zion-suzuki",
+  "player": "Zion Suzuki",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-marco-bizot",
+  "player": "Marco Bizot",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-james-wright",
+  "player": "James Wright",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-matty-cash",
+  "player": "Matty Cash",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-victor-lindelof",
+  "player": "Victor Lindelöf",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-taylor-harwood-bellis",
+  "player": "Taylor Harwood-Bellis",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-tyrone-mings",
+  "player": "Tyrone Mings",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-matteo-ruggeri",
+  "player": "Matteo Ruggeri",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-pau-torres",
+  "player": "Pau Torres",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-ian-maatsen",
+  "player": "Ian Maatsen",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2032",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-aaron-wan-bissaka",
+  "player": "Aaron Wan-Bissaka",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-modou-keba-cisse",
+  "player": "Modou Kéba Cissé",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-travis-patterson",
+  "player": "Travis Patterson",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-ross-barkley",
+  "player": "Ross Barkley",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-john-mcginn",
+  "player": "John McGinn",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-boubacar-kamara",
+  "player": "Boubacar Kamara",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-emiliano-buendia",
+  "player": "Emiliano Buendía",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-jamaldeen-jimoh-aloba",
+  "player": "Jamaldeen Jimoh-Aloba",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-amadou-onana",
+  "player": "Amadou Onana",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-lamare-bogarde",
+  "player": "Lamare Bogarde",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-leon-goretzka",
+  "player": "Leon Goretzka",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-joao-gomes",
+  "player": "João Gomes",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-johan-manzambi",
+  "player": "Johan Manzambi",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-fletcher-boyd",
+  "player": "Fletcher Boyd",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-nicolas-jackson",
+  "player": "Nicolas Jackson",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-alejandro-garnacho",
+  "player": "Alejandro Garnacho",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-tammy-abraham",
+  "player": "Tammy Abraham",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-ibrahim-mbaye",
+  "player": "Ibrahim Mbaye",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2032",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-brian-madjo",
+  "player": "Brian Madjo",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2032",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-alysson",
+  "player": "Alysson",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-george-hemmings",
+  "player": "George Hemmings",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2032",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-rory-wilson",
+  "player": "Rory Wilson",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-mason-cotcher",
+  "player": "Mason Cotcher",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-andres-garcia",
+  "player": "Andrés García",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-zepiqueno-redmond",
+  "player": "Zépiqueno Redmond",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-evann-guessand",
+  "player": "Evann Guessand",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-kosta-nedeljkovic",
+  "player": "Kosta Nedeljković",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-samuel-iling-junior",
+  "player": "Samuel Iling-Junior",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-triston-rowe",
+  "player": "Triston Rowe",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-joe-gauci",
+  "player": "Joe Gauci",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-oliwier-zych",
+  "player": "Oliwier Zych",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-bradley-burrowes",
+  "player": "Bradley Burrowes",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-kadan-young",
+  "player": "Kadan Young",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-aidan-borland",
+  "player": "Aidan Borland",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-lino-sousa",
+  "player": "Lino Sousa",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-yasin-ozcan",
+  "player": "Yasin Özcan",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-tommi-o-reilly",
+  "player": "Tommi O'Reilly",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-josh-feeney",
+  "player": "Josh Feeney",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-ben-broggio",
+  "player": "Ben Broggio",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-kane-taylor",
+  "player": "Kane Taylor",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-aston-villa-luka-lynch",
+  "player": "Luka Lynch",
+  "club": "Aston Villa",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-caoimhin-kelleher",
+  "player": "Caoimhín Kelleher",
+  "club": "Brentford",
+  "contract_end": "2030 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-hakon-valdimarsson",
+  "player": "Hákon Valdimarsson",
+  "club": "Brentford",
+  "contract_end": "2030 (+2)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-ellery-balcombe",
+  "player": "Ellery Balcombe",
+  "club": "Brentford",
+  "contract_end": "2029 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-julian-eyestone",
+  "player": "Julian Eyestone",
+  "club": "Brentford",
+  "contract_end": "2031 (+2)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-matthew-cox",
+  "player": "Matthew Cox",
+  "club": "Brentford",
+  "contract_end": "2028 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-aaron-hickey",
+  "player": "Aaron Hickey",
+  "club": "Brentford",
+  "contract_end": "2028 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-rico-henry",
+  "player": "Rico Henry",
+  "club": "Brentford",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-sepp-van-den-berg",
+  "player": "Sepp van den Berg",
+  "club": "Brentford",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-kristoffer-ajer",
+  "player": "Kristoffer Ajer",
+  "club": "Brentford",
+  "contract_end": "2030 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-jayden-meghoma",
+  "player": "Jayden Meghoma",
+  "club": "Brentford",
+  "contract_end": "2028 (+2)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-nathan-collins",
+  "player": "Nathan Collins",
+  "club": "Brentford",
+  "contract_end": "2029 (+2)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-el-hadji-malick-diouf",
+  "player": "El Hadji Malick Diouf",
+  "club": "Brentford",
+  "contract_end": "2031 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-michael-kayode",
+  "player": "Michael Kayode",
+  "club": "Brentford",
+  "contract_end": "2032 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-kim-ji-soo",
+  "player": "Kim Ji-soo",
+  "club": "Brentford",
+  "contract_end": "2027 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-benjamin-arthur",
+  "player": "Benjamin Arthur",
+  "club": "Brentford",
+  "contract_end": "2031 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-jannik-schuster",
+  "player": "Jannik Schuster",
+  "club": "Brentford",
+  "contract_end": "2031 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-benjamin-fredrick",
+  "player": "Benjamin Fredrick",
+  "club": "Brentford",
+  "contract_end": "2030 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-josh-stephenson",
+  "player": "Josh Stephenson",
+  "club": "Brentford",
+  "contract_end": "2028 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-yehor-yarmolyuk",
+  "player": "Yehor Yarmolyuk",
+  "club": "Brentford",
+  "contract_end": "2031 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-mathias-jensen",
+  "player": "Mathias Jensen",
+  "club": "Brentford",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-josh-dasilva",
+  "player": "Josh Dasilva",
+  "club": "Brentford",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-fabio-carvalho",
+  "player": "Fábio Carvalho",
+  "club": "Brentford",
+  "contract_end": "2029 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-antoni-milambo",
+  "player": "Antoni Milambo",
+  "club": "Brentford",
+  "contract_end": "2030 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-mamadou-sangare",
+  "player": "Mamadou Sangaré",
+  "club": "Brentford",
+  "contract_end": "2031 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-mikkel-damsgaard",
+  "player": "Mikkel Damsgaard",
+  "club": "Brentford",
+  "contract_end": "2030 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-yunus-emre-konak",
+  "player": "Yunus Emre Konak",
+  "club": "Brentford",
+  "contract_end": "2031 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-vitaly-janelt",
+  "player": "Vitaly Janelt",
+  "club": "Brentford",
+  "contract_end": "2030 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-romelle-donovan",
+  "player": "Romelle Donovan",
+  "club": "Brentford",
+  "contract_end": "2030 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-kevin-schade",
+  "player": "Kevin Schade",
+  "club": "Brentford",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-igor-thiago",
+  "player": "Igor Thiago",
+  "club": "Brentford",
+  "contract_end": "2031 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-dango-ouattara",
+  "player": "Dango Ouattara",
+  "club": "Brentford",
+  "contract_end": "2030 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-callum-wilson",
+  "player": "Callum Wilson",
+  "club": "Brentford",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-jaidon-anthony",
+  "player": "Jaidon Anthony",
+  "club": "Brentford",
+  "contract_end": "2030 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-keane-lewis-potter",
+  "player": "Keane Lewis-Potter",
+  "club": "Brentford",
+  "contract_end": "2031 (+1)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-gustavo-nunes",
+  "player": "Gustavo Nunes",
+  "club": "Brentford",
+  "contract_end": "2030 (+2)",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-kaye-furo",
+  "player": "Kaye Furo",
+  "club": "Brentford",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-brentford-ethan-pinnock",
+  "player": "Ethan Pinnock",
+  "club": "Brentford",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-emiliano-martinez",
+  "player": "Emiliano Martínez",
+  "club": "Chelsea",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-teddy-sharman-lowe",
+  "player": "Teddy Sharman-Lowe",
+  "club": "Chelsea",
+  "contract_end": "Burton Albion",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-mike-penders",
+  "player": "Mike Penders",
+  "club": "Chelsea",
+  "contract_end": "Genk",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-gabriel-slonina",
+  "player": "Gabriel Slonina",
+  "club": "Chelsea",
+  "contract_end": "Chicago Fire",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-marco-palestra",
+  "player": "Marco Palestra",
+  "club": "Chelsea",
+  "contract_end": "2033",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-wesley-fofana",
+  "player": "Wesley Fofana",
+  "club": "Chelsea",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-maxence-lacroix",
+  "player": "Maxence Lacroix",
+  "club": "Chelsea",
+  "contract_end": "2032",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-levi-colwill",
+  "player": "Levi Colwill",
+  "club": "Chelsea",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-jorrel-hato",
+  "player": "Jorrel Hato",
+  "club": "Chelsea",
+  "contract_end": "2032",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-reece-james",
+  "player": "Reece James",
+  "club": "Chelsea",
+  "contract_end": "2032",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-malo-gusto",
+  "player": "Malo Gusto",
+  "club": "Chelsea",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-pep-chavarria",
+  "player": "Pep Chavarría",
+  "club": "Chelsea",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-aaron-anselmino",
+  "player": "Aarón Anselmino",
+  "club": "Chelsea",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-josh-acheampong",
+  "player": "Josh Acheampong",
+  "club": "Chelsea",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-olutayo-subuloye",
+  "player": "Olutayo Subuloye",
+  "club": "Chelsea",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-valentin-barco",
+  "player": "Valentín Barco",
+  "club": "Chelsea",
+  "contract_end": "2033",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-cole-palmer",
+  "player": "Cole Palmer",
+  "club": "Chelsea",
+  "contract_end": "2034",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-jordan-henderson",
+  "player": "Jordan Henderson",
+  "club": "Chelsea",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-morgan-rogers",
+  "player": "Morgan Rogers",
+  "club": "Chelsea",
+  "contract_end": "2033",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-moises-caicedo",
+  "player": "Moisés Caicedo",
+  "club": "Chelsea",
+  "contract_end": "2033",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-reggie-watson",
+  "player": "Reggie Watson",
+  "club": "Chelsea",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-mahdi-nicoll-jazuli",
+  "player": "Mahdi Nicoll-Jazuli",
+  "club": "Chelsea",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-romeo-lavia",
+  "player": "Roméo Lavia",
+  "club": "Chelsea",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-pedro-neto",
+  "player": "Pedro Neto",
+  "club": "Chelsea",
+  "contract_end": "2032",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-joao-pedro",
+  "player": "João Pedro",
+  "club": "Chelsea",
+  "contract_end": "2034",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-jamie-gittens",
+  "player": "Jamie Gittens",
+  "club": "Chelsea",
+  "contract_end": "2032",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-danny-welbeck",
+  "player": "Danny Welbeck",
+  "club": "Chelsea",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-emmanuel-emegha",
+  "player": "Emmanuel Emegha",
+  "club": "Chelsea",
+  "contract_end": "2033",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-geovany-quenda",
+  "player": "Geovany Quenda",
+  "club": "Chelsea",
+  "contract_end": "2034",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-estevao",
+  "player": "Estêvão",
+  "club": "Chelsea",
+  "contract_end": "2033",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-genesis-antwi",
+  "player": "Genesis Antwi",
+  "club": "Chelsea",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-benoit-badiashile",
+  "player": "Benoît Badiashile",
+  "club": "Chelsea",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-ted-curd",
+  "player": "Ted Curd",
+  "club": "Chelsea",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-jesse-derry",
+  "player": "Jesse Derry",
+  "club": "Chelsea",
+  "contract_end": "2032",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-axel-disasi",
+  "player": "Axel Disasi",
+  "club": "Chelsea",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-kiano-dyer",
+  "player": "Kiano Dyer",
+  "club": "Chelsea",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-landon-emenalo",
+  "player": "Landon Emenalo",
+  "club": "Chelsea",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-dario-essugo",
+  "player": "Dário Essugo",
+  "club": "Chelsea",
+  "contract_end": "2033",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-ollie-harrison",
+  "player": "Ollie Harrison",
+  "club": "Chelsea",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-filip-jorgensen",
+  "player": "Filip Jörgensen",
+  "club": "Chelsea",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-ryan-kavuma-mcqueen",
+  "player": "Ryan Kavuma-McQueen",
+  "club": "Chelsea",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-max-merrick",
+  "player": "Max Merrick",
+  "club": "Chelsea",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-shim-mheuka",
+  "player": "Shim Mheuka",
+  "club": "Chelsea",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-mykhailo-mudryk",
+  "player": "Mykhailo Mudryk",
+  "club": "Chelsea",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-harrison-murray-campbell",
+  "player": "Harrison Murray-Campbell",
+  "club": "Chelsea",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-dujuan-richards",
+  "player": "Dujuan Richards",
+  "club": "Chelsea",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-ishe-samuels-smith",
+  "player": "Ishé Samuels-Smith",
+  "club": "Chelsea",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-hudson-sands",
+  "player": "Hudson Sands",
+  "club": "Chelsea",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-mamadou-sarr",
+  "player": "Mamadou Sarr",
+  "club": "Chelsea",
+  "contract_end": "2033",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-dastan-satpayev",
+  "player": "Dastan Satpayev",
+  "club": "Chelsea",
+  "contract_end": "2033",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-robert-sanchez",
+  "player": "Robert Sánchez",
+  "club": "Chelsea",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-shaun-wade",
+  "player": "Shaun Wade",
+  "club": "Chelsea",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-reggie-walsh",
+  "player": "Reggie Walsh",
+  "club": "Chelsea",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-caleb-wiley",
+  "player": "Caleb Wiley",
+  "club": "Chelsea",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-chelsea-kaiden-wilson",
+  "player": "Kaiden Wilson",
+  "club": "Chelsea",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-ben-wilson",
+  "player": "Ben Wilson",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-carl-rushworth",
+  "player": "Carl Rushworth",
+  "club": "Coventry City",
+  "contract_end": "31 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-dan-bentley",
+  "player": "Dan Bentley",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-luke-bell",
+  "player": "Luke Bell",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-oscar-varney",
+  "player": "Oscar Varney",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-jay-dasilva",
+  "player": "Jay Dasilva",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-bobby-thomas",
+  "player": "Bobby Thomas",
+  "club": "Coventry City",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-stephen-mfuni",
+  "player": "Stephen Mfuni",
+  "club": "Coventry City",
+  "contract_end": "31 May 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-kaine-kesler-hayden",
+  "player": "Kaine Kesler-Hayden",
+  "club": "Coventry City",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-jake-bidwell",
+  "player": "Jake Bidwell",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-joel-latibeaudiere",
+  "player": "Joel Latibeaudiere",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-aurele-amenda",
+  "player": "Aurèle Amenda",
+  "club": "Coventry City",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-luke-woolfenden",
+  "player": "Luke Woolfenden",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-milan-van-ewijk",
+  "player": "Milan van Ewijk",
+  "club": "Coventry City",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-riccardo-di-trolio",
+  "player": "Riccardo Di Trolio",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-jack-rudoni",
+  "player": "Jack Rudoni",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-matt-grimes",
+  "player": "Matt Grimes",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-tatsuhiro-sakamoto",
+  "player": "Tatsuhiro Sakamoto",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-caleb-yirenkyi",
+  "player": "Caleb Yirenkyi",
+  "club": "Coventry City",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-ephron-mason-clark",
+  "player": "Ephron Mason-Clark",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-frank-onyeka",
+  "player": "Frank Onyeka",
+  "club": "Coventry City",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-josh-eccles",
+  "player": "Josh Eccles",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-victor-torp",
+  "player": "Victor Torp",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-yann-gboho",
+  "player": "Yann Gboho",
+  "club": "Coventry City",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-gustavo-hamer",
+  "player": "Gustavo Hamer",
+  "club": "Coventry City",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-george-shepherd",
+  "player": "George Shepherd",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-ellis-simms",
+  "player": "Ellis Simms",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-haji-wright",
+  "player": "Haji Wright",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-taiwo-awoniyi",
+  "player": "Taiwo Awoniyi",
+  "club": "Coventry City",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-loum-tchaouna",
+  "player": "Loum Tchaouna",
+  "club": "Coventry City",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-brandon-thomas-asante",
+  "player": "Brandon Thomas-Asante",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-sidiki-cherif",
+  "player": "Sidiki Cherif",
+  "club": "Coventry City",
+  "contract_end": "30 June 2032",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-aidan-dausch",
+  "player": "Aidan Dausch",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-oliver-dovin",
+  "player": "Oliver Dovin",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-liam-kitching",
+  "player": "Liam Kitching",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-raphael",
+  "player": "Raphael",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-miguel-angel-brau",
+  "player": "Miguel Ángel Brau",
+  "club": "Coventry City",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-isaac-moore",
+  "player": "Isaac Moore",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-norman-bassette",
+  "player": "Norman Bassette",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-callum-perry",
+  "player": "Callum Perry",
+  "club": "Coventry City",
+  "contract_end": "31 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-harvey-broad",
+  "player": "Harvey Broad",
+  "club": "Coventry City",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-coventry-city-kai-andrews",
+  "player": "Kai Andrews",
+  "club": "Coventry City",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-alex-palmer",
+  "player": "Alex Palmer",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-david-button",
+  "player": "David Button",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2026",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-christian-walton",
+  "player": "Christian Walton",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-kjell-scherpen",
+  "player": "Kjell Scherpen",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-darnell-furlong",
+  "player": "Darnell Furlong",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-leif-davis",
+  "player": "Leif Davis",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-cedric-kipre",
+  "player": "Cédric Kipré",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-issa-diop",
+  "player": "Issa Diop",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-jacob-greaves",
+  "player": "Jacob Greaves",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-dara-o-shea",
+  "player": "Dara O'Shea",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-abdoul-ouattara",
+  "player": "Abdoul Ouattara",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-azor-matusiwa",
+  "player": "Azor Matusiwa",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-florentino-luis",
+  "player": "Florentino Luís",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-jack-taylor",
+  "player": "Jack Taylor",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-sasa-lukic",
+  "player": "Saša Lukić",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-exequiel-palacios",
+  "player": "Exequiel Palacios",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-marcelino-nunez",
+  "player": "Marcelino Núñez",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-abdul-fatawu",
+  "player": "Abdul Fatawu",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-sindre-walle-egeli",
+  "player": "Sindre Walle Egeli",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-zian-flemming",
+  "player": "Zian Flemming",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-julio-enciso",
+  "player": "Julio Enciso",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-jaden-philogene",
+  "player": "Jaden Philogene",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-emersonn",
+  "player": "Emersonn",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-kasey-mcateer",
+  "player": "Kasey McAteer",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-chuba-akpom",
+  "player": "Chuba Akpom",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-anis-mehmeti",
+  "player": "Anis Mehmeti",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-daizen-maeda",
+  "player": "Daizen Maeda",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-jack-clarke",
+  "player": "Jack Clarke",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-ben-johnson",
+  "player": "Ben Johnson",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-chiedozie-ogbene",
+  "player": "Chiedozie Ogbene",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-cameron-humphreys",
+  "player": "Cameron Humphreys",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-kayne-van-oevelen",
+  "player": "Kayne van Oevelen",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-cieran-slicker",
+  "player": "Cieran Slicker",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-ali-al-hamadi",
+  "player": "Ali Al-Hamadi",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-ipswich-town-sammie-szmodics",
+  "player": "Sammie Szmodics",
+  "club": "Ipswich Town",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-gianluigi-donnarumma",
+  "player": "Gianluigi Donnarumma",
+  "club": "Manchester City",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-marcus-bettinelli",
+  "player": "Marcus Bettinelli",
+  "club": "Manchester City",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-geronimo-rulli",
+  "player": "Gerónimo Rulli",
+  "club": "Manchester City",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-ruben-dias",
+  "player": "Rúben Dias",
+  "club": "Manchester City",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-marc-guehi",
+  "player": "Marc Guéhi",
+  "club": "Manchester City",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-rayan-ait-nouri",
+  "player": "Rayan Aït-Nouri",
+  "club": "Manchester City",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-vitor-reis",
+  "player": "Vitor Reis",
+  "club": "Manchester City",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-josko-gvardiol",
+  "player": "Joško Gvardiol",
+  "club": "Manchester City",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-matheus-nunes",
+  "player": "Matheus Nunes",
+  "club": "Manchester City",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-abdukodir-khusanov",
+  "player": "Abdukodir Khusanov",
+  "club": "Manchester City",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-kaden-braithwaite",
+  "player": "Kaden Braithwaite",
+  "club": "Manchester City",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-rico-lewis",
+  "player": "Rico Lewis",
+  "club": "Manchester City",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-elliot-anderson",
+  "player": "Elliot Anderson",
+  "club": "Manchester City",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-mateo-kovacic",
+  "player": "Mateo Kovačić",
+  "club": "Manchester City",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-rayan-cherki",
+  "player": "Rayan Cherki",
+  "club": "Manchester City",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-enzo-fernandez",
+  "player": "Enzo Fernández",
+  "club": "Manchester City",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-ayyoub-bouaddi",
+  "player": "Ayyoub Bouaddi",
+  "club": "Manchester City",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-nico-o-reilly",
+  "player": "Nico O'Reilly",
+  "club": "Manchester City",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-phil-foden",
+  "player": "Phil Foden",
+  "club": "Manchester City",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-iliman-ndiaye",
+  "player": "Iliman Ndiaye",
+  "club": "Manchester City",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-erling-haaland",
+  "player": "Erling Haaland",
+  "club": "Manchester City",
+  "contract_end": "2034",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-jeremy-doku",
+  "player": "Jérémy Doku",
+  "club": "Manchester City",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-allan",
+  "player": "Allan",
+  "club": "Manchester City",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-antoine-semenyo",
+  "player": "Antoine Semenyo",
+  "club": "Manchester City",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-ryan-mcaidoo",
+  "player": "Ryan McAidoo",
+  "club": "Manchester City",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-manchester-city-floyd-samba",
+  "player": "Floyd Samba",
+  "club": "Manchester City",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-john-victor",
+  "player": "John Victor",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-matz-sels",
+  "player": "Matz Sels",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-steven-benda",
+  "player": "Steven Benda",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-ousmane-diomande",
+  "player": "Ousmane Diomande",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-neco-williams",
+  "player": "Neco Williams",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-murillo",
+  "player": "Murillo",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-jair-cunha",
+  "player": "Jair Cunha",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-luca-netz",
+  "player": "Luca Netz",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-daniel-munoz",
+  "player": "Daniel Muñoz",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-nikola-milenkovic",
+  "player": "Nikola Milenković",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-ola-aina",
+  "player": "Ola Aina",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-nicolo-savona",
+  "player": "Nicolò Savona",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-ibrahim-sangare",
+  "player": "Ibrahim Sangaré",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-nicolas-dominguez",
+  "player": "Nicolás Domínguez",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-morgan-gibbs-white",
+  "player": "Morgan Gibbs-White",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-xaver-schlager",
+  "player": "Xaver Schlager",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-ryan-yates",
+  "player": "Ryan Yates",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-james-mcatee",
+  "player": "James McAtee",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-callum-hudson-odoi",
+  "player": "Callum Hudson-Odoi",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-chris-wood",
+  "player": "Chris Wood",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-igor-jesus",
+  "player": "Igor Jesus",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-dan-ndoye",
+  "player": "Dan Ndoye",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-arnaud-kalimuendo",
+  "player": "Arnaud Kalimuendo",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-liam-delap",
+  "player": "Liam Delap",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-morato",
+  "player": "Morato",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-eric-da-silva-moreira",
+  "player": "Eric da Silva Moreira",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-tyler-bindon",
+  "player": "Tyler Bindon",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-zach-abbott",
+  "player": "Zach Abbott",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-cuiabano",
+  "player": "Cuiabano",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-omari-hutchinson",
+  "player": "Omari Hutchinson",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-dilane-bakwa",
+  "player": "Dilane Bakwa",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-nottingham-forest-jota-silva",
+  "player": "Jota Silva",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-joan-garcia",
+  "player": "Joan Garcia",
+  "club": "Barcelona",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-wojciech-szczesny",
+  "player": "Wojciech Szczęsny",
+  "club": "Barcelona",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-dominik-livakovic",
+  "player": "Dominik Livaković",
+  "club": "Barcelona",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-joao-cancelo",
+  "player": "João Cancelo",
+  "club": "Barcelona",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-alejandro-balde",
+  "player": "Alejandro Balde",
+  "club": "Barcelona",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-pau-cubarsi",
+  "player": "Pau Cubarsí",
+  "club": "Barcelona",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-xavi-espart",
+  "player": "Xavi Espart",
+  "club": "Barcelona",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-andreas-christensen",
+  "player": "Andreas Christensen",
+  "club": "Barcelona",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-gerard-martin",
+  "player": "Gerard Martín",
+  "club": "Barcelona",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-jules-kounde",
+  "player": "Jules Koundé",
+  "club": "Barcelona",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-eric-garcia",
+  "player": "Eric García",
+  "club": "Barcelona",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-brian-farinas",
+  "player": "Brian Fariñas",
+  "club": "Barcelona",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-gavi",
+  "player": "Gavi",
+  "club": "Barcelona",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-fermin-lopez",
+  "player": "Fermín López",
+  "club": "Barcelona",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-pedri",
+  "player": "Pedri",
+  "club": "Barcelona",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-rodri",
+  "player": "Rodri",
+  "club": "Barcelona",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-dani-olmo",
+  "player": "Dani Olmo",
+  "club": "Barcelona",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-frenkie-de-jong",
+  "player": "Frenkie de Jong",
+  "club": "Barcelona",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-marc-bernal",
+  "player": "Marc Bernal",
+  "club": "Barcelona",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-gabriel-jesus",
+  "player": "Gabriel Jesus",
+  "club": "Barcelona",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-lamine-yamal",
+  "player": "Lamine Yamal",
+  "club": "Barcelona",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-raphinha",
+  "player": "Raphinha",
+  "club": "Barcelona",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-karim-adeyemi",
+  "player": "Karim Adeyemi",
+  "club": "Barcelona",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-anthony-gordon",
+  "player": "Anthony Gordon",
+  "club": "Barcelona",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-roony-bardghji",
+  "player": "Roony Bardghji",
+  "club": "Barcelona",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-jesse-bisiwu",
+  "player": "Jesse Bisiwu",
+  "club": "Barcelona",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-hamza-abdelkarim",
+  "player": "Hamza Abdelkarim",
+  "club": "Barcelona",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-ebrima-tunkara",
+  "player": "Ebrima Tunkara",
+  "club": "Barcelona",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-eder-aller",
+  "player": "Eder Aller",
+  "club": "Barcelona",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-orian-goren",
+  "player": "Orian Goren",
+  "club": "Barcelona",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-jordi-pesquer",
+  "player": "Jordi Pesquer",
+  "club": "Barcelona",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-iker-rodriguez",
+  "player": "Iker Rodríguez",
+  "club": "Barcelona",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-shane-kluivert",
+  "player": "Shane Kluivert",
+  "club": "Barcelona",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-pedro-villar",
+  "player": "Pedro Villar",
+  "club": "Barcelona",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-landry-farre",
+  "player": "Landry Farré",
+  "club": "Barcelona",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-guillem-victor",
+  "player": "Guillem Víctor",
+  "club": "Barcelona",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-alex-campos",
+  "player": "Àlex Campos",
+  "club": "Barcelona",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "es-barcelona-oscar-gistau",
+  "player": "Òscar Gistau",
+  "club": "Barcelona",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-alessandro-longoni",
+  "player": "Alessandro Longoni",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-lucas-chevalier",
+  "player": "Lucas Chevalier",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-matvey-safonov",
+  "player": "Matvey Safonov",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-achraf-hakimi",
+  "player": "Achraf Hakimi",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-lucas-beraldo",
+  "player": "Lucas Beraldo",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-marquinhos",
+  "player": "Marquinhos",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-illia-zabarnyi",
+  "player": "Illia Zabarnyi",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-lucas-digne",
+  "player": "Lucas Digne",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-lucas-hernandez",
+  "player": "Lucas Hernandez",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-nuno-mendes",
+  "player": "Nuno Mendes",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-david-boly",
+  "player": "David Boly",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-willian-pacho",
+  "player": "Willian Pacho",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-fabian-ruiz",
+  "player": "Fabián Ruiz",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-maghnes-akliouche",
+  "player": "Maghnes Akliouche",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-vitinha",
+  "player": "Vitinha",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-senny-mayulu",
+  "player": "Senny Mayulu",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-dro-fernandez",
+  "player": "Dro Fernández",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-warren-zaire-emery",
+  "player": "Warren Zaïre-Emery",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-joao-neves",
+  "player": "João Neves",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-khvicha-kvaratskhelia",
+  "player": "Khvicha Kvaratskhelia",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-ferran-torres",
+  "player": "Ferran Torres",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-ousmane-dembele",
+  "player": "Ousmane Dembélé",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-desire-doue",
+  "player": "Désiré Doué",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-mika-godts",
+  "player": "Mika Godts",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-paris-saint-germain-quentin-ndjantou",
+  "player": "Quentin Ndjantou",
+  "club": "Paris Saint-Germain",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-josep-martinez",
+  "player": "Josep Martínez",
+  "club": "Inter Milan",
+  "contract_end": "€13.2m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-raffaele-di-gennaro",
+  "player": "Raffaele Di Gennaro",
+  "club": "Inter Milan",
+  "contract_end": "Free",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-ivan-provedel",
+  "player": "Ivan Provedel",
+  "club": "Inter Milan",
+  "contract_end": "€3.0m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-john-stones",
+  "player": "John Stones",
+  "club": "Inter Milan",
+  "contract_end": "Free",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-manuel-akanji",
+  "player": "Manuel Akanji",
+  "club": "Inter Milan",
+  "contract_end": "€17.0m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-benjamin-pavard",
+  "player": "Benjamin Pavard",
+  "club": "Inter Milan",
+  "contract_end": "€31.3m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-carlos-augusto",
+  "player": "Carlos Augusto",
+  "club": "Inter Milan",
+  "contract_end": "€13.2m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-yann-aurel-bisseck",
+  "player": "Yann Aurel Bisseck",
+  "club": "Inter Milan",
+  "contract_end": "€7.2m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-federico-dimarco",
+  "player": "Federico Dimarco",
+  "club": "Inter Milan",
+  "contract_end": "€5.2m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-alessandro-bastoni",
+  "player": "Alessandro Bastoni",
+  "club": "Inter Milan",
+  "contract_end": "€31.1m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-djed-spence",
+  "player": "Djed Spence",
+  "club": "Inter Milan",
+  "contract_end": "€31.5m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-aleksandar-stankovic",
+  "player": "Aleksandar Stanković",
+  "club": "Inter Milan",
+  "contract_end": "€23.0m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-piotr-zielinski",
+  "player": "Piotr Zieliński",
+  "club": "Inter Milan",
+  "contract_end": "Free",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-petar-sucic",
+  "player": "Petar Sučić",
+  "club": "Inter Milan",
+  "contract_end": "€14.0m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-luis-henrique",
+  "player": "Luis Henrique",
+  "club": "Inter Milan",
+  "contract_end": "€23.0m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-andy-diouf",
+  "player": "Andy Diouf",
+  "club": "Inter Milan",
+  "contract_end": "€20.0m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-hakan-calhanoglu",
+  "player": "Hakan Çalhanoğlu",
+  "club": "Inter Milan",
+  "contract_end": "Free",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-curtis-jones",
+  "player": "Curtis Jones",
+  "club": "Inter Milan",
+  "contract_end": "€30.0m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-henrikh-mkhitaryan",
+  "player": "Henrikh Mkhitaryan",
+  "club": "Inter Milan",
+  "contract_end": "Free",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-nicolo-barella",
+  "player": "Nicolò Barella",
+  "club": "Inter Milan",
+  "contract_end": "€40.5m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-marcus-thuram",
+  "player": "Marcus Thuram",
+  "club": "Inter Milan",
+  "contract_end": "Free",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-lautaro-martinez",
+  "player": "Lautaro Martínez",
+  "club": "Inter Milan",
+  "contract_end": "€25.0m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-ange-yoan-bonny",
+  "player": "Ange-Yoan Bonny",
+  "club": "Inter Milan",
+  "contract_end": "€23.0m",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-inter-milan-pio-esposito",
+  "player": "Pio Esposito",
+  "club": "Inter Milan",
+  "contract_end": "N/A",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-kamil-grabara",
+  "player": "Kamil Grabara",
+  "club": "Juventus",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-carlo-pinsoglio",
+  "player": "Carlo Pinsoglio",
+  "club": "Juventus",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-neto",
+  "player": "Neto",
+  "club": "Juventus",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-zeki-celik",
+  "player": "Zeki Çelik",
+  "club": "Juventus",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-bremer",
+  "player": "Bremer",
+  "club": "Juventus",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-federico-gatti",
+  "player": "Federico Gatti",
+  "club": "Juventus",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-lloyd-kelly",
+  "player": "Lloyd Kelly",
+  "club": "Juventus",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-pierre-kalulu",
+  "player": "Pierre Kalulu",
+  "club": "Juventus",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-andrea-cambiaso",
+  "player": "Andrea Cambiaso",
+  "club": "Juventus",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-daniele-rugani",
+  "player": "Daniele Rugani",
+  "club": "Juventus",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-jhon-lucumi",
+  "player": "Jhon Lucumí",
+  "club": "Juventus",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-juan-cabal",
+  "player": "Juan Cabal",
+  "club": "Juventus",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-manuel-locatelli",
+  "player": "Manuel Locatelli",
+  "club": "Juventus",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-teun-koopmeiners",
+  "player": "Teun Koopmeiners",
+  "club": "Juventus",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-douglas-luiz",
+  "player": "Douglas Luiz",
+  "club": "Juventus",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-kerim-alajbegovic",
+  "player": "Kerim Alajbegović",
+  "club": "Juventus",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-khephren-thuram",
+  "player": "Khéphren Thuram",
+  "club": "Juventus",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-weston-mckennie",
+  "player": "Weston McKennie",
+  "club": "Juventus",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-nico-gonzalez",
+  "player": "Nico González",
+  "club": "Juventus",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-augusto-owusu",
+  "player": "Augusto Owusu",
+  "club": "Juventus",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-francisco-conceicao",
+  "player": "Francisco Conceição",
+  "club": "Juventus",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-randal-kolo-muani",
+  "player": "Randal Kolo Muani",
+  "club": "Juventus",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-kenan-y-ld-z",
+  "player": "Kenan Yıldız",
+  "club": "Juventus",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-edon-zhegrova",
+  "player": "Edon Zhegrova",
+  "club": "Juventus",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-jeremie-boga",
+  "player": "Jérémie Boga",
+  "club": "Juventus",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-arkadiusz-milik",
+  "player": "Arkadiusz Milik",
+  "club": "Juventus",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-jeff-ekhator",
+  "player": "Jeff Ekhator",
+  "club": "Juventus",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-justin-oboavwoduo",
+  "player": "Justin Oboavwoduo",
+  "club": "Juventus",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-mattia-perin",
+  "player": "Mattia Perin",
+  "club": "Juventus",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-michele-di-gregorio",
+  "player": "Michele Di Gregorio",
+  "club": "Juventus",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-fabio-miretti",
+  "player": "Fabio Miretti",
+  "club": "Juventus",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-jonathan-david",
+  "player": "Jonathan David",
+  "club": "Juventus",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-pietro-terracciano",
+  "player": "Pietro Terracciano",
+  "club": "AC Milan",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-mike-maignan",
+  "player": "Mike Maignan",
+  "club": "AC Milan",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-lorenzo-torriani",
+  "player": "Lorenzo Torriani",
+  "club": "AC Milan",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-pervis-estupinan",
+  "player": "Pervis Estupiñán",
+  "club": "AC Milan",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-koni-de-winter",
+  "player": "Koni De Winter",
+  "club": "AC Milan",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-sankhoun-diawara",
+  "player": "Sankhoun Diawara",
+  "club": "AC Milan",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-fikayo-tomori",
+  "player": "Fikayo Tomori",
+  "club": "AC Milan",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-strahinja-pavlovic",
+  "player": "Strahinja Pavlović",
+  "club": "AC Milan",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-davide-bartesaghi",
+  "player": "Davide Bartesaghi",
+  "club": "AC Milan",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-mario-gila",
+  "player": "Mario Gila",
+  "club": "AC Milan",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-valeri-vladimirov",
+  "player": "Valeri Vladimirov",
+  "club": "AC Milan",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-filippo-terracciano",
+  "player": "Filippo Terracciano",
+  "club": "AC Milan",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-matteo-gabbia",
+  "player": "Matteo Gabbia",
+  "club": "AC Milan",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-ruben-loftus-cheek",
+  "player": "Ruben Loftus-Cheek",
+  "club": "AC Milan",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-christian-pulisic",
+  "player": "Christian Pulisic",
+  "club": "AC Milan",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-adrien-rabiot",
+  "player": "Adrien Rabiot",
+  "club": "AC Milan",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-luka-modric",
+  "player": "Luka Modrić",
+  "club": "AC Milan",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-diego-moreira",
+  "player": "Diego Moreira",
+  "club": "AC Milan",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-christian-comotto",
+  "player": "Christian Comotto",
+  "club": "AC Milan",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-ardon-jashari",
+  "player": "Ardon Jashari",
+  "club": "AC Milan",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-alexis-saelemaekers",
+  "player": "Alexis Saelemaekers",
+  "club": "AC Milan",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-alphadjo-cisse",
+  "player": "Alphadjo Cisse",
+  "club": "AC Milan",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-yunus-musah",
+  "player": "Yunus Musah",
+  "club": "AC Milan",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-goncalo-ramos",
+  "player": "Gonçalo Ramos",
+  "club": "AC Milan",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-samuel-chukwueze",
+  "player": "Samuel Chukwueze",
+  "club": "AC Milan",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-ac-milan-francesco-camarda",
+  "player": "Francesco Camarda",
+  "club": "AC Milan",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
   "player_id": "eng-arsenal-david-raya",
   "player": "David Raya",
   "club": "Arsenal",

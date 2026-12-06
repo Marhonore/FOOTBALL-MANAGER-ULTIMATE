@@ -70,11 +70,13 @@ Modules indépendants, interfaces explicites, aucun autoload global :
 
 Les clubs portent leur **vraie ville** et un **nom original fictif** ; les joueurs sont entièrement fictifs. Nous avons volontairement écarté les vrais noms de clubs (même modifiés d'un caractère) pour ne pas contourner les marques déposées — c'est la pratique standard de l'industrie. `data/clubs_europe.json` et `data/names.json` sont extensibles.
 
-## Base de données réelle (en construction)
+## Base de données réelle (en construction, par lots)
 
-Un travail parallèle construit une base de **vraies données** dans [`FOOTBALL_MANAGER_ULTIMATE_DATABASE/`](FOOTBALL_MANAGER_ULTIMATE_DATABASE/) (archive ZIP incluse). Chaque information porte un statut : VERIFIED (source URL + date de consultation), ESTIMATED (attributs de jeu, note, potentiel, valeur — jamais des données officielles), UNKNOWN (aucune invention).
+Un travail parallèle construit une base de **vraies données** dans [`FOOTBALL_MANAGER_ULTIMATE_DATABASE/`](FOOTBALL_MANAGER_ULTIMATE_DATABASE/) (archive ZIP incluse, 1 127 fichiers JSON). Chaque information porte un statut : VERIFIED (source URL + date de consultation), ESTIMATED (attributs de jeu, note, potentiel, valeur — jamais des données officielles), UNKNOWN (aucune invention).
 
-**Couverture actuelle (Lot 1, consulté le 2026-12-06) : Angleterre, Premier League 2026-27** — 20 clubs vérifiés (villes, stades, managers), effectifs complets vérifiés pour Arsenal (27), Liverpool (35) et Hull City (33), 62 contrats, 24 prêts, 8 agents libres, 16 membres de staff, statistiques de saison. 964 champs VERIFIED / 1 995 ESTIMATED / 557 UNKNOWN. **Mission non terminée** : 17 clubs de PL sans effectif détaillé, Championship/League One et 49 pays restants — voir `validation/missing_data.json` et `sources.json`.
+**Couverture actuelle (consultée le 2026-12-06, saison 2026-27)** : 5 pays (Angleterre, France, Espagne, Italie, Allemagne), 6 compétitions, **120 clubs vérifiés** (villes, stades, capacités quand publiés), **982 joueurs** avec **30 effectifs complets vérifiés** (17 clubs de Premier League 2026-27 + 13 grands clubs européens : Real Madrid, Barcelona, Atlético, Bayern, Leverkusen, Dortmund, PSG, Marseille, Monaco, Inter, Juventus, Milan, Napoli), 485 contrats, 24 prêts documentés, 8 agents libres, 16 membres de staff. 6 686 champs VERIFIED / 20 622 ESTIMATED / 7 107 UNKNOWN. 0 erreur, 0 doublon.
+
+**Mission non terminée** : effectifs manquants pour 90 clubs (dont Bournemouth, Leeds United et Manchester United — aucune liste d'effectif publiée sur leurs pages source), D2/D3 de la plupart des pays, 48 pays européens restants, sélections nationales — voir `FOOTBALL_MANAGER_ULTIMATE_DATABASE/validation/missing_data.json` et `sources.json`.
 
 ## Guide d'utilisation
 

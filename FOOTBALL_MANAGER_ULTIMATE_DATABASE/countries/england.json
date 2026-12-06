@@ -4,13 +4,14 @@
  "code": "ENG",
  "coverage": {
   "divisions_planned": 3,
-  "divisions_covered": 1,
+  "divisions_covered": 2,
   "covered": [
-   "Premier League 2026-27 (niveau 1, 20 clubs, noms et stades vérifiés)"
+   "Premier League 2026-27 (niveau 1, 20 clubs vérifiés, effectifs 17/20)",
+   "EFL Championship 2026-27 (niveau 2 : 24 clubs vérifiés, SANS effectifs)"
   ],
   "not_covered": [
-   "EFL Championship (niveau 2)",
-   "EFL League One (niveau 3)"
+   "EFL League One (niveau 3)",
+   "effectifs de Championship, Bournemouth, Leeds United, Manchester United"
   ]
  },
  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",

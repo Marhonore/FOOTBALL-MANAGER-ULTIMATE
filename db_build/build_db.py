@@ -73,6 +73,46 @@ for (name, short, city, stadium, cap, mgr, capt, kit, spons, colors) in CLUBS_RA
         "season": SEASON, "source": SRC_PL, "source_checked": CONSULTED,
     })
 
+# ---------------------------------------------------------------- DONNEES SCRAPPES (lots 2+)
+SCR_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "scraped", "scraped_data.json")
+SCR = json.load(open(SCR_PATH, encoding="utf-8")) if os.path.exists(SCR_PATH) else {"squads": {}, "leagues": {}, "failures": []}
+
+def norm(s):
+    s = unicodedata.normalize("NFD", str(s))
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+LEAGUE_INFO = [
+    ("eng-efl-championship", "EFL Championship", "england", "Championship", 2),
+    ("fr-ligue-1", "Ligue 1", "france", "France", 1),
+    ("es-la-liga", "La Liga", "spain", "Espagne", 1),
+    ("it-serie-a", "Serie A", "italy", "Italie", 1),
+    ("de-bundesliga", "Bundesliga", "germany", "Allemagne", 1),
+]
+for comp_id, comp_name, cty, cty_fr, level in LEAGUE_INFO:
+    lg = SCR["leagues"].get(comp_id)
+    if not lg: continue
+    for t in lg["teams"]:
+        nm = t["name"]
+        cid = "%s-%s" % (comp_id.split("-")[0], slug(nm))
+        if nm in CLUB_IDS or cid in [c["id"] for c in CLUBS]: continue
+        CLUB_IDS[nm] = cid
+        CLUBS.append({
+            "id": cid, "name": nm, "short_name": nm,
+            "country": cty, "city": (V(t["location"]) if t.get("location") else U()),
+            "competition": comp_id, "division": level,
+            "stadium": (V(t["stadium"]) if t.get("stadium") else U()),
+            "stadium_capacity": (V(t["capacity"]) if t.get("capacity") else U()),
+            "founded": U(), "coach": U(), "president": U(),
+            "budget": U(), "squad_value": U(), "colors": U(),
+            "kit_supplier": U(), "main_sponsor": U(), "website": U(),
+            "season": SEASON, "source": lg["source"], "source_checked": CONSULTED,
+            "squad_status": "non recherche",
+        })
+NEW_COUNTRIES = {cty: cty_fr for (_c, _n, cty, cty_fr, _l) in LEAGUE_INFO if SCR["leagues"].get(_c)}
+SCR_SRC = {}
+
+
 # ---------------------------------------------------------------- PLAYERS
 # tuple: club, num, name, positions(main/secondaires "A / B"), dob, height, foot,
 #        nationality(ISO ou None), joined, from, contract_end, status, fee_gbp, notes
@@ -81,7 +121,39 @@ def add(club, num, name, pos, dob, h=None, foot=None, nat=None, joined=None,
         frm=None, cend=None, status="squad", fee=None, **kw):
     P.append(dict(club=club, num=num, name=name, pos=pos, dob=dob, h=h, foot=foot,
                   nat=nat, joined=joined, frm=frm, cend=cend, status=status, fee=fee,
-                  apps=kw.get("apps"), goals=kw.get("goals"), bp=kw.get("bp")))
+                  apps=kw.get("apps"), goals=kw.get("goals"), bp=kw.get("bp"),
+                  age=kw.get("age")))
+
+# effectifs scrapes -> enregistrements P
+SKIPPED_DUP = []
+_seen_names = set((str(r["name"]).lower(), r["dob"]) for r in P)
+for club_name, sq in SCR["squads"].items():
+    nm_norm = norm(club_name)
+    tgt = None
+    for cn in CLUB_IDS:
+        cn_norm = norm(cn)
+        if cn_norm == nm_norm or cn_norm.startswith(nm_norm) or nm_norm.startswith(cn_norm):
+            tgt = cn; break
+    if tgt is None: continue
+    SCR_SRC[tgt] = sq["source"]
+    for r in sq["players"]:
+        key = (str(r["name"]).lower(), r["dob"])
+        if key in _seen_names:
+            SKIPPED_DUP.append({"name": r["name"], "club": tgt})
+            continue
+        _seen_names.add(key)
+        pos = r.get("pos")
+        if not pos: continue
+        num = None
+        if r.get("num") and str(r["num"]).strip().isdigit():
+            num = int(str(r["num"]).strip())
+        age_kw = None
+        if r.get("age") and str(r["age"]).strip().isdigit():
+            age_kw = int(str(r["age"]).strip())
+        add(tgt, num, r["name"], pos, r.get("dob"), None, None, r.get("nat"),
+            r.get("joined"), r.get("frm"), r.get("cend"), r.get("role") or "squad",
+            fee=r.get("fee"), age=age_kw)
+SCR_MODES = {cn: sq.get("mode", "squad") for cn, sq in SCR["squads"].items()}
 
 # --- Arsenal (source SRC_ARS ; nationalités, taille, pied vérifiés)
 A = "Arsenal"
@@ -247,7 +319,38 @@ STAFF = [
 # ---------------------------------------------------------------- ESTIMATION DES ATTRIBUTS (jeu)
 NAT_ISO = {"ESP": "Espagne", "FRA": "France", "ENG": "Angleterre", "ECU": "Équateur",
            "BRA": "Brésil", "NED": "Pays-Bas", "ITA": "Italie", "NOR": "Norvège",
-           "SWE": "Suède", "GRE": "Grèce", "GER": "Allemagne"}
+           "SWE": "Suède", "GRE": "Grèce", "GER": "Allemagne", "SCO": "Écosse",
+           "WAL": "Pays de Galles", "NIR": "Irlande du Nord", "IRL": "Irlande",
+           "POR": "Portugal", "BEL": "Belgique", "SUI": "Suisse", "AUT": "Autriche",
+           "DEN": "Danemark", "FIN": "Finlande", "ISL": "Islande", "CZE": "Tchéquie",
+           "SVK": "Slovaquie", "SVN": "Slovénie", "CRO": "Croatie", "SRB": "Serbie",
+           "BIH": "Bosnie-Herzégovine", "MNE": "Monténégro", "MKD": "Macédoine du Nord",
+           "ALB": "Albanie", "BUL": "Bulgarie", "ROU": "Roumanie", "HUN": "Hongrie",
+           "POL": "Pologne", "UKR": "Ukraine", "RUS": "Russie", "BLR": "Bélarus",
+           "LTU": "Lituanie", "LVA": "Lettonie", "EST": "Estonie", "GEO": "Géorgie",
+           "ARM": "Arménie", "AZE": "Azerbaïdjan", "TUR": "Turquie", "ISR": "Israël",
+           "CYP": "Chypre", "MLT": "Malte", "KAZ": "Kazakhstan", "ARG": "Argentine",
+           "URU": "Uruguay", "PAR": "Paraguay", "CHI": "Chili", "COL": "Colombie",
+           "PER": "Pérou", "VEN": "Venezuela", "BOL": "Bolivie", "MEX": "Mexique",
+           "USA": "États-Unis", "CAN": "Canada", "CRC": "Costa Rica", "JAM": "Jamaïque",
+           "JPN": "Japon", "KOR": "Corée du Sud", "CHN": "Chine", "AUS": "Australie",
+           "NZL": "Nouvelle-Zélande", "MAR": "Maroc", "ALG": "Algérie", "TUN": "Tunisie",
+           "EGY": "Égypte", "SEN": "Sénégal", "NGA": "Nigeria", "GHA": "Ghana",
+           "CIV": "Côte d'Ivoire", "CMR": "Cameroun", "MLI": "Mali", "BFA": "Burkina Faso",
+           "GUI": "Guinée", "GAB": "Gabon", "COD": "RD Congo", "ZAM": "Zambie",
+           "RSA": "Afrique du Sud", "KEN": "Kenya", "CPV": "Cap-Vert",
+           "GAM": "Gambie", "TOG": "Togo", "BEN": "Bénin", "NIG": "Niger",
+           "TAN": "Tanzanie", "UGA": "Ouganda", "MOZ": "Mozambique", "ANG": "Angola",
+           "IRN": "Iran", "IRQ": "Irak", "KSA": "Arabie saoudite", "QAT": "Qatar",
+           "UAE": "Émirats arabes unis", "SYR": "Syrie", "LBN": "Liban", "JOR": "Jordanie",
+           "IND": "Inde", "THA": "Thaïlande", "UZB": "Ouzbékistan", "KOS": "Kosovo",
+           "XKX": "Kosovo", "PAN": "Panama", "HON": "Honduras", "SLV": "Salvador",
+           "GUA": "Guatemala", "TRI": "Trinité-et-Tobago", "CUW": "Curaçao",
+           "EQG": "Guinée équatoriale", "SUD": "Soudan", "LBY": "Libye",
+           "MAU": "Mauritanie", "SLE": "Sierra Leone", "GNB": "Guinée-Bissau",
+           "COM": "Comores", "MAD": "Madagascar", "CGO": "Congo", "SWZ": "Eswatini",
+           "NAM": "Namibie", "ZIM": "Zimbabwe", "MWI": "Malawi", "RWA": "Rwanda",
+           "BDI": "Burundi", "ETH": "Éthiopie", "DJI": "Djibouti", "SOM": "Somalie"}
 ATTR_NAMES = ["vitesse", "acceleration", "endurance", "force", "controle", "dribble",
               "passe_courte", "passe_longue", "vision", "finition", "puissance_tir",
               "jeu_de_tete", "tacle", "interception", "placement", "reactivite", "gardiennage"]
@@ -279,7 +382,8 @@ PROFILES = {
 }
 POS_GROUP = {"GK": "GK", "CB": "CB", "RB": "FB", "LB": "FB", "RWB": "FB", "LWB": "FB",
              "DM": "DM", "CM": "CM", "AM": "AM", "LM": "AM", "RM": "AM",
-             "LW": "W", "RW": "W", "CF": "ST", "ST": "ST"}
+             "LW": "W", "RW": "W", "CF": "ST", "ST": "ST",
+             "DF": "CB", "MF": "CM", "FW": "ST", "SS": "AM", "WB": "FB"}
 WTS = {"GK": {"gardiennage": 4.0, "placement": 2.0, "reactivite": 2.0}}
 
 def h32(s):
@@ -293,7 +397,10 @@ def jit(pid, i, span=5):
 
 def estimate_attributes(pid, main_pos, a):
     prof = dict(PROFILES[POS_GROUP[main_pos]])
-    m = -8 if a <= 19 else (-4 if a <= 22 else (0 if a <= 29 else (-2 if a <= 32 else -5)))
+    if a is None:
+        m = 0
+    else:
+        m = -8 if a <= 19 else (-4 if a <= 22 else (0 if a <= 29 else (-2 if a <= 32 else -5)))
     out = {}
     for i, k in enumerate(ATTR_NAMES):
         out[k] = E(max(30, min(95, prof[k] + m + jit(pid, i))), "low")
@@ -308,7 +415,10 @@ def overall_of(attrs, main_pos):
     return round(num / den)
 
 def potential_of(ov, a):
-    bonus = 12 if a <= 18 else (9 if a <= 21 else (5 if a <= 24 else (2 if a <= 28 else 0)))
+    if a is None:
+        bonus = 2
+    else:
+        bonus = 12 if a <= 18 else (9 if a <= 21 else (5 if a <= 24 else (2 if a <= 28 else 0)))
     return min(95, ov + bonus)
 
 def fee_to_eur(fee):
@@ -321,6 +431,7 @@ def fee_to_eur(fee):
     return None
 
 def market_value_eur(pid, ov, a, fee):
+    if a is None: a = 27
     if fee and "gratuit" not in fee and "Free" not in fee:
         v = fee_to_eur(fee)
         if v: return E(int(v * (1.15 if a <= 23 else (1.0 if a <= 29 else 0.6))), "low")
@@ -333,22 +444,43 @@ def wage_eur(ov):
 # ---------------------------------------------------------------- CONSTRUCTION DES FICHIERS
 for d in ["countries", "competitions", "clubs", "players", "statistics", "validation", "contracts", "loans"]:
     os.makedirs(os.path.join(OUT, d), exist_ok=True)
+for d in ["countries", "competitions", "clubs", "players"]:
+    for fn in os.listdir(os.path.join(OUT, d)):
+        if fn.endswith(".json"): os.remove(os.path.join(OUT, d, fn))
 
 def w(path, data):
     with open(os.path.join(OUT, path), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
 
+with_squad_ids = set()
 COUNTRIES = [{
     "id": "england", "name": "Angleterre", "code": "ENG",
     "coverage": {
-        "divisions_planned": 3, "divisions_covered": 1,
-        "covered": ["Premier League 2026-27 (niveau 1, 20 clubs, noms et stades vérifiés)"],
-        "not_covered": ["EFL Championship (niveau 2)", "EFL League One (niveau 3)"],
+        "divisions_planned": 3, "divisions_covered": 2,
+        "covered": ["Premier League 2026-27 (niveau 1, 20 clubs vérifiés, effectifs 17/20)",
+                    "EFL Championship 2026-27 (niveau 2 : 24 clubs vérifiés, SANS effectifs)"],
+        "not_covered": ["EFL League One (niveau 3)",
+                        "effectifs de Championship, Bournemouth, Leeds United, Manchester United"],
     },
     "source": SRC_PL, "checked": CONSULTED,
 }]
+for comp_id, comp_name, cty, cty_fr, level in LEAGUE_INFO:
+    lg = SCR["leagues"].get(comp_id)
+    if not lg or cty == "england": continue
+    COUNTRIES.append({
+        "id": cty, "name": cty_fr, "code": cty.upper()[:3],
+        "coverage": {
+            "divisions_planned": 3, "divisions_covered": 1,
+            "covered": ["%s 2026-27 (niveau 1 : %d clubs vérifiés, effectifs pour %d clubs)" % (
+                comp_name, len(lg["teams"]),
+                sum(1 for c in CLUBS if c["competition"] == comp_id and c["id"] in SCR_SRC))],
+            "not_covered": ["D2 et D3 de %s" % cty_fr, "effectifs des clubs restants"],
+        },
+        "source": lg["source"], "checked": CONSULTED,
+    })
 w("countries.json", COUNTRIES)
-w("countries/england.json", COUNTRIES[0])
+for c in COUNTRIES:
+    w("countries/%s.json" % c["id"], c)
 
 COMPETITIONS = [{
     "id": "eng-premier-league", "name": "Premier League", "country": "england", "level": 1,
@@ -360,8 +492,21 @@ COMPETITIONS = [{
                     "europa_league_league_phase": "5e place + vainqueur FA Cup 2026-27"},
     "source": SRC_PL, "checked": CONSULTED,
 }]
+for comp_id, comp_name, cty, cty_fr, level in LEAGUE_INFO:
+    lg = SCR["leagues"].get(comp_id)
+    if not lg: continue
+    COMPETITIONS.append({
+        "id": comp_id, "name": comp_name, "country": cty, "level": level,
+        "season": SEASON, "clubs_count": V(len(lg["teams"])),
+        "format": None, "matchdays": None, "start": None, "end": None,
+        "promotion": None, "relegation": None, "continental": None,
+        "coverage_note": "Clubs participants vérifiés ; format et règlements NON intégrés dans ce lot (statut UNKNOWN).",
+        "source": lg["source"], "checked": CONSULTED,
+    })
 w("competitions.json", COMPETITIONS)
-w("competitions/eng-premier-league.json", COMPETITIONS[0])
+for c in COMPETITIONS:
+    w("competitions/%s.json" % c["id"], c)
+
 w("clubs.json", CLUBS)
 for c in CLUBS:
     w("clubs/%s.json" % c["id"], c)
@@ -371,7 +516,7 @@ players, contracts, stats_status = [], [], {"VERIFIED": 0, "ESTIMATED": 0, "UNKN
 used_ids = {}
 for rec in P:
     club_name = rec["club"]; cid = CLUB_IDS[club_name]
-    src = {"Arsenal": SRC_ARS, "Liverpool": SRC_LIV, "Hull City": SRC_HUL}[club_name]
+    src = SCR_SRC.get(club_name) or {"Arsenal": SRC_ARS, "Liverpool": SRC_LIV, "Hull City": SRC_HUL}[club_name]
     tokens = [t for t in str(rec["status"]).split(";") if t]
     role = None; loan = None; contract_extra = None
     for t in tokens:
@@ -382,9 +527,12 @@ for rec in P:
     pid_base = "%s-%s" % (cid, slug(rec["name"]))
     used_ids[pid_base] = used_ids.get(pid_base, 0) + 1
     pid = pid_base if used_ids[pid_base] == 1 else "%s-%d" % (pid_base, used_ids[pid_base])
-    a = age(rec["dob"])
+    a = age(rec["dob"]) if rec["dob"] else rec.get("age")
     parts = [p.strip() for p in str(rec["pos"]).split("/")]
     main_pos = parts[0]; sec = parts[1:]
+    if main_pos not in POS_GROUP:
+        alt = [t for t in parts if t in POS_GROUP]
+        main_pos = alt[0] if alt else "CM"
     attrs = estimate_attributes(pid, main_pos, a)
     ov = overall_of(attrs, main_pos); pot = potential_of(ov, a)
     fee = rec["fee"]
@@ -393,8 +541,8 @@ for rec in P:
     p = {
         "id": pid, "full_name": rec["name"],
         "display_name": rec["name"],
-        "dob": V(rec["dob"]), "age": a,
-        "nationality": (V(NAT_ISO[rec["nat"]]) if rec["nat"] else U()),
+        "dob": (V(rec["dob"]) if rec["dob"] else U()), "age": a,
+        "nationality": ((lambda c: V(NAT_ISO.get(c, c)))(rec["nat"]) if rec["nat"] else U()),
         "secondary_nationalities": [],
         "height_cm": (V(rec["h"]) if rec["h"] else U()),
         "birthplace": (V(rec["bp"]) if rec.get("bp") else U()),
@@ -429,6 +577,7 @@ for rec in P:
     for grp in ("nationality", "height_cm", "strong_foot"):
         stats_status[p[grp]["status"]] += 1
 
+with_squad_ids = set(p["club"]["id"] for p in players)
 w("players.json", players)
 for p in players:
     w("players/%s.json" % p["id"], p)
@@ -470,6 +619,18 @@ SOURCES = [
      "data": ["effectif Hull City : 32 joueurs + 7 prêts sortants (numéro, poste, lieu de naissance, date de naissance, club précédent, frais, fin de contrat)", "staff", "transferts, libérés"],
      "reliability": "fiable ; non officiel"},
 ]
+for club_name, sq in SCR["squads"].items():
+    mode = sq.get("mode", "squad")
+    SOURCES.append({"id": "wiki-" + slug(club_name) + "-2026-27", "url": sq["source"],
+                    "publisher": "Wikipedia (EN)", "consulted": CONSULTED,
+                    "data": ["effectif %s : %d joueurs (%s)" % (club_name, len(sq["players"]),
+                             "effectif publié" if mode == "squad" else "dérivé du tableau d'apparitions, transférés sortants exclus")],
+                    "mode": mode, "reliability": "fiable ; non officiel"})
+for comp_id, lg in SCR["leagues"].items():
+    SOURCES.append({"id": "wiki-" + comp_id + "-2026-27", "url": lg["source"],
+                    "publisher": "Wikipedia (EN)", "consulted": CONSULTED,
+                    "data": ["clubs participants %s 2026-27 : %d (noms, stades, villes, capacités quand publiés)" % (lg["name"], len(lg["teams"]))],
+                    "reliability": "fiable ; non officiel"})
 w("sources.json", {"note": "Aucune source fabriquée. Transfermarkt/FBref non utilisés : leurs conditions d'utilisation interdisent la redistribution des données — Wikipedia (CC BY-SA 4.0) a été retenu.", "sources": SOURCES})
 
 # ---------------------------------------------------------------- VALIDATION
@@ -487,10 +648,13 @@ club_ids = set(c["id"] for c in CLUBS)
 if len(club_ids) != len(CLUBS): dupes.append("ids clubs en double")
 for p in players:
     if p["club"]["id"] not in club_ids: errors.append("club inconnu pour %s" % p["id"])
-    try: datetime.date.fromisoformat(p["dob"]["value"])
-    except Exception: errors.append("date de naissance invalide : %s" % p["id"])
+    if p["dob"]["value"] is None:
+        missing.append({"entity": p["id"], "field": "dob"})
+    else:
+        try: datetime.date.fromisoformat(p["dob"]["value"])
+        except Exception: errors.append("date de naissance invalide : %s" % p["id"])
     for k, v in p["attributes"].items():
-        if not (30 <= v["value"] <= 95): errors.append("attribut hors bornes : %s/%s" % (p["id"], k))
+        if v["value"] is not None and not (30 <= v["value"] <= 95): errors.append("attribut hors bornes : %s/%s" % (p["id"], k))
 for lo in LOANS:
     if lo["owner"] not in [c["name"] for c in CLUBS] and lo["owner"] not in ("Barcelona",):
         errors.append("prêt avec club propriétaire inconnu : %s" % lo["player"])
@@ -522,13 +686,18 @@ total_status = count_status(CLUBS, COMPETITIONS, players, contracts, LOANS, FREE
 quality = {
     "generated": AS_OF, "lot": "Lot 1 — Angleterre, Premier League 2026-27",
     "counts": {
-        "countries": 1, "competitions": 1, "clubs": len(CLUBS), "players": len(players),
+        "countries": len(COUNTRIES), "competitions": len(COMPETITIONS), "clubs": len(CLUBS),
+        "clubs_with_squad": len(with_squad_ids), "players": len(players),
         "contracts": len(contracts), "loans": len(LOANS), "free_agents": len(FREE_AGENTS),
         "staff": len(STAFF), "national_teams": 0,
         "players_by_club": {c["name"]: sum(1 for p in players if p["club"]["id"] == c["id"]) for c in CLUBS if sum(1 for p in players if p["club"]["id"] == c["id"])},
     },
+    "squads_modes": SCR_MODES,
+    "scraped_failures": SCR.get("failures", []),
     "status_counts_all_fields": total_status,
     "notes": [
+        "Effectifs issus des tableaux First-team squad des pages saison Wikipedia ; quand la page ne publie pas d'effectif, repli sur le tableau d'apparitions (joueurs transférés sortants exclus) — mode apps_fallback.",
+        "Les joueurs prêtés listés dans les tableaux d'effectif source sont rattachés à leur club propriétaire (statut squad), sauf Arsenal/Liverpool/Hull City (traités manuellement avec prêts documentés).",
         "VERIFIED = confirmé par une source listée dans sources.json (consultée le %s)." % CONSULTED,
         "ESTIMATED = estimation clairement identifiée (attributs de jeu, note, potentiel, valeur, salaire) — jamais des données officielles.",
         "UNKNOWN = information indisponible dans les sources ; remplacée par aucune invention.",
@@ -552,47 +721,66 @@ EUROPE = ["Albanie", "Allemagne", "Andorre", "Arménie", "Autriche", "Azerbaïdj
           "Malte", "Moldavie", "Monténégro", "Norvège", "Pays-Bas", "Pologne", "Portugal",
           "Roumanie", "Russie", "Saint-Marin", "Serbie", "Slovaquie", "Slovénie", "Suède",
           "Suisse", "Tchéquie", "Turquie", "Ukraine"]
-not_covered_countries = [{"country": c, "status": "PLANNED"} for c in EUROPE if c != "Angleterre"]
+_covered_fr = set(["Angleterre"] + [c["name"] for c in COUNTRIES if c["id"] != "england"])
+not_covered_countries = [{"country": c, "status": "PLANNED"} for c in EUROPE if c not in _covered_fr]
+partially_covered = [{"country": c["name"],
+                      "covered": c["coverage"]["covered"],
+                      "not_covered": c["coverage"]["not_covered"]} for c in COUNTRIES if c["id"] != "england"]
 w("validation/missing_data.json", {
     "generated": AS_OF,
     "countries_not_covered": not_covered_countries,
     "england_divisions_not_covered": ["EFL Championship (D2)", "EFL League One (D3)"],
-    "pl_clubs_without_squad": [c["name"] for c in CLUBS if c["name"] not in ("Arsenal", "Liverpool", "Hull City")],
+    "pl_clubs_without_squad": [c["name"] for c in CLUBS if c["competition"] == "eng-premier-league" and c["id"] not in with_squad_ids],
+    "clubs_without_squad": [c["name"] for c in CLUBS if c["id"] not in with_squad_ids],
+    "squads_derived_from_appearances": [cn for cn, m in SCR_MODES.items() if m == "apps_fallback"],
+    "scraped_duplicates_skipped": SKIPPED_DUP,
+    "partially_covered_countries": partially_covered,
     "known_field_gaps": missing[:400],
     "known_field_gaps_count": len(missing),
     "structural_gaps": [
         "Profondeur de rôle (titulaire/remplaçant/réserve) : non publiée dans les sources — statut UNKNOWN pour tous les joueurs hors prêts.",
         "Nationalité des joueurs de Liverpool et Hull City : non publiée dans les sources récupérées.",
-        "Taille et pied fort : vérifiés pour Arsenal uniquement.",
+        "Taille et pied fort : vérifiés pour Arsenal uniquement ; UNKNOWN partout ailleurs.",
+        "Dates de naissance : UNKNOWN pour les effectifs dérivés des apparitions et le format espagnol (âge seul publié).",
+        "Format, règlements, dates des compétitions hors Premier League : UNKNOWN (clubs vérifiés uniquement).",
         "Classement complet de Premier League : table source non étiquetée, non intégrée.",
         "Salaires réels : non publics — uniquement des estimations.",
     ],
 })
 
 # ---------------------------------------------------------------- README
+n_clubs_sq = len(with_squad_ids)
+n_countries = len(COUNTRIES)
+n_comps = len(COMPETITIONS)
+n_sq_mode_apps = sum(1 for m in SCR_MODES.values() if m == "apps_fallback")
 README = """# FOOTBALL MANAGER ULTIMATE — BASE DE DONNÉES
 
 Base de données footballistique réelle pour FOOTBALL MANAGER ULTIMATE (Godot 4).
-**État : Lot 1 sur un très long terme — LIRE LA COUVERTURE AVANT TOUTE UTILISATION.**
+**État : mission en cours par lots — LIRE LA COUVERTURE AVANT TOUTE UTILISATION.**
 
 ## Couverture réelle (au 2026-12-06)
 
 | Périmètre | Réalisé | Non réalisé |
 |---|---|---|
-| Pays européens | **1 / ~50** (Angleterre) | 49 pays — voir `validation/missing_data.json` |
-| Divisions | **1** (Premier League 2026-27) | Championship, League One, toutes les D2/D3 d'Europe |
-| Clubs | **20** (les 20 clubs de PL, identités/stades/managers vérifiés) | effectifs complets des 17 autres |
-| Joueurs | **95** (Arsenal 27, Liverpool 35, Hull City 33 — effectifs complets vérifiés, prêts inclus) | ~70 000 joueurs visés par la mission |
-| Prêts | **24** prêts documentés (propriétaire + club actuel) | — |
+| Pays européens | **%(n_countries)s / ~50** (Angleterre, France, Espagne, Italie, Allemagne) | ~45 pays — voir `validation/missing_data.json` |
+| Compétitions | **%(n_comps)s** (Premier League + Championship + Ligue 1 + La Liga + Serie A + Bundesliga) | formats et règlements hors PL : UNKNOWN |
+| Clubs | **%(n_clubs)s** (identités vérifiées, stades/capacités quand publiés) | D2/D3 de la plupart des pays |
+| Clubs avec effectif | **%(n_clubs_sq)s / %(n_clubs)s** | %(n_clubs_no_sq)s clubs sans effectif (liste dans `validation/missing_data.json`) |
+| Joueurs | **%(n_players)s** (identités vérifiées depuis les pages saison 2026-27) | ~70 000 joueurs visés par la mission |
+| Contrats | **%(n_contracts)s** (fins de contrat vérifiées quand publiées) | — |
+| Prêts | **24** prêts documentés en détail (Arsenal/Liverpool/Hull) | prêts des autres clubs : inclus dans les effectifs, non détaillés |
 | Agents libres | **8** (confirmés sans club au 06/12/2026) | — |
-| Staff | **16** membres (3 clubs) | — |
+| Staff | **16** membres (3 clubs) | staff des autres clubs |
 | Sélections nationales | 0 | prévu dans un lot ultérieur |
 
-## Statuts des informations
+Effectifs (mode) : %(n_mode_squad)s effectifs publiés, %(n_mode_apps)s dérivés du tableau d'apparitions
+(joueurs transférés sortants exclus — Brighton, Crystal Palace, Fulham, Sunderland).
+
+## Statuts des informations (compte réel : %(s_verified)s VERIFIED / %(s_estimated)s ESTIMATED / %(s_unknown)s UNKNOWN)
 
 - **VERIFIED** : confirmée par une source de `sources.json` (consultée le 2026-12-06).
 - **ESTIMATED** : estimation clairement identifiée (attributs de jeu, note générale, potentiel, valeur marchande, salaire). **Ce ne sont jamais des statistiques officielles** — profil par poste, modulé par l'âge, tirage déterministe par identifiant, confiance `low`.
-- **UNKNOWN** : information indisponible dans les sources — **aucune invention** ne la remplace.
+- **UNKNOWN** : information indisponible dans les sources — **aucune invention** ne la remplace (taille, pied fort, dates de naissance des formats sans DOB, règlements hors PL...).
 
 ## Sources et licences
 
@@ -612,27 +800,40 @@ validation/  quality_report.json · missing_data.json · duplicate_report.json
 
 ## Archive
 
-L'archive `FOOTBALL_MANAGER_ULTIMATE_DATABASE.zip` est un instantané de la base au 2026-12-06. Régénérer avec `python3 db_build/build_db.py` après chaque lot.
+L'archive `FOOTBALL_MANAGER_ULTIMATE_DATABASE.zip` est un instantané de la base au 2026-12-06. Régénérer avec `python3 db_build/scrape_wiki.py` puis `python3 db_build/build_db.py`.
 
-Les identifiants sont stables et uniques (`eng-arsenal`, `eng-arsenal-david-raya`…). Les fiches joueurs référencent leur club par identifiant, sans recopier les données du club.
+Les identifiants sont stables et uniques (`eng-arsenal`, `es-real-madrid-cf`, `eng-arsenal-david-raya`…). Les fiches joueurs référencent leur club par identifiant, sans recopier les données du club.
 
 ## Import dans FOOTBALL MANAGER ULTIMATE (Godot 4)
 
 Le jeu lit déjà du JSON. Pour fusionner cette base réelle avec le monde du jeu : charger `clubs.json` et `players.json` avec `FileAccess` + `JSON.parse_string`, mapper `club.id` → `Club` et `player.id` → `Player` du jeu (`src/data/club.gd`, `src/data/player.gd`). Les champs `ESTIMATED` alimentent directement les attributs du jeu ; les champs `UNKNOWN` doivent rester à leurs valeurs par défaut du générateur. Un adaptateur dédié est prévu lors de l'extension de la base.
 
-## Méthode et prochain lots
+## Méthode et prochains lots
 
 Méthode (§8 de la mission) : par pays et division → identification des clubs → vérification de participation → effectifs → sources → contrôles qualité → export → relecture. Les lots suivants conserveront les mêmes identifiants et formats.
 
-Prochains lots proposés : (1) effectifs des 17 autres clubs de PL ; (2) EFL Championship ; (3) France Ligue 1 ; etc. **Aucun pays ne sera déclaré terminé tant que ses clubs et effectifs manquent.**
+Faits (lots 1 à 5) : 20 clubs de PL identifiés ; effectifs complets vérifiés pour 17 clubs de PL (Arsenal, Liverpool, Hull manuellement avec détails ; 14 autres scrappés) ; 5 grands championnats (clubs et stades vérifiés) ; effectifs complets de 13 grands clubs européens (Real Madrid, Barcelona, Atlético, Bayern, Leverkusen, Dortmund, PSG, Marseille, Monaco, Inter, Juventus, Milan, Napoli).
+
+Manquants déclarés : effectifs de Bournemouth, Leeds United, Manchester United (aucun tableau d'effectif publié sur leurs pages source), effectifs des 100 autres clubs (Championship et D1 européennes), D2/D3 de France/Espagne/Italie/Allemagne, League One, 45 autres pays, sélections nationales. **Aucun pays ne sera déclaré terminé tant que ses clubs et effectifs manquent.**
+
+Prochains lots proposés : (1) effectifs des clubs de Ligue 1 restants (France prioritaire) ; (2) effectifs des autres clubs de PL ; (3) Championship ; (4) La Liga / Serie A / Bundesliga restants.
 
 ## Régénérer / valider
 
 ```bash
-python3 db_build/build_db.py     # régénère toute l'arborescence depuis les données sourcées
+python3 db_build/scrape_wiki.py   # (re)télécharge et analyse les pages sources (cache local)
+python3 db_build/build_db.py      # régénère toute l'arborescence depuis les données sourcées
 ```
 Les rapports de validation sont régénérés à chaque exécution (`validation/`).
-"""
+""" % {
+    "n_countries": n_countries, "n_comps": n_comps, "n_clubs": len(CLUBS),
+    "n_clubs_sq": n_clubs_sq, "n_clubs_no_sq": len(CLUBS) - n_clubs_sq,
+    "n_players": len(players), "n_contracts": len(contracts),
+    "n_mode_squad": sum(1 for m in SCR_MODES.values() if m != "apps_fallback"),
+    "n_mode_apps": n_sq_mode_apps,
+    "s_verified": total_status["VERIFIED"], "s_estimated": total_status["ESTIMATED"],
+    "s_unknown": total_status["UNKNOWN"],
+}
 with open(os.path.join(OUT, "README.md"), "w", encoding="utf-8") as f:
     f.write(README)
 
