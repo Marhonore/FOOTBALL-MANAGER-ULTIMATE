@@ -5,14 +5,14 @@
  "dob": {
   "value": "2002-09-14",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q104877690",
   "checked": "2026-12-06"
  },
  "age": 24,
  "nationality": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "Sénégal",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q104877690",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "gauche",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },

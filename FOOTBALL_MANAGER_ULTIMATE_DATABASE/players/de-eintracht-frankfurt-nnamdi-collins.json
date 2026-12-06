@@ -3,16 +3,16 @@
  "full_name": "Nnamdi Collins",
  "display_name": "Nnamdi Collins",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "2004-01-10",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q106367360",
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 22,
  "nationality": {
   "value": "Allemagne",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q106367360",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -81,112 +83,112 @@
  "loan": null,
  "attributes": {
   "vitesse": {
-   "value": 65,
+   "value": 61,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "acceleration": {
-   "value": 62,
+   "value": 58,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "endurance": {
-   "value": 75,
+   "value": 71,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "force": {
-   "value": 73,
+   "value": 69,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "controle": {
-   "value": 60,
+   "value": 56,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "dribble": {
-   "value": 49,
+   "value": 45,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "passe_courte": {
-   "value": 68,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "passe_longue": {
-   "value": 63,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "vision": {
-   "value": 60,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "finition": {
-   "value": 41,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "puissance_tir": {
    "value": 64,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
+  "passe_longue": {
+   "value": 59,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "vision": {
+   "value": 56,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "finition": {
+   "value": 37,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "puissance_tir": {
+   "value": 60,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
   "jeu_de_tete": {
-   "value": 73,
+   "value": 69,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "tacle": {
-   "value": 83,
+   "value": 79,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "interception": {
-   "value": 82,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "placement": {
    "value": 78,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
+  "placement": {
+   "value": 74,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
   "reactivite": {
-   "value": 69,
+   "value": 65,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -203,7 +205,7 @@
  "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
  "evaluation": {
   "overall": {
-   "value": 64,
+   "value": 61,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -217,14 +219,14 @@
    "checked": "2026-12-06"
   },
   "market_value_eur": {
-   "value": 729000,
+   "value": 486000,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "wage_week_eur": {
-   "value": 14080,
+   "value": 9295,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

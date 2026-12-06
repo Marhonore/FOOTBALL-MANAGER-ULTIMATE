@@ -5,14 +5,14 @@
  "dob": {
   "value": "1999-12-01",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q103417114",
   "checked": "2026-12-06"
  },
  "age": 27,
  "nationality": {
   "value": "Angleterre",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q103417114",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },

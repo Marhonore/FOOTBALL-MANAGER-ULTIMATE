@@ -3,16 +3,16 @@
  "full_name": "Max Rosenfelder",
  "display_name": "Max Rosenfelder",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "2003-02-10",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q107723629",
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 23,
  "nationality": {
   "value": "Allemagne",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q107723629",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "gauche",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -210,14 +212,14 @@
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 67,
+   "value": 70,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "market_value_eur": {
-   "value": 900000,
+   "value": 1350000,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

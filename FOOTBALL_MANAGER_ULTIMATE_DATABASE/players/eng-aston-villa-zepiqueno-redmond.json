@@ -5,14 +5,14 @@
  "dob": {
   "value": "2006-06-22",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q131139641",
   "checked": "2026-12-06"
  },
  "age": 20,
  "nationality": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "Kingdom of the Netherlands",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q131139641",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -203,31 +205,31 @@
  "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
  "evaluation": {
   "overall": {
-   "value": 62,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "value": 64,
+   "status": "VERIFIED",
+   "note": "Note globale FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/131447-fc-annecy/",
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 71,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "value": 81,
+   "status": "VERIFIED",
+   "note": "Potentiel FC 27 (EA Sports) via FIFA Index (échelle 1-99).",
+   "source": "https://fifaindex.com/teams/131447-fc-annecy/",
    "checked": "2026-12-06"
   },
   "market_value_eur": {
-   "value": 661500,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "value": 1500000,
+   "status": "VERIFIED",
+   "note": "Valeur marchande FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/131447-fc-annecy/",
    "checked": "2026-12-06"
   },
   "wage_week_eur": {
-   "value": 10780,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "value": 1500,
+   "status": "VERIFIED",
+   "note": "Salaire FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/131447-fc-annecy/",
    "checked": "2026-12-06"
   },
   "known_transfer_fee": {

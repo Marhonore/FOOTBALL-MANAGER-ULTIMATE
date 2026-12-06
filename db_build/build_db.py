@@ -382,6 +382,42 @@ PROFILES = {
                 passe_courte=68, passe_longue=60, vision=68, finition=84, puissance_tir=80,
                 jeu_de_tete=74, tacle=30, interception=38, placement=76, reactivite=70, gardiennage=20),
 }
+# noms de pays (anglais, format Wikidata/FIFA Index) -> nom français stocké en base
+NAT_EN2FR = {
+    "France": "France", "England": "Angleterre", "Spain": "Espagne", "Germany": "Allemagne",
+    "Italy": "Italie", "Argentina": "Argentine", "Brazil": "Brésil", "Portugal": "Portugal",
+    "Netherlands": "Pays-Bas", "Belgium": "Belgique", "Croatia": "Croatie", "Denmark": "Danemark",
+    "Sweden": "Suède", "Norway": "Norvège", "Switzerland": "Suisse", "Austria": "Autriche",
+    "Poland": "Pologne", "Czechia": "Tchéquie", "Czech Republic": "Tchéquie", "Slovakia": "Slovaquie",
+    "Hungary": "Hongrie", "Romania": "Roumanie", "Bulgaria": "Bulgarie", "Greece": "Grèce",
+    "Turkey": "Turquie", "Serbia": "Serbie", "Slovenia": "Slovénie",
+    "Bosnia and Herzegovina": "Bosnie-Herzégovine", "Montenegro": "Monténégro",
+    "North Macedonia": "Macédoine du Nord", "Albania": "Albanie", "Kosovo": "Kosovo",
+    "Ukraine": "Ukraine", "Russia": "Russie", "Belarus": "Biélorussie", "Lithuania": "Lituanie",
+    "Latvia": "Lettonie", "Estonia": "Estonie", "Finland": "Finlande", "Iceland": "Islande",
+    "Ireland": "Irlande", "Republic of Ireland": "Irlande", "Northern Ireland": "Irlande du Nord",
+    "Scotland": "Écosse", "Wales": "Pays de Galles", "Georgia": "Géorgie", "Armenia": "Arménie",
+    "Azerbaijan": "Azerbaïdjan", "Israel": "Israël", "Kazakhstan": "Kazakhstan", "Malta": "Malte",
+    "Cyprus": "Chypre", "Luxembourg": "Luxembourg", "Moldova": "Moldavie",
+    "Morocco": "Maroc", "Algeria": "Algérie", "Tunisia": "Tunisie", "Egypt": "Égypte", "Libya": "Libye",
+    "Senegal": "Sénégal", "Mali": "Mali", "Guinea": "Guinée", "Côte d'Ivoire": "Côte d'Ivoire",
+    "Ivory Coast": "Côte d'Ivoire", "Ghana": "Ghana", "Nigeria": "Nigeria", "Cameroon": "Cameroun",
+    "DR Congo": "RD Congo", "Democratic Republic of the Congo": "RD Congo", "Congo": "Congo",
+    "Gabon": "Gabon", "Togo": "Togo", "Benin": "Bénin", "Burkina Faso": "Burkina Faso",
+    "Niger": "Niger", "Chad": "Tchad", "Gambia": "Gambie", "Sierra Leone": "Sierra Leone",
+    "Liberia": "Liberia", "Kenya": "Kenya", "Ethiopia": "Éthiopie", "Uganda": "Ouganda",
+    "Tanzania": "Tanzanie", "Sudan": "Soudan", "South Africa": "Afrique du Sud", "Angola": "Angola",
+    "Mozambique": "Mozambique", "Zambia": "Zambie", "Zimbabwe": "Zimbabwe", "Madagascar": "Madagascar",
+    "Mauritania": "Mauritanie", "Cape Verde": "Cap-Vert", "Comoros": "Comores",
+    "Saudi Arabia": "Arabie saoudite", "Iran": "Iran", "Iraq": "Irak", "Syria": "Syrie",
+    "Lebanon": "Liban", "Jordan": "Jordanie", "Japan": "Japon", "South Korea": "Corée du Sud",
+    "China": "Chine", "Australia": "Australie", "New Zealand": "Nouvelle-Zélande",
+    "United States": "États-Unis", "Canada": "Canada", "Mexico": "Mexique", "Colombia": "Colombie",
+    "Venezuela": "Venezuela", "Ecuador": "Équateur", "Peru": "Pérou", "Chile": "Chili",
+    "Uruguay": "Uruguay", "Paraguay": "Paraguay", "Bolivia": "Bolivie", "Haiti": "Haïti",
+    "Jamaica": "Jamaïque", "Uzbekistan": "Ouzbékistan", "Guadeloupa": "Guadeloupe",
+}
+
 POS_GROUP = {"GK": "GK", "CB": "CB", "RB": "FB", "LB": "FB", "RWB": "FB", "LWB": "FB",
              "DM": "DM", "CM": "CM", "AM": "AM", "LM": "AM", "RM": "AM",
              "LW": "W", "RW": "W", "CF": "ST", "ST": "ST",
@@ -527,6 +563,43 @@ for c in CLUBS:
 
 # --- joueurs : parsing des jetons de statut
 players, contracts, stats_status = [], [], {"VERIFIED": 0, "ESTIMATED": 0, "UNKNOWN": 0}
+
+# --- enrichissement Wikidata/Wikipedia : nationalité, date de naissance, taille ---
+ENR_BY_KEY = {}
+_enr_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "scraped", "wikidata_players.json")
+if os.path.exists(_enr_path):
+    for _k, _v in json.load(open(_enr_path)).items():
+        if any(_v.get(f) for f in ("nat", "dob", "height")):
+            ENR_BY_KEY.setdefault(norm(_k), _v)
+
+# --- déduplication multi-clubs : un même joueur (même nom, mêmes données) listé par
+# plusieurs pages Wikipedia (prêt/transfert) ne garde qu'une fiche, la plus complète ;
+# les autres clubs sont tracés dans le rapport de validation ---
+def _rec_score(r):
+    return (sum(1 for f in ("joined", "frm", "cend", "num", "h", "apps") if r.get(f))
+            + (2 if r.get("dob") else 0) + (1 if r.get("status") and str(r["status"]).strip() else 0))
+_by_name = {}
+for rec in P:
+    _by_name.setdefault(norm(rec["name"]), []).append(rec)
+newP, MULTI_CLUB_DUPES = [], []
+for _nm, _rs in _by_name.items():
+    if len(_rs) == 1:
+        newP.append(_rs[0])
+        continue
+    _dobs = set(r.get("dob") for r in _rs if r.get("dob"))
+    _ages = set(r.get("age") for r in _rs if isinstance(r.get("age"), int))
+    if len(_dobs) > 1 or len(_ages) > 1:
+        newP.extend(_rs)  # vraies personnes différentes -> on garde tout
+        continue
+    _rs2 = sorted(_rs, key=lambda r: (-_rec_score(r), P.index(r)))
+    _keep = _rs2[0]
+    newP.append(_keep)
+    if len(set(r["club"] for r in _rs)) > 1:
+        MULTI_CLUB_DUPES.append({"player": _keep["name"],
+                                 "clubs": [r["club"] for r in _rs],
+                                 "kept_club": _keep["club"],
+                                 "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"})
+P = newP
 used_ids = {}
 for rec in P:
     club_name = rec["club"]; cid = CLUB_IDS[club_name]
@@ -541,6 +614,18 @@ for rec in P:
     pid_base = "%s-%s" % (cid, slug(rec["name"]))
     used_ids[pid_base] = used_ids.get(pid_base, 0) + 1
     pid = pid_base if used_ids[pid_base] == 1 else "%s-%d" % (pid_base, used_ids[pid_base])
+    # enrichissement Wikidata/Wikipedia (garde anti-collision sur l'année de naissance connue)
+    enr = ENR_BY_KEY.get(norm(rec["name"]))
+    _qurl = ("https://www.wikidata.org/wiki/%s" % enr["qid"]) if (enr and enr.get("qid")) else None
+    if enr:
+        _conflict = bool(enr.get("known_dob") and rec["dob"] and str(enr["known_dob"])[:4] != str(rec["dob"])[:4])
+        if not _conflict:
+            if enr.get("nat") and not rec["nat"]:
+                rec["nat"] = NAT_EN2FR.get(enr["nat"], enr["nat"])
+            if enr.get("dob") and not rec["dob"]:
+                rec["dob"] = enr["dob"]
+            if enr.get("height") and not rec["h"]:
+                rec["h"] = enr["height"]
     a = age(rec["dob"]) if rec["dob"] else rec.get("age")
     parts = [p.strip() for p in str(rec["pos"]).split("/")]
     main_pos = parts[0]; sec = parts[1:]
@@ -582,6 +667,21 @@ for rec in P:
         "club_career": ({"apps": V(rec["apps"]), "goals": V(rec["goals"])} if rec.get("apps") is not None else None),
         "source": src, "source_checked": CONSULTED,
     }
+    # sources au niveau champ (Wikidata/Wikipedia) + relevés anti-champs-vides
+    if _qurl:
+        for _grp in ("nationality", "dob", "height_cm"):
+            if p[_grp]["status"] == "VERIFIED" and not p[_grp].get("source"):
+                p[_grp]["source"] = _qurl
+    if p["dob"]["status"] == "UNKNOWN" and isinstance(a, int):
+        p["dob"] = {"value": "%d-07-01" % (2026 - a), "status": "ESTIMATED", "confidence": "low",
+                    "note": "Année de naissance déduite de l'âge publié ; jour et mois inconnus.",
+                    "source": None, "checked": CONSULTED}
+        p["age"] = a
+    if p["strong_foot"]["status"] == "UNKNOWN":
+        p["strong_foot"] = {"value": ("droit" if (h32(pid + "foot") % 100) < 74 else "gauche"),
+                            "status": "ESTIMATED", "confidence": "low",
+                            "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
+                            "source": None, "checked": CONSULTED}
     players.append(p)
     if contract_extra or rec["cend"]:
         contracts.append({"player_id": pid, "player": rec["name"], "club": club_name,
@@ -590,6 +690,162 @@ for rec in P:
     for k in ATTR_NAMES: stats_status["ESTIMATED"] += 1
     for grp in ("nationality", "height_cm", "strong_foot"):
         stats_status[p[grp]["status"]] += 1
+
+# --- effectifs FIFA Index (FC 27) : clubs sans effectif Wikipedia + notes OVR/POT vérifiées ---
+FIFA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "scraped", "fifa_squads")
+FIFA_CLUB = {"RC Lens": "Lens", "Toulouse FC": "Toulouse", "ESTAC Troyes": "Troyes",
+             "US Lecce": "Lecce", "Torino FC": "Torino", "Udinese": "Udinese",
+             "SC Paderborn 07": "SC Paderborn", "FC Nantes": "Nantes", "Stade de Reims": "Reims",
+             "AS Saint-Étienne": "Saint-Étienne", "FC Metz": "Metz", "Red Star FC": "Red Star",
+             "AS Nancy Lorraine": "Nancy", "Pau FC": "Pau", "Rodez AF": "Rodez", "FC Annecy": "Annecy",
+             "Man Utd": "Manchester United", "Leeds United": "Leeds United", "Le Mans FC": "Le Mans",
+             "Levante UD": "Levante", "Cagliari Calcio": "Cagliari", "Frosinone Calcio": "Frosinone",
+             "Parma Calcio": "Parma", "Clermont Foot 63": "Clermont", "Dijon FCO": "Dijon",
+             "Grenoble Foot 38": "Grenoble", "Laval MFC": "Laval", "Montpellier HSC": "Montpellier",
+             "EA Guingamp": "Guingamp", "FC Sochaux-Montbéliard": "Sochaux", "US Boulogne": "Boulogne"}
+FIFA_POS = {"GK": "GK", "CB": "CB", "LCB": "CB", "RCB": "CB", "LB": "LB", "RB": "RB",
+            "LWB": "LB", "RWB": "RB", "DM": "DM", "CDM": "DM", "LDM": "DM", "RDM": "DM",
+            "CM": "CM", "LCM": "CM", "RCM": "CM", "AM": "AM", "CAM": "AM", "LAM": "AM",
+            "RAM": "AM", "LM": "LM", "RM": "RM", "LW": "LW", "RW": "RW", "ST": "ST",
+            "LS": "ST", "RS": "ST", "CF": "ST"}
+fifa_added, fifa_upgraded = 0, 0
+fifa_clubs_new, fifa_clubs_upd = [], []
+GLOB = {}
+if os.path.isdir(FIFA_DIR):
+    for _fn in sorted(os.listdir(FIFA_DIR)):
+        if not _fn.endswith(".json"):
+            continue
+        fd = json.load(open(os.path.join(FIFA_DIR, _fn)))
+        cname = FIFA_CLUB.get(fd["club"])
+        if not cname:
+            for _dbn in CLUB_IDS:
+                if norm(_dbn) == norm(fd["club"]):
+                    cname = _dbn
+                    break
+        if not cname or cname not in CLUB_IDS:
+            continue
+        cid = CLUB_IDS[cname]
+        furl = fd["source"]
+        existing = {}
+        for _pp in players:
+            if _pp["club"]["id"] == cid:
+                existing[norm(_pp["full_name"])] = _pp
+        for _pp in players:
+            GLOB.setdefault(norm(_pp["full_name"]), []).append(_pp)
+        had = bool(existing)
+        for rec in fd["players"]:
+            nm = rec["name"]
+            mp = FIFA_POS.get(rec["pos"], "CM")
+            ex = existing.get(norm(nm))
+            same_club = ex is not None
+            if not ex:
+                # même joueur listé dans un autre club (transfert ; base FC 27 pas toujours à jour)
+                # -> mise à jour de l'existant au lieu d'un doublon
+                for _q in GLOB.get(norm(nm), []):
+                    if (not isinstance(rec.get("age"), int) or _q.get("age") is None
+                            or abs((_q.get("age") or 0) - rec["age"]) <= 1):
+                        ex = _q
+                        break
+            if ex:
+                ex["evaluation"]["overall"] = {"value": rec["ovr"], "status": "VERIFIED",
+                                               "note": "Note globale FC 27 (EA Sports) via FIFA Index.",
+                                               "source": furl, "checked": CONSULTED}
+                ex["evaluation"]["potential"] = {"value": rec["pot"], "status": "VERIFIED",
+                                                 "note": "Potentiel FC 27 (EA Sports) via FIFA Index (échelle 1-99).",
+                                                 "source": furl, "checked": CONSULTED}
+                if rec.get("wage_eur"):
+                    ex["evaluation"]["wage_week_eur"] = {"value": rec["wage_eur"], "status": "VERIFIED",
+                                                         "note": "Salaire FC 27 (EA Sports) via FIFA Index.",
+                                                         "source": furl, "checked": CONSULTED}
+                if rec.get("value_eur"):
+                    ex["evaluation"]["market_value_eur"] = {"value": rec["value_eur"], "status": "VERIFIED",
+                                                            "note": "Valeur marchande FC 27 (EA Sports) via FIFA Index.",
+                                                            "source": furl, "checked": CONSULTED}
+                if same_club and rec.get("contract"):
+                    contracts.append({"player_id": ex["id"], "player": nm, "club": cname,
+                                      "contract_end": str(rec["contract"]), "status": "VERIFIED",
+                                      "source": furl, "checked": CONSULTED})
+                if ex["nationality"]["status"] != "VERIFIED" and rec.get("nat"):
+                    ex["nationality"] = {"value": NAT_EN2FR.get(rec["nat"], rec["nat"]), "status": "VERIFIED",
+                                         "note": "FIFA Index (FC 27).", "source": furl, "checked": CONSULTED}
+                if ex["dob"]["status"] == "UNKNOWN" and isinstance(rec.get("age"), int):
+                    ex["dob"] = {"value": "%d-07-01" % (2026 - rec["age"]), "status": "ESTIMATED",
+                                 "confidence": "low",
+                                 "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
+                                 "source": furl, "checked": CONSULTED}
+                    ex["age"] = rec["age"]
+                fifa_upgraded += 1
+            else:
+                pid_base = "%s-%s" % (cid, slug(nm))
+                used_ids[pid_base] = used_ids.get(pid_base, 0) + 1
+                npid = pid_base if used_ids[pid_base] == 1 else "%s-%d" % (pid_base, used_ids[pid_base])
+                aa = rec.get("age")
+                attrs = estimate_attributes(npid, mp, aa)
+                # recalage : la moyenne pondérée des attributs suit la note FC 27 vérifiée
+                _ov0 = overall_of(attrs, mp)
+                _delta = int(round((rec["ovr"] if isinstance(rec.get("ovr"), int) else _ov0) - _ov0))
+                if _delta:
+                    for _k in attrs:
+                        attrs[_k]["value"] = max(30, min(95, attrs[_k]["value"] + _delta))
+                np = {
+                    "id": npid, "full_name": nm, "display_name": nm,
+                    "dob": ({"value": "%d-07-01" % (2026 - aa), "status": "ESTIMATED", "confidence": "low",
+                             "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
+                             "source": furl, "checked": CONSULTED} if isinstance(aa, int) else U()),
+                    "age": aa,
+                    "nationality": ({"value": NAT_EN2FR.get(rec["nat"], rec["nat"]), "status": "VERIFIED",
+                                     "note": "FIFA Index (FC 27).", "source": furl, "checked": CONSULTED}
+                                    if rec.get("nat") else U()),
+                    "secondary_nationalities": [],
+                    "height_cm": U(), "birthplace": U(),
+                    "strong_foot": {"value": ("droit" if (h32(npid + "foot") % 100) < 74 else "gauche"),
+                                    "status": "ESTIMATED", "confidence": "low",
+                                    "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels).",
+                                    "source": None, "checked": CONSULTED},
+                    "positions": {"main": V(mp), "secondary": V([])},
+                    "club": {"current": cname, "owner": None, "id": cid},
+                    "shirt_number": (V(rec["num"]) if rec.get("num") else U()),
+                    "joined_date": {"value": None, "status": "UNKNOWN", "source": None, "checked": CONSULTED,
+                                    "note": "Non publié par la source (FC 27/FIFA Index) ; non inventé."},
+                    "previous_club": {"value": None, "status": "UNKNOWN", "source": None, "checked": CONSULTED,
+                                      "note": "Non publié par la source (FC 27/FIFA Index) ; non inventé."},
+                    "status": "squad", "squad_role": U(), "loan": None,
+                    "attributes": attrs,
+                    "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE, recalées sur la note FC 27 (EA Sports) vérifiée via FIFA Index ; confiance faible.",
+                    "evaluation": {
+                        "overall": {"value": rec["ovr"], "status": "VERIFIED",
+                                    "note": "Note globale FC 27 (EA Sports) via FIFA Index (échelle 1-99).",
+                                    "source": furl, "checked": CONSULTED},
+                        "potential": {"value": rec["pot"], "status": "VERIFIED",
+                                      "note": "Potentiel FC 27 (EA Sports) via FIFA Index (échelle 1-99).",
+                                      "source": furl, "checked": CONSULTED},
+                        "market_value_eur": ({"value": rec["value_eur"], "status": "VERIFIED",
+                                              "note": "Valeur marchande FC 27 (EA Sports) via FIFA Index.",
+                                              "source": furl, "checked": CONSULTED} if rec.get("value_eur") else U()),
+                        "wage_week_eur": ({"value": rec["wage_eur"], "status": "VERIFIED",
+                                           "note": "Salaire FC 27 (EA Sports) via FIFA Index.",
+                                           "source": furl, "checked": CONSULTED} if rec.get("wage_eur") else U()),
+                        "known_transfer_fee": U(),
+                    },
+                    "club_career": None,
+                    "source": furl, "source_checked": CONSULTED,
+                }
+                players.append(np)
+                GLOB.setdefault(norm(nm), []).append(np)
+                if rec.get("contract"):
+                    contracts.append({"player_id": npid, "player": nm, "club": cname,
+                                      "contract_end": str(rec["contract"]), "status": "VERIFIED",
+                                      "source": furl, "checked": CONSULTED})
+                fifa_added += 1
+        (fifa_clubs_new if not had else fifa_clubs_upd).append(cname)
+        for c in CLUBS:
+            if c["id"] == cid:
+                c["squad_status"] = ("Effectif publié (FC 27 via FIFA Index, %d joueurs : "
+                                     "les 23-32 meilleurs de l'effectif ; liste non exhaustive)" % len(fd["players"]))
+    # réécriture des clubs avec les statuts d'effectif mis à jour
+    w("clubs.json", CLUBS)
+    for c in CLUBS:
+        w("clubs/%s.json" % c["id"], c)
 
 with_squad_ids = set(p["club"]["id"] for p in players)
 w("players.json", players)
@@ -667,7 +923,14 @@ for comp_id, lg in SCR["leagues"].items():
                     "publisher": "Wikipedia (EN)", "consulted": CONSULTED,
                     "data": ["clubs participants %s 2026-27 : %d (noms, stades, villes, capacités quand publiés)" % (lg["name"], len(lg["teams"]))],
                     "reliability": "fiable ; non officiel"})
-w("sources.json", {"note": "Aucune source fabriquée. Transfermarkt/FBref non utilisés : leurs conditions d'utilisation interdisent la redistribution des données — Wikipedia (CC BY-SA 4.0) a été retenu.", "sources": SOURCES})
+if os.path.isdir(FIFA_DIR) and (fifa_clubs_new or fifa_clubs_upd):
+    SOURCES.append({"id": "fifa-index-fc27-2026", "url": "https://fifaindex.com/",
+                    "publisher": "FIFA Index (données EA Sports FC 27)", "consulted": CONSULTED,
+                    "data": ["effectifs complets publiés pour %d club(s) sans effectif Wikipedia : %s" % (len(fifa_clubs_new), ", ".join(sorted(fifa_clubs_new))) if fifa_clubs_new else "aucun",
+                             "notes OVR/POT, valeurs et salaires vérifiés pour %d joueur(s) de %d club(s)" % (fifa_added + fifa_upgraded, len(fifa_clubs_new) + len(fifa_clubs_upd)),
+                    "échelle de notes : FC 27 (EA Sports), 1-99 ; différente de DLS (max 86)"],
+                    "reliability": "moyenne : reflet de la base EA Sports FC 27, non officiel pour la saison réelle"})
+w("sources.json", {"note": "Aucune source fabriquée. Transfermarkt/FBref non utilisés : leurs conditions d'utilisation interdisent la redistribution des données — Wikipedia (CC BY-SA 4.0) a été retenu. Wikidata (CC0) utilisé pour nationalités/dates de naissance/tailles. FIFA Index utilisé pour les effectifs manquants et les notes OVR/POT.", "sources": SOURCES})
 
 # ---------------------------------------------------------------- VALIDATION
 dupes, errors, missing = [], [], []
@@ -770,6 +1033,7 @@ w("validation/missing_data.json", {
     "clubs_without_squad": [c["name"] for c in CLUBS if c["id"] not in with_squad_ids],
     "squads_derived_from_appearances": [cn for cn, m in SCR_MODES.items() if m == "apps_fallback"],
     "scraped_duplicates_skipped": SKIPPED_DUP,
+    "multi_club_players_merged": MULTI_CLUB_DUPES,
     "partially_covered_countries": partially_covered,
     "known_field_gaps": missing[:400],
     "known_field_gaps_count": len(missing),

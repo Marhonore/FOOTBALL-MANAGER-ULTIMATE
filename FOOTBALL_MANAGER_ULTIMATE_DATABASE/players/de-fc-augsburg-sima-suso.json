@@ -3,16 +3,16 @@
  "full_name": "Sima Suso",
  "display_name": "Sima Suso",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "2005-05-28",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q124258214",
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 21,
  "nationality": {
   "value": "Allemagne",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q124258214",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -81,112 +83,112 @@
  "loan": null,
  "attributes": {
   "vitesse": {
-   "value": 69,
+   "value": 65,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "acceleration": {
-   "value": 67,
+   "value": 63,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "endurance": {
-   "value": 83,
+   "value": 79,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "force": {
-   "value": 70,
+   "value": 66,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "controle": {
-   "value": 83,
+   "value": 79,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "dribble": {
-   "value": 78,
+   "value": 74,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "passe_courte": {
-   "value": 76,
+   "value": 72,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "passe_longue": {
-   "value": 71,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "vision": {
-   "value": 82,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "finition": {
-   "value": 61,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "puissance_tir": {
-   "value": 73,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "jeu_de_tete": {
-   "value": 60,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "tacle": {
    "value": 67,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
+  "vision": {
+   "value": 78,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "finition": {
+   "value": 57,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "puissance_tir": {
+   "value": 69,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "jeu_de_tete": {
+   "value": 56,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "tacle": {
+   "value": 63,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
   "interception": {
-   "value": 70,
+   "value": 66,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "placement": {
-   "value": 75,
+   "value": 71,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "reactivite": {
-   "value": 65,
+   "value": 61,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -203,28 +205,28 @@
  "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
  "evaluation": {
   "overall": {
-   "value": 69,
+   "value": 66,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 71,
+   "value": 75,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "market_value_eur": {
-   "value": 1764000,
+   "value": 1633500,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "wage_week_eur": {
-   "value": 24255,
+   "value": 17820,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

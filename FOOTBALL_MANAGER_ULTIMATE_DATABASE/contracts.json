@@ -1665,6 +1665,15 @@
   "checked": "2026-12-06"
  },
  {
+  "player_id": "eng-nottingham-forest-daniel-munoz",
+  "player": "Daniel Muñoz",
+  "club": "Nottingham Forest",
+  "contract_end": "30 June 2029",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
   "player_id": "eng-ipswich-town-alex-palmer",
   "player": "Alex Palmer",
   "club": "Ipswich Town",
@@ -2214,6 +2223,15 @@
   "checked": "2026-12-06"
  },
  {
+  "player_id": "it-juventus-nico-gonzalez",
+  "player": "Nico González",
+  "club": "Juventus",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
   "player_id": "eng-nottingham-forest-john-victor",
   "player": "John Victor",
   "club": "Nottingham Forest",
@@ -2281,15 +2299,6 @@
   "player": "Luca Netz",
   "club": "Nottingham Forest",
   "contract_end": "30 June 2030",
-  "status": "VERIFIED",
-  "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
-  "checked": "2026-12-06"
- },
- {
-  "player_id": "eng-nottingham-forest-daniel-munoz",
-  "player": "Daniel Muñoz",
-  "club": "Nottingham Forest",
-  "contract_end": "30 June 2029",
   "status": "VERIFIED",
   "source": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
   "checked": "2026-12-06"
@@ -2841,6 +2850,33 @@
   "contract_end": "2028",
   "status": "VERIFIED",
   "source": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-juventus-jonathan-david",
+  "player": "Jonathan David",
+  "club": "Juventus",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "eng-arsenal-ethan-nwaneri",
+  "player": "Ethan Nwaneri",
+  "club": "Arsenal",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-como-yan-couto",
+  "player": "Yan Couto",
+  "club": "Como",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Como_1907_season",
   "checked": "2026-12-06"
  },
  {
@@ -3447,15 +3483,6 @@
   "checked": "2026-12-06"
  },
  {
-  "player_id": "it-juventus-nico-gonzalez",
-  "player": "Nico González",
-  "club": "Juventus",
-  "contract_end": "2030",
-  "status": "VERIFIED",
-  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
-  "checked": "2026-12-06"
- },
- {
   "player_id": "it-juventus-augusto-owusu",
   "player": "Augusto Owusu",
   "club": "Juventus",
@@ -3559,15 +3586,6 @@
   "player": "Fabio Miretti",
   "club": "Juventus",
   "contract_end": "2028",
-  "status": "VERIFIED",
-  "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
-  "checked": "2026-12-06"
- },
- {
-  "player_id": "it-juventus-jonathan-david",
-  "player": "Jonathan David",
-  "club": "Juventus",
-  "contract_end": "2030",
   "status": "VERIFIED",
   "source": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
   "checked": "2026-12-06"
@@ -3804,6 +3822,15 @@
   "contract_end": "2031",
   "status": "VERIFIED",
   "source": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-como-willy-kambwala",
+  "player": "Willy Kambwala",
+  "club": "Como",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Como_1907_season",
   "checked": "2026-12-06"
  },
  {
@@ -4131,28 +4158,10 @@
   "checked": "2026-12-06"
  },
  {
-  "player_id": "it-como-yan-couto",
-  "player": "Yan Couto",
-  "club": "Como",
-  "contract_end": "2027",
-  "status": "VERIFIED",
-  "source": "https://en.wikipedia.org/wiki/2026–27_Como_1907_season",
-  "checked": "2026-12-06"
- },
- {
   "player_id": "it-como-ivan-smolcic",
   "player": "Ivan Smolčić",
   "club": "Como",
   "contract_end": "2029",
-  "status": "VERIFIED",
-  "source": "https://en.wikipedia.org/wiki/2026–27_Como_1907_season",
-  "checked": "2026-12-06"
- },
- {
-  "player_id": "it-como-willy-kambwala",
-  "player": "Willy Kambwala",
-  "club": "Como",
-  "contract_end": "2027",
   "status": "VERIFIED",
   "source": "https://en.wikipedia.org/wiki/2026–27_Como_1907_season",
   "checked": "2026-12-06"
@@ -5049,6 +5058,15 @@
   "checked": "2026-12-06"
  },
  {
+  "player_id": "eng-hull-city-robinio-vaz",
+  "player": "Robinio Vaz",
+  "club": "Hull City",
+  "contract_end": "2027-06-30",
+  "status": "VERIFIED",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
   "player_id": "de-schalke-04-loris-karius",
   "player": "Loris Karius",
   "club": "Schalke 04",
@@ -5499,15 +5517,6 @@
   "checked": "2026-12-06"
  },
  {
-  "player_id": "eng-arsenal-ethan-nwaneri",
-  "player": "Ethan Nwaneri",
-  "club": "Arsenal",
-  "contract_end": "2030",
-  "status": "VERIFIED",
-  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
-  "checked": "2026-12-06"
- },
- {
   "player_id": "eng-arsenal-tommy-setford",
   "player": "Tommy Setford",
   "club": "Arsenal",
@@ -5832,21 +5841,2514 @@
   "checked": "2026-12-06"
  },
  {
-  "player_id": "eng-hull-city-robinio-vaz",
-  "player": "Robinio Vaz",
-  "club": "Hull City",
-  "contract_end": "2027-06-30",
-  "status": "VERIFIED",
-  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
-  "checked": "2026-12-06"
- },
- {
   "player_id": "eng-hull-city-mohamed-ali-cho",
   "player": "Mohamed-Ali Cho",
   "club": "Hull City",
   "contract_end": "2031-06-30",
   "status": "VERIFIED",
   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-jakob-breum",
+  "player": "Jakob Breum",
+  "club": "Saint-Étienne",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-zuriko-davitashvili",
+  "player": "Zuriko Davitashvili",
+  "club": "Saint-Étienne",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-irvin-cardona",
+  "player": "Irvin Cardona",
+  "club": "Saint-Étienne",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-julien-le-cardinal",
+  "player": "Julien Le Cardinal",
+  "club": "Saint-Étienne",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-gautier-larsonneur",
+  "player": "Gautier Larsonneur",
+  "club": "Saint-Étienne",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-augustine-boakye",
+  "player": "Augustine Boakye",
+  "club": "Saint-Étienne",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-sohaib-nair",
+  "player": "Sohaïb Naïr",
+  "club": "Saint-Étienne",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-tamar-svetlin",
+  "player": "Tamar Svetlin",
+  "club": "Saint-Étienne",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-aron-csongvai",
+  "player": "Áron Csongvai",
+  "club": "Saint-Étienne",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-joao-ferreira",
+  "player": "João Ferreira",
+  "club": "Saint-Étienne",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-kevin-pedro",
+  "player": "Kévin Pedro",
+  "club": "Saint-Étienne",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-thierno-ballo",
+  "player": "Thierno Ballo",
+  "club": "Saint-Étienne",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-maxime-bernauer",
+  "player": "Maxime Bernauer",
+  "club": "Saint-Étienne",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-chico-lamba",
+  "player": "Chico Lamba",
+  "club": "Saint-Étienne",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-ben-old",
+  "player": "Ben Old",
+  "club": "Saint-Étienne",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-mamour-ndiaye",
+  "player": "Mamour Ndiaye",
+  "club": "Saint-Étienne",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-mahmoud-jaber",
+  "player": "Mahmoud Jaber",
+  "club": "Saint-Étienne",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-joshua-duffus",
+  "player": "Joshua Duffus",
+  "club": "Saint-Étienne",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-nadir-el-jamali",
+  "player": "Nadir El Jamali",
+  "club": "Saint-Étienne",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-lucas-lavallee",
+  "player": "Lucas Lavallée",
+  "club": "Saint-Étienne",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-lassana-traore",
+  "player": "Lassana Traoré",
+  "club": "Saint-Étienne",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-adam-baallal",
+  "player": "Adam Baallal",
+  "club": "Saint-Étienne",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-nathan-kasia",
+  "player": "Nathan Kasia",
+  "club": "Saint-Étienne",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-strahinja-stojkovic",
+  "player": "Strahinja Stojković",
+  "club": "Saint-Étienne",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-paul-eymard",
+  "player": "Paul Eymard",
+  "club": "Saint-Étienne",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-saint-etienne-marten-chris-paalberg",
+  "player": "Marten-Chris Paalberg",
+  "club": "Saint-Étienne",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1819-as-saint-etienne/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-junior-diaz",
+  "player": "Junior Diaz",
+  "club": "Troyes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-antoine-mille",
+  "player": "Antoine Mille",
+  "club": "Troyes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-adrien-monfray",
+  "player": "Adrien Monfray",
+  "club": "Troyes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-merwan-ifnaoui",
+  "player": "Merwan Ifnaoui",
+  "club": "Troyes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-patrick-beach",
+  "player": "Patrick Beach",
+  "club": "Troyes",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-mouhamed-diop",
+  "player": "Mouhamed Diop",
+  "club": "Troyes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-renaud-ripart",
+  "player": "Renaud Ripart",
+  "club": "Troyes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-hugo-picard",
+  "player": "Hugo Picard",
+  "club": "Troyes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-iron-gomis",
+  "player": "Iron Gomis",
+  "club": "Troyes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-lucas-maronnier",
+  "player": "Lucas Maronnier",
+  "club": "Troyes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-anis-ouzenadji",
+  "player": "Anis Ouzenadji",
+  "club": "Troyes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-jeremy-le-douaron",
+  "player": "Jérémy Le Douaron",
+  "club": "Troyes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-dermane-karim",
+  "player": "Dermane Karim",
+  "club": "Troyes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-timothe-nkada",
+  "player": "Timothé Nkada",
+  "club": "Troyes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-hillel-konate",
+  "player": "Hillel Konaté",
+  "club": "Troyes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-yvann-titi",
+  "player": "Yvann Titi",
+  "club": "Troyes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-kandet-diawara",
+  "player": "Kandet Diawara",
+  "club": "Troyes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-zacharie-boucher",
+  "player": "Zacharie Boucher",
+  "club": "Troyes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-paolo-gozzi",
+  "player": "Paolo Gozzi",
+  "club": "Troyes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-alexandre-phliponeau",
+  "player": "Alexandre Phliponeau",
+  "club": "Troyes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-yacouba-kone",
+  "player": "Yacouba Koné",
+  "club": "Troyes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-noah-donkor",
+  "player": "Noah Donkor",
+  "club": "Troyes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-christ-batola",
+  "player": "Christ Batola",
+  "club": "Troyes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-ismael-boura",
+  "player": "Ismaël Boura",
+  "club": "Troyes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-ibrahim-traore",
+  "player": "Ibrahim Traoré",
+  "club": "Troyes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-roman-murcy",
+  "player": "Roman Murcy",
+  "club": "Troyes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-troyes-amadou-diakite",
+  "player": "Amadou Diakité",
+  "club": "Troyes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/294-estac-troyes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-antoine-larose",
+  "player": "Antoine Larose",
+  "club": "Annecy",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-florian-escales",
+  "player": "Florian Escales",
+  "club": "Annecy",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-ahmed-kashi",
+  "player": "Ahmed Kashi",
+  "club": "Annecy",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-clement-billemaz",
+  "player": "Clément Billemaz",
+  "club": "Annecy",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-francois-lajugie",
+  "player": "François Lajugie",
+  "club": "Annecy",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-moise-sahi",
+  "player": "Moïse Sahi",
+  "club": "Annecy",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-julien-kouadio",
+  "player": "Julien Kouadio",
+  "club": "Annecy",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-thibault-rambaud",
+  "player": "Thibault Rambaud",
+  "club": "Annecy",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-thibault-delphis",
+  "player": "Thibault Delphis",
+  "club": "Annecy",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-paul-venot",
+  "player": "Paul Venot",
+  "club": "Annecy",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-matteo-veillon",
+  "player": "Mattéo Veillon",
+  "club": "Annecy",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-thomas-callens",
+  "player": "Thomas Callens",
+  "club": "Annecy",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-kilyan-jusseron-veniere",
+  "player": "Kilyan Jusseron Veniere",
+  "club": "Annecy",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-alexis-casadei",
+  "player": "Alexis Casadei",
+  "club": "Annecy",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-jonathan-do-marcolino",
+  "player": "Jonathan Do Marcolino",
+  "club": "Annecy",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-sacha-lima",
+  "player": "Sacha Lima",
+  "club": "Annecy",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-esteban-marre",
+  "player": "Esteban Marre",
+  "club": "Annecy",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-gabin-secretant",
+  "player": "Gabin Secrétant",
+  "club": "Annecy",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-nolan-ferro",
+  "player": "Nolan Ferro",
+  "club": "Annecy",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-mohamed-kone",
+  "player": "Mohamed Koné",
+  "club": "Annecy",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-pascal-mozie",
+  "player": "Pascal Mozie",
+  "club": "Annecy",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-souleymane-fofana",
+  "player": "Souleymane Fofana",
+  "club": "Annecy",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-david-oduro",
+  "player": "David Oduro",
+  "club": "Annecy",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-mateo-gonzalez",
+  "player": "Matéo Gonzalez",
+  "club": "Annecy",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-adam-yahi",
+  "player": "Adam Yahi",
+  "club": "Annecy",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-annecy-alan-mondesir",
+  "player": "Alan Mondesir",
+  "club": "Annecy",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/131447-fc-annecy/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-teji-savanier",
+  "player": "Téji Savanier",
+  "club": "Metz",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-jonathan-fischer",
+  "player": "Jonathan Fischer",
+  "club": "Metz",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-nampalys-mendy",
+  "player": "Nampalys Mendy",
+  "club": "Metz",
+  "contract_end": "2026",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-jessy-deminguet",
+  "player": "Jessy Deminguet",
+  "club": "Metz",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-florian-miguel",
+  "player": "Florian Miguel",
+  "club": "Metz",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-pape-moussa-fall",
+  "player": "Pape Moussa Fall",
+  "club": "Metz",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-bouna-sarr",
+  "player": "Bouna Sarr",
+  "club": "Metz",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-jean-ruiz",
+  "player": "Jean Ruiz",
+  "club": "Metz",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-cristian-devenish",
+  "player": "Cristian Devenish",
+  "club": "Metz",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-giorgi-abuashvili",
+  "player": "Giorgi Abuashvili",
+  "club": "Metz",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-nathan-mbala",
+  "player": "Nathan Mbala",
+  "club": "Metz",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-maxime-colin",
+  "player": "Maxime Colin",
+  "club": "Metz",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-alpha-toure",
+  "player": "Alpha Touré",
+  "club": "Metz",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-pape-sy",
+  "player": "Pape Sy",
+  "club": "Metz",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-urie-michel-mboula",
+  "player": "Urie-Michel Mboula",
+  "club": "Metz",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-morgan-bokele",
+  "player": "Morgan Bokele",
+  "club": "Metz",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-ibou-sane",
+  "player": "Ibou Sané",
+  "club": "Metz",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-idris-mohamed",
+  "player": "Idris Mohamed",
+  "club": "Metz",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-joseph-mangondo",
+  "player": "Joseph Mangondo",
+  "club": "Metz",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-jahyann-pandore",
+  "player": "Jahyann Pandore",
+  "club": "Metz",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-edouard-soumah-abbad",
+  "player": "Édouard Soumah-Abbad",
+  "club": "Metz",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-bryan-song",
+  "player": "Bryan Song",
+  "club": "Metz",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-hamza-kadamani",
+  "player": "Hamza Kadamani",
+  "club": "Metz",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-ousmane-ba",
+  "player": "Ousmane Ba",
+  "club": "Metz",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-abdoulaye-nassoko",
+  "player": "Abdoulaye Nassoko",
+  "club": "Metz",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-abdoulaye-agne-ba",
+  "player": "Abdoulaye Agne Ba",
+  "club": "Metz",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-metz-tahirys-dos-santos",
+  "player": "Tahirys Dos Santos",
+  "club": "Metz",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/68-fc-metz/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-maxime-dupe",
+  "player": "Maxime Dupé",
+  "club": "Nantes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-johann-lepenant",
+  "player": "Johann Lepenant",
+  "club": "Nantes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-kelvin-amian",
+  "player": "Kelvin Amian",
+  "club": "Nantes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-ignatius-ganago",
+  "player": "Ignatius Ganago",
+  "club": "Nantes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-fode-doucoure",
+  "player": "Fodé Doucouré",
+  "club": "Nantes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-lucas-perrin",
+  "player": "Lucas Perrin",
+  "club": "Nantes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-thomas-robinet",
+  "player": "Thomas Robinet",
+  "club": "Nantes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-saidou-sow",
+  "player": "Saïdou Sow",
+  "club": "Nantes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-balthazar-pierret",
+  "player": "Balthazar Pierret",
+  "club": "Nantes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-amin-cherni",
+  "player": "Amin Cherni",
+  "club": "Nantes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-ryad-hachem",
+  "player": "Ryad Hachem",
+  "club": "Nantes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-ibrahima-sissoko",
+  "player": "Ibrahima Sissoko",
+  "club": "Nantes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-frederic-guilbert",
+  "player": "Frédéric Guilbert",
+  "club": "Nantes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-louis-leroux",
+  "player": "Louis Leroux",
+  "club": "Nantes",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-tylel-tati",
+  "player": "Tylel Tati",
+  "club": "Nantes",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-patrik-carlgren",
+  "player": "Patrik Carlgren",
+  "club": "Nantes",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-mathieu-cafaro",
+  "player": "Mathieu Cafaro",
+  "club": "Nantes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-killian-corredor",
+  "player": "Killian Corredor",
+  "club": "Nantes",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-fabien-centonze",
+  "player": "Fabien Centonze",
+  "club": "Nantes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-dehmaine-tabibou",
+  "player": "Dehmaine Tabibou",
+  "club": "Nantes",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-antoine-joujou",
+  "player": "Antoine Joujou",
+  "club": "Nantes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-wilitty-younoussa",
+  "player": "Wilitty Younoussa",
+  "club": "Nantes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-klaus-camara",
+  "player": "Klaus Camara",
+  "club": "Nantes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-lamine-diack",
+  "player": "Lamine Diack",
+  "club": "Nantes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-sekou-doucoure",
+  "player": "Sékou Doucouré",
+  "club": "Nantes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-malang-gomes",
+  "player": "Malang Gomes",
+  "club": "Nantes",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-moustapha-dabo",
+  "player": "Moustapha Dabo",
+  "club": "Nantes",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-alexis-mirbach",
+  "player": "Alexis Mirbach",
+  "club": "Nantes",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-louka-gautier",
+  "player": "Louka Gautier",
+  "club": "Nantes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-yanel-zeze",
+  "player": "Yanel Zézé",
+  "club": "Nantes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-sacha-ziani",
+  "player": "Sacha Ziani",
+  "club": "Nantes",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-nantes-junior-kone",
+  "player": "Junior Koné",
+  "club": "Nantes",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/71-fc-nantes/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-jessy-benet",
+  "player": "Jessy Benet",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-brice-maubleu",
+  "player": "Brice Maubleu",
+  "club": "Pau",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-gaetan-paquiez",
+  "player": "Gaëtan Paquiez",
+  "club": "Pau",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-anthony-briancon",
+  "player": "Anthony Briançon",
+  "club": "Pau",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-axel-bamba",
+  "player": "Axel Bamba",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-tom-pouilly",
+  "player": "Tom Pouilly",
+  "club": "Pau",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-hacene-benali",
+  "player": "Hacène Benali",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-abdel-hakim-abdallah",
+  "player": "Abdel Hakim Abdallah",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-lorenzo-rajot",
+  "player": "Lorenzo Rajot",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-kyllian-gasnier",
+  "player": "Kyllian Gasnier",
+  "club": "Pau",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-babacar-leye",
+  "player": "Babacar Leye",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-mathys-tourraine",
+  "player": "Mathys Tourraine",
+  "club": "Pau",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-bilal-brahimi",
+  "player": "Bilal Brahimi",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-esteban-salles",
+  "player": "Esteban Salles",
+  "club": "Pau",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-quentin-daubin",
+  "player": "Quentin Daubin",
+  "club": "Pau",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-rony-mimb",
+  "player": "Rony Mimb",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-alexis-lefebvre",
+  "player": "Alexis Lefebvre",
+  "club": "Pau",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-souleymane-basse",
+  "player": "Souleymane Basse",
+  "club": "Pau",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-jeremy-sebas",
+  "player": "Jérémy Sebas",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-luan-gadegbeku",
+  "player": "Luan Gadegbeku",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-tom-saettel",
+  "player": "Tom Saettel",
+  "club": "Pau",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-cheikh-fall",
+  "player": "Cheikh Fall",
+  "club": "Pau",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-axel-dodote",
+  "player": "Axel Dodote",
+  "club": "Pau",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-royce-openda",
+  "player": "Royce Openda",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-abdoulaye-mbaye",
+  "player": "Abdoulaye Mbaye",
+  "club": "Pau",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-pau-maxime-adam",
+  "player": "Maxime Adam",
+  "club": "Pau",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/110321-pau-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-florian-thauvin",
+  "player": "Florian Thauvin",
+  "club": "Lens",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-matthieu-udol",
+  "player": "Matthieu Udol",
+  "club": "Lens",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-robin-risser",
+  "player": "Robin Risser",
+  "club": "Lens",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-odsonne-edouard",
+  "player": "Odsonne Édouard",
+  "club": "Lens",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-samson-baidoo",
+  "player": "Samson Baidoo",
+  "club": "Lens",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-ismaelo-ganiou",
+  "player": "Ismaëlo Ganiou",
+  "club": "Lens",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-saud-abdulhamid",
+  "player": "Saud Abdulhamid",
+  "club": "Lens",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-jean-clair-todibo",
+  "player": "Jean-Clair Todibo",
+  "club": "Lens",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-franjo-ivanovic",
+  "player": "Franjo Ivanović",
+  "club": "Lens",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-yacine-titraoui",
+  "player": "Yacine Titraoui",
+  "club": "Lens",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-michael-cuisance",
+  "player": "Michaël Cuisance",
+  "club": "Lens",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-jonathan-gradit",
+  "player": "Jonathan Gradit",
+  "club": "Lens",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-ruben-aguilar",
+  "player": "Ruben Aguilar",
+  "club": "Lens",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-thorgan-hazard",
+  "player": "Thorgan Hazard",
+  "club": "Lens",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-amadou-haidara",
+  "player": "Amadou Haidara",
+  "club": "Lens",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-abdallah-sima",
+  "player": "Abdallah Sima",
+  "club": "Lens",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-andrija-bulatovic",
+  "player": "Andrija Bulatović",
+  "club": "Lens",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-nidal-celik",
+  "player": "Nidal Čelik",
+  "club": "Lens",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-micha-skoras",
+  "player": "Michał Skóraś",
+  "club": "Lens",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-mathieu-gorgelin",
+  "player": "Mathieu Gorgelin",
+  "club": "Lens",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-maik-nawrocki",
+  "player": "Maik Nawrocki",
+  "club": "Lens",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-junior-kadile",
+  "player": "Junior Kadile",
+  "club": "Lens",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-souleymane-sagnan",
+  "player": "Souleymane Sagnan",
+  "club": "Lens",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-florian-sotoca",
+  "player": "Florian Sotoca",
+  "club": "Lens",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-jhoanner-chavez",
+  "player": "Jhoanner Chávez",
+  "club": "Lens",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-kyllian-antonio",
+  "player": "Kyllian Antonio",
+  "club": "Lens",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-regis-gurtner",
+  "player": "Régis Gurtner",
+  "club": "Lens",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-ilan-jourdren",
+  "player": "Ilan Jourdren",
+  "club": "Lens",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-lens-moussa-diarra",
+  "player": "Moussa Diarra",
+  "club": "Lens",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/64-rc-lens/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-theo-leoni",
+  "player": "Théo Leoni",
+  "club": "Reims",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-daouda-guindo",
+  "player": "Daouda Guindo",
+  "club": "Reims",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-sambou-soumano",
+  "player": "Sambou Soumano",
+  "club": "Reims",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-youssef-el-kachati",
+  "player": "Youssef El Kachati",
+  "club": "Reims",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-mory-gbane",
+  "player": "Mory Gbane",
+  "club": "Reims",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-mohamed-daramy",
+  "player": "Mohamed Daramy",
+  "club": "Reims",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-tom-ritzy-hulsmann",
+  "player": "Tom Ritzy Hülsmann",
+  "club": "Reims",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-yaya-fofana",
+  "player": "Yaya Fofana",
+  "club": "Reims",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-samuel-kotto",
+  "player": "Samuel Kotto",
+  "club": "Reims",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-elie-ndnjd",
+  "player": "Elie NdnJd",
+  "club": "Reims",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-armel-zohouri",
+  "player": "Armel Zohouri",
+  "club": "Reims",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-akieme",
+  "player": "Akieme",
+  "club": "Reims",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-joseph-okumu",
+  "player": "Joseph Okumu",
+  "club": "Reims",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-martial-tia",
+  "player": "Martial Tia",
+  "club": "Reims",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-john-patrick",
+  "player": "John Patrick",
+  "club": "Reims",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-quentin-paris",
+  "player": "Quentin Paris",
+  "club": "Reims",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-hafiz-umar-ibrahim",
+  "player": "Hafiz Umar Ibrahim",
+  "club": "Reims",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-jean-tryfose-mambuku",
+  "player": "Jean-Tryfose Mambuku",
+  "club": "Reims",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-amine-kashi",
+  "player": "Amine Kashi",
+  "club": "Reims",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-chamsedin-kouranfal",
+  "player": "Chamsedin Kouranfal",
+  "club": "Reims",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-john-otomewo",
+  "player": "John Otomewo",
+  "club": "Reims",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-arone-gadou",
+  "player": "Arone Gadou",
+  "club": "Reims",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-edin-omeragic",
+  "player": "Edin Omeragić",
+  "club": "Reims",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-alexis-sauvage",
+  "player": "Alexis Sauvage",
+  "club": "Reims",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-amine-salama",
+  "player": "Amine Salama",
+  "club": "Reims",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-soumaila-sylla",
+  "player": "Soumaïla Sylla",
+  "club": "Reims",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-reims-tidiane-diarrassouba",
+  "player": "Tidiane Diarrassouba",
+  "club": "Reims",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/379-stade-de-reims/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-guillaume-restes",
+  "player": "Guillaume Restes",
+  "club": "Toulouse",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-rasmus-nicolaisen",
+  "player": "Rasmus Nicolaisen",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-aron-donnum",
+  "player": "Aron Dønnum",
+  "club": "Toulouse",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-cristian-casseres-jr",
+  "player": "Cristian Cásseres Jr",
+  "club": "Toulouse",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-mark-mckenzie",
+  "player": "Mark McKenzie",
+  "club": "Toulouse",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-thomas-jorgensen",
+  "player": "Thomas Jørgensen",
+  "club": "Toulouse",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-niklas-schmidt",
+  "player": "Niklas Schmidt",
+  "club": "Toulouse",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-ismail-diallo",
+  "player": "Ismaïl Diallo",
+  "club": "Toulouse",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-christ-tape",
+  "player": "Christ Tapé",
+  "club": "Toulouse",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-jacen-russell-rowe",
+  "player": "Jacen Russell-Rowe",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-ilyas-azizi",
+  "player": "Ilyas Azizi",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-santiago-hidalgo",
+  "player": "Santiago Hidalgo",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-alexis-vossah",
+  "player": "Alexis Vossah",
+  "club": "Toulouse",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-casper-tengstedt",
+  "player": "Casper Tengstedt",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-niko-sigur",
+  "player": "Niko Sigur",
+  "club": "Toulouse",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-mathis-amougou",
+  "player": "Mathis Amougou",
+  "club": "Toulouse",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-seny-koumbassa",
+  "player": "Seny Koumbassa",
+  "club": "Toulouse",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-rafik-messali",
+  "player": "Rafik Messali",
+  "club": "Toulouse",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-mathys-niflore",
+  "player": "Mathys Niflore",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-abu-francis",
+  "player": "Abu Francis",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-julian-vignolo",
+  "player": "Julián Vignolo",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-sion-oppong",
+  "player": "Sion Oppong",
+  "club": "Toulouse",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-naime-said-mchindra",
+  "player": "Naïme Saïd Mchindra",
+  "club": "Toulouse",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-david-odogu",
+  "player": "David Odogu",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-darris-zema",
+  "player": "Darris Zema",
+  "club": "Toulouse",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-gaetan-bakhouche",
+  "player": "Gaëtan Bakhouche",
+  "club": "Toulouse",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-frederic-efuele-ngoyala",
+  "player": "Frédéric Efuele Ngoyala",
+  "club": "Toulouse",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-wassim-dardake",
+  "player": "Wassim Dardake",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-thibaud-garondo",
+  "player": "Thibaud Garondo",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-adam-el-ouali",
+  "player": "Adam El Ouali",
+  "club": "Toulouse",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "fr-toulouse-theo-collin",
+  "player": "Théo Collin",
+  "club": "Toulouse",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/1809-toulouse-fc/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-oumar-solet",
+  "player": "Oumar Solet",
+  "club": "Udinese",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-mergim-vojvoda",
+  "player": "Mërgim Vojvoda",
+  "club": "Udinese",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-keinan-davis",
+  "player": "Keinan Davis",
+  "club": "Udinese",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-nicolo-zaniolo",
+  "player": "Nicolò Zaniolo",
+  "club": "Udinese",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-maduka-okoye",
+  "player": "Maduka Okoye",
+  "club": "Udinese",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-jesper-karlstrom",
+  "player": "Jesper Karlström",
+  "club": "Udinese",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-jurgen-ekkelenkamp",
+  "player": "Jurgen Ekkelenkamp",
+  "club": "Udinese",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-hassane-kamara",
+  "player": "Hassane Kamara",
+  "club": "Udinese",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-unai-gomez",
+  "player": "Unai Gómez",
+  "club": "Udinese",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-enzo-ebosse",
+  "player": "Enzo Ebosse",
+  "club": "Udinese",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-james-abankwah",
+  "player": "James Abankwah",
+  "club": "Udinese",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-christian-kabasele",
+  "player": "Christian Kabasele",
+  "club": "Udinese",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-sandi-lovric",
+  "player": "Sandi Lovrić",
+  "club": "Udinese",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-jakub-piotrowski",
+  "player": "Jakub Piotrowski",
+  "club": "Udinese",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-giorgi-chakvetadze",
+  "player": "Giorgi Chakvetadze",
+  "club": "Udinese",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-alessandro-zanoli",
+  "player": "Alessandro Zanoli",
+  "club": "Udinese",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-nicolo-bertola",
+  "player": "Nicolò Bertola",
+  "club": "Udinese",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-bartosz-mrozek",
+  "player": "Bartosz Mrozek",
+  "club": "Udinese",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-oier-zarraga",
+  "player": "Oier Zarraga",
+  "club": "Udinese",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-lennon-miller",
+  "player": "Lennon Miller",
+  "club": "Udinese",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-vakoun-issouf-bayo",
+  "player": "Vakoun Issouf Bayo",
+  "club": "Udinese",
+  "contract_end": "2028",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-matteo-palma",
+  "player": "Matteo Palma",
+  "club": "Udinese",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-daniele-padelli",
+  "player": "Daniele Padelli",
+  "club": "Udinese",
+  "contract_end": "2027",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-idrissa-gueye",
+  "player": "Idrissa Gueye",
+  "club": "Udinese",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-lazar-jovanovic",
+  "player": "Lazar Jovanović",
+  "club": "Udinese",
+  "contract_end": "2031",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-juan-david-arizala",
+  "player": "Juan David Arizala",
+  "club": "Udinese",
+  "contract_end": "2030",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "player_id": "it-udinese-giulio-vinciati",
+  "player": "Giulio Vinciati",
+  "club": "Udinese",
+  "contract_end": "2029",
+  "status": "VERIFIED",
+  "source": "https://fifaindex.com/teams/55-udinese-calcio/",
   "checked": "2026-12-06"
  }
 ]

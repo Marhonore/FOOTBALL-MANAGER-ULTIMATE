@@ -1,0 +1,198 @@
+{
+ "Le Mans": {
+  "comp": "fr-ligue-1",
+  "futgg": [
+   "1739",
+   "Le Mans FC",
+   "Le Mans FC"
+  ]
+ },
+ "Lens": {
+  "comp": "fr-ligue-1",
+  "futgg": null
+ },
+ "Paris FC": {
+  "comp": "fr-ligue-1",
+  "futgg": [
+   "111817",
+   "Paris FC",
+   "Paris FC"
+  ]
+ },
+ "Strasbourg": {
+  "comp": "fr-ligue-1",
+  "futgg": null
+ },
+ "Toulouse": {
+  "comp": "fr-ligue-1",
+  "futgg": null
+ },
+ "Troyes": {
+  "comp": "fr-ligue-1",
+  "futgg": null
+ },
+ "Levante": {
+  "comp": "es-la-liga",
+  "futgg": [
+   "1853",
+   "Levante UD",
+   "Levante UD"
+  ]
+ },
+ "Cagliari": {
+  "comp": "it-serie-a",
+  "futgg": [
+   "1842",
+   "Cagliari Calcio",
+   "Cagliari Calcio"
+  ]
+ },
+ "Frosinone": {
+  "comp": "it-serie-a",
+  "futgg": [
+   "111657",
+   "Frosinone Calcio",
+   "Frosinone Calcio"
+  ]
+ },
+ "Lecce": {
+  "comp": "it-serie-a",
+  "futgg": null
+ },
+ "Parma": {
+  "comp": "it-serie-a",
+  "futgg": [
+   "50",
+   "Parma Calcio",
+   "Parma Calcio"
+  ]
+ },
+ "Sassuolo": {
+  "comp": "it-serie-a",
+  "futgg": null
+ },
+ "Torino": {
+  "comp": "it-serie-a",
+  "futgg": null
+ },
+ "Udinese": {
+  "comp": "it-serie-a",
+  "futgg": null
+ },
+ "Hamburger SV": {
+  "comp": "de-bundesliga",
+  "futgg": [
+   "28",
+   "Hamburger SV",
+   "Hamburger SV"
+  ]
+ },
+ "SC Paderborn": {
+  "comp": "de-bundesliga",
+  "futgg": null
+ },
+ "Annecy": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Boulogne": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Clermont": {
+  "comp": "fr-ligue-2",
+  "futgg": [
+   "1815",
+   "Clermont Foot 63",
+   "Clermont Foot 63"
+  ]
+ },
+ "Dijon": {
+  "comp": "fr-ligue-2",
+  "futgg": [
+   "110569",
+   "Dijon",
+   "Dijon"
+  ]
+ },
+ "Grenoble": {
+  "comp": "fr-ligue-2",
+  "futgg": [
+   "1805",
+   "Grenoble Foot 38",
+   "Grenoble Foot 38"
+  ]
+ },
+ "Guingamp": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Laval": {
+  "comp": "fr-ligue-2",
+  "futgg": [
+   "1814",
+   "Laval MFC",
+   "Laval MFC"
+  ]
+ },
+ "Metz": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Montpellier": {
+  "comp": "fr-ligue-2",
+  "futgg": [
+   "70",
+   "Montpellier",
+   "Montpellier"
+  ]
+ },
+ "Nancy": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Nantes": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Pau": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Red Star": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Reims": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Rodez": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Saint-Étienne": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Sochaux": {
+  "comp": "fr-ligue-2",
+  "futgg": null
+ },
+ "Leeds United": {
+  "comp": "eng-premier-league",
+  "futgg": [
+   "8",
+   "Leeds United",
+   "Leeds United"
+  ]
+ },
+ "Manchester United": {
+  "comp": "eng-premier-league",
+  "futgg": [
+   "9",
+   "Liverpool",
+   "Manchester United"
+  ]
+ }
+}

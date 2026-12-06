@@ -3,16 +3,16 @@
  "full_name": "Tom Wisbereit",
  "display_name": "Tom Wisbereit",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "2007-11-17",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q140855090",
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 19,
  "nationality": {
   "value": "Allemagne",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q140855090",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -81,63 +83,63 @@
  "loan": null,
  "attributes": {
   "vitesse": {
-   "value": 56,
+   "value": 48,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "acceleration": {
-   "value": 55,
+   "value": 47,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "endurance": {
-   "value": 59,
+   "value": 51,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "force": {
-   "value": 68,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
-   "checked": "2026-12-06"
-  },
-  "controle": {
    "value": 60,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
+  "controle": {
+   "value": 52,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
   "dribble": {
-   "value": 44,
+   "value": 36,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "passe_courte": {
-   "value": 61,
+   "value": 53,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "passe_longue": {
-   "value": 57,
+   "value": 49,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "vision": {
-   "value": 59,
+   "value": 51,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -151,49 +153,49 @@
    "checked": "2026-12-06"
   },
   "puissance_tir": {
-   "value": 50,
+   "value": 42,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "jeu_de_tete": {
-   "value": 61,
+   "value": 53,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "tacle": {
-   "value": 39,
+   "value": 31,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "interception": {
-   "value": 55,
+   "value": 47,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "placement": {
-   "value": 78,
+   "value": 70,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "reactivite": {
-   "value": 81,
+   "value": 73,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "gardiennage": {
-   "value": 80,
+   "value": 72,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -203,7 +205,7 @@
  "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
  "evaluation": {
   "overall": {
-   "value": 63,
+   "value": 56,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
@@ -217,14 +219,14 @@
    "checked": "2026-12-06"
   },
   "market_value_eur": {
-   "value": 576000,
+   "value": 200000,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
    "checked": "2026-12-06"
   },
   "wage_week_eur": {
-   "value": 12375,
+   "value": 5000,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,

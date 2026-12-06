@@ -1,5 +1,5 @@
 {
- "note": "Aucune source fabriquée. Transfermarkt/FBref non utilisés : leurs conditions d'utilisation interdisent la redistribution des données — Wikipedia (CC BY-SA 4.0) a été retenu.",
+ "note": "Aucune source fabriquée. Transfermarkt/FBref non utilisés : leurs conditions d'utilisation interdisent la redistribution des données — Wikipedia (CC BY-SA 4.0) a été retenu. Wikidata (CC0) utilisé pour nationalités/dates de naissance/tailles. FIFA Index utilisé pour les effectifs manquants et les notes OVR/POT.",
  "sources": [
   {
    "id": "wiki-pl-2026-27",
@@ -945,6 +945,18 @@
     "clubs participants Ligue 2 2026-27 : 18 (noms, stades, villes, capacités quand publiés)"
    ],
    "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "fifa-index-fc27-2026",
+   "url": "https://fifaindex.com/",
+   "publisher": "FIFA Index (données EA Sports FC 27)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectifs complets publiés pour 10 club(s) sans effectif Wikipedia : Annecy, Lens, Metz, Nantes, Pau, Reims, Saint-Étienne, Toulouse, Troyes, Udinese",
+    "notes OVR/POT, valeurs et salaires vérifiés pour 280 joueur(s) de 10 club(s)",
+    "échelle de notes : FC 27 (EA Sports), 1-99 ; différente de DLS (max 86)"
+   ],
+   "reliability": "moyenne : reflet de la base EA Sports FC 27, non officiel pour la saison réelle"
   }
  ]
 }

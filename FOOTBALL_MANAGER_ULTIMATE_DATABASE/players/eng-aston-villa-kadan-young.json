@@ -5,14 +5,14 @@
  "dob": {
   "value": "2006-01-19",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q118870489",
   "checked": "2026-12-06"
  },
  "age": 20,
  "nationality": {
   "value": "Angleterre",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q118870489",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -204,30 +206,30 @@
  "evaluation": {
   "overall": {
    "value": 61,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "status": "VERIFIED",
+   "note": "Note globale FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/131447-fc-annecy/",
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 70,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "value": 76,
+   "status": "VERIFIED",
+   "note": "Potentiel FC 27 (EA Sports) via FIFA Index (échelle 1-99).",
+   "source": "https://fifaindex.com/teams/131447-fc-annecy/",
    "checked": "2026-12-06"
   },
   "market_value_eur": {
-   "value": 486000,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "value": 800000,
+   "status": "VERIFIED",
+   "note": "Valeur marchande FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/131447-fc-annecy/",
    "checked": "2026-12-06"
   },
   "wage_week_eur": {
-   "value": 9295,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "value": 1500,
+   "status": "VERIFIED",
+   "note": "Salaire FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/131447-fc-annecy/",
    "checked": "2026-12-06"
   },
   "known_transfer_fee": {

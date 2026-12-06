@@ -5,14 +5,14 @@
  "dob": {
   "value": "1994-05-14",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q107584170,Q11341258,Q1203358,Q136913762,Q1647579,Q16853409,Q2093356,Q2332450,Q39230,Q47533823,Q5483646,Q56248407,Q766609,Q925067,Q98271356,Q98594769",
   "checked": "2026-12-06"
  },
  "age": 32,
  "nationality": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "Brésil",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q107584170,Q11341258,Q1203358,Q136913762,Q1647579,Q16853409,Q2093356,Q2332450,Q39230,Q47533823,Q5483646,Q56248407,Q766609,Q925067,Q98271356,Q98594769",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "gauche",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },

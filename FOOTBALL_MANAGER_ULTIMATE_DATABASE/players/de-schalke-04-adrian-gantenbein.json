@@ -3,16 +3,16 @@
  "full_name": "Adrian Gantenbein",
  "display_name": "Adrian Gantenbein",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "2001-04-18",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q113371053",
   "checked": "2026-12-06"
  },
  "age": 25,
  "nationality": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "Suisse",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q113371053",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },

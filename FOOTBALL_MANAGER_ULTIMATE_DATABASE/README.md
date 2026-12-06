@@ -10,9 +10,9 @@ Base de données footballistique réelle pour FOOTBALL MANAGER ULTIMATE (Godot 4
 | Pays européens | **5 / ~50** (Angleterre, France, Espagne, Italie, Allemagne) | ~45 pays — voir `validation/missing_data.json` |
 | Compétitions | **7** (Premier League + Championship + Ligue 1 + Ligue 2 + La Liga + Serie A + Bundesliga) | formats et règlements hors PL : UNKNOWN |
 | Clubs | **138** (identités vérifiées, stades/capacités quand publiés) | D2/D3 de la plupart des pays |
-| Clubs avec effectif | **71 / 138** | 67 clubs sans effectif (liste dans `validation/missing_data.json`) |
-| Joueurs | **2262** (identités vérifiées depuis les pages saison 2026-27) | ~70 000 joueurs visés par la mission |
-| Contrats | **650** (fins de contrat vérifiées quand publiées) | — |
+| Clubs avec effectif | **81 / 138** | 57 clubs sans effectif (liste dans `validation/missing_data.json`) |
+| Joueurs | **2517** (identités vérifiées depuis les pages saison 2026-27) | ~70 000 joueurs visés par la mission |
+| Contrats | **928** (fins de contrat vérifiées quand publiées) | — |
 | Prêts | **24** prêts documentés en détail (Arsenal/Liverpool/Hull) | prêts des autres clubs : inclus dans les effectifs, non détaillés |
 | Agents libres | **8** (confirmés sans club au 06/12/2026) | — |
 | Staff | **16** membres (3 clubs) | staff des autres clubs |
@@ -21,7 +21,7 @@ Base de données footballistique réelle pour FOOTBALL MANAGER ULTIMATE (Godot 4
 Effectifs (mode) : 70 effectifs publiés, 6 dérivés du tableau d'apparitions
 (joueurs transférés sortants exclus — Bournemouth, Brighton & Hove Albion, Crystal Palace, Fulham, SV Elversberg, Sunderland).
 
-## Statuts des informations (compte réel : 12531 VERIFIED / 47502 ESTIMATED / 17004 UNKNOWN)
+## Statuts des informations (compte réel : 16416 VERIFIED / 54509 ESTIMATED / 14805 UNKNOWN)
 
 - **VERIFIED** : confirmée par une source de `sources.json` (consultée le 2026-12-06).
 - **ESTIMATED** : estimation clairement identifiée (attributs de jeu, note générale, potentiel, valeur marchande, salaire). **Ce ne sont jamais des statistiques officielles** — profil par poste, modulé par l'âge, tirage déterministe par identifiant, confiance `low`.

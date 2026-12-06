@@ -232,7 +232,6 @@
   "Auxerre",
   "Brest",
   "Le Mans",
-  "Lens",
   "Lille",
   "Lorient",
   "Lyon",
@@ -240,9 +239,6 @@
   "Paris FC",
   "Rennes",
   "Strasbourg",
-  "Toulouse",
-  "Troyes",
-  "Annecy",
   "Boulogne",
   "Clermont",
   "Dijon",
@@ -250,15 +246,10 @@
   "Grenoble",
   "Guingamp",
   "Laval",
-  "Metz",
   "Montpellier",
   "Nancy",
-  "Nantes",
-  "Pau",
   "Red Star",
-  "Reims",
   "Rodez",
-  "Saint-Étienne",
   "Sochaux",
   "Levante",
   "Cagliari",
@@ -267,7 +258,6 @@
   "Parma",
   "Sassuolo",
   "Torino",
-  "Udinese",
   "Hamburger SV",
   "SC Paderborn"
  ],
@@ -1521,6 +1511,215 @@
    "club": "Dunkerque"
   }
  ],
+ "multi_club_players_merged": [
+  {
+   "player": "Andrés García",
+   "clubs": [
+    "Aston Villa",
+    "Getafe"
+   ],
+   "kept_club": "Aston Villa",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Evann Guessand",
+   "clubs": [
+    "Aston Villa",
+    "Crystal Palace"
+   ],
+   "kept_club": "Aston Villa",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Benoît Badiashile",
+   "clubs": [
+    "Chelsea",
+    "Napoli"
+   ],
+   "kept_club": "Chelsea",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Axel Disasi",
+   "clubs": [
+    "Chelsea",
+    "Crystal Palace"
+   ],
+   "kept_club": "Chelsea",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Mamadou Sarr",
+   "clubs": [
+    "Chelsea",
+    "Real Sociedad"
+   ],
+   "kept_club": "Chelsea",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Daniel Muñoz",
+   "clubs": [
+    "Crystal Palace",
+    "Nottingham Forest"
+   ],
+   "kept_club": "Nottingham Forest",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Kayne van Oevelen",
+   "clubs": [
+    "Ipswich Town",
+    "Valencia"
+   ],
+   "kept_club": "Ipswich Town",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Odysseas Vlachodimos",
+   "clubs": [
+    "Newcastle United",
+    "Sevilla"
+   ],
+   "kept_club": "Newcastle United",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Dilane Bakwa",
+   "clubs": [
+    "Nottingham Forest",
+    "Angers"
+   ],
+   "kept_club": "Nottingham Forest",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Kevin Danso",
+   "clubs": [
+    "Sunderland",
+    "Tottenham Hotspur"
+   ],
+   "kept_club": "Tottenham Hotspur",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Mikey Moore",
+   "clubs": [
+    "Tottenham Hotspur",
+    "1. FC Köln"
+   ],
+   "kept_club": "Tottenham Hotspur",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Jonathan David",
+   "clubs": [
+    "Atlético Madrid",
+    "Juventus"
+   ],
+   "kept_club": "Juventus",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Ethan Nwaneri",
+   "clubs": [
+    "Borussia Dortmund",
+    "Arsenal"
+   ],
+   "kept_club": "Arsenal",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Yan Couto",
+   "clubs": [
+    "Borussia Dortmund",
+    "Como"
+   ],
+   "kept_club": "Como",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Vitinha",
+   "clubs": [
+    "Paris Saint-Germain",
+    "Genoa"
+   ],
+   "kept_club": "Paris Saint-Germain",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Michele Di Gregorio",
+   "clubs": [
+    "Juventus",
+    "Bournemouth"
+   ],
+   "kept_club": "Juventus",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Unai Nuñez",
+   "clubs": [
+    "Celta Vigo",
+    "Espanyol"
+   ],
+   "kept_club": "Espanyol",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Harvey Elliott",
+   "clubs": [
+    "Valencia",
+    "Liverpool"
+   ],
+   "kept_club": "Liverpool",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Willy Kambwala",
+   "clubs": [
+    "Villarreal",
+    "Como"
+   ],
+   "kept_club": "Como",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Arthur Theate",
+   "clubs": [
+    "Bologna",
+    "Eintracht Frankfurt"
+   ],
+   "kept_club": "Bologna",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Artem Dovbyk",
+   "clubs": [
+    "Bologna",
+    "Roma"
+   ],
+   "kept_club": "Bologna",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Samuel Mbangula",
+   "clubs": [
+    "Bologna",
+    "Werder Bremen"
+   ],
+   "kept_club": "Bologna",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Robinio Vaz",
+   "clubs": [
+    "Roma",
+    "Hull City"
+   ],
+   "kept_club": "Hull City",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  }
+ ],
  "partially_covered_countries": [
   {
    "country": "France",
@@ -1590,10 +1789,6 @@
   },
   {
    "entity": "de-1-fc-koln-alessio-castro-montes",
-   "field": "dob"
-  },
-  {
-   "entity": "de-1-fc-koln-alessio-castro-montes",
    "field": "height_cm"
   },
   {
@@ -1605,14 +1800,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-alessio-castro-montes",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-elias-bakatukanda",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-elias-bakatukanda",
    "field": "height_cm"
   },
@@ -1623,14 +1810,6 @@
   {
    "entity": "de-1-fc-koln-elias-bakatukanda",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-elias-bakatukanda",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-ellyes-skhiri",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-ellyes-skhiri",
@@ -1645,14 +1824,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-ellyes-skhiri",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-fynn-schenten",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-fynn-schenten",
    "field": "height_cm"
   },
@@ -1663,14 +1834,6 @@
   {
    "entity": "de-1-fc-koln-fynn-schenten",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-fynn-schenten",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-gideon-mensah",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-gideon-mensah",
@@ -1685,14 +1848,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-gideon-mensah",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-gil-neves",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-gil-neves",
    "field": "height_cm"
   },
@@ -1703,14 +1858,6 @@
   {
    "entity": "de-1-fc-koln-gil-neves",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-gil-neves",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-imad-rondic",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-imad-rondic",
@@ -1725,14 +1872,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-imad-rondic",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-isak-bergmann-johannesson",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-isak-bergmann-johannesson",
    "field": "height_cm"
   },
@@ -1743,14 +1882,6 @@
   {
    "entity": "de-1-fc-koln-isak-bergmann-johannesson",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-isak-bergmann-johannesson",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-jahmai-simpson-pusey",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-jahmai-simpson-pusey",
@@ -1765,14 +1896,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-jahmai-simpson-pusey",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-jan-thielmann",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-jan-thielmann",
    "field": "height_cm"
   },
@@ -1783,14 +1906,6 @@
   {
    "entity": "de-1-fc-koln-jan-thielmann",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-jan-thielmann",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-joel-schmied",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-joel-schmied",
@@ -1805,14 +1920,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-joel-schmied",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-julian-pauli",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-julian-pauli",
    "field": "height_cm"
   },
@@ -1823,14 +1930,6 @@
   {
    "entity": "de-1-fc-koln-julian-pauli",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-julian-pauli",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-jusuf-gazibegovic",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-jusuf-gazibegovic",
@@ -1845,14 +1944,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-jusuf-gazibegovic",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-linton-maina",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-linton-maina",
    "field": "height_cm"
   },
@@ -1863,14 +1954,6 @@
   {
    "entity": "de-1-fc-koln-linton-maina",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-linton-maina",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-luca-waldschmidt",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-luca-waldschmidt",
@@ -1885,14 +1968,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-luca-waldschmidt",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-luka-lochoshvili",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-luka-lochoshvili",
    "field": "height_cm"
   },
@@ -1903,14 +1978,6 @@
   {
    "entity": "de-1-fc-koln-luka-lochoshvili",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-luka-lochoshvili",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-malek-el-mala",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-malek-el-mala",
@@ -1925,14 +1992,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-malek-el-mala",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-marius-bulter",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-marius-bulter",
    "field": "height_cm"
   },
@@ -1943,14 +2002,6 @@
   {
    "entity": "de-1-fc-koln-marius-bulter",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-marius-bulter",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-martin-james",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-martin-james",
@@ -1965,14 +2016,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-martin-james",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-marvin-schwabe",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-marvin-schwabe",
    "field": "height_cm"
   },
@@ -1983,10 +2026,6 @@
   {
    "entity": "de-1-fc-koln-marvin-schwabe",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-marvin-schwabe",
-   "field": "strong_foot"
   },
   {
    "entity": "de-1-fc-koln-matthias-kobbing",
@@ -2005,34 +2044,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-matthias-kobbing",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-mikey-moore",
-   "field": "dob"
-  },
-  {
-   "entity": "de-1-fc-koln-mikey-moore",
-   "field": "height_cm"
-  },
-  {
-   "entity": "de-1-fc-koln-mikey-moore",
-   "field": "joined_date"
-  },
-  {
-   "entity": "de-1-fc-koln-mikey-moore",
-   "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-mikey-moore",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-paul-okon-engstler",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-paul-okon-engstler",
    "field": "height_cm"
   },
@@ -2043,14 +2054,6 @@
   {
    "entity": "de-1-fc-koln-paul-okon-engstler",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-paul-okon-engstler",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-ragnar-ache",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-ragnar-ache",
@@ -2065,14 +2068,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-ragnar-ache",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-rav-van-den-berg",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-rav-van-den-berg",
    "field": "height_cm"
   },
@@ -2083,14 +2078,6 @@
   {
    "entity": "de-1-fc-koln-rav-van-den-berg",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-rav-van-den-berg",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-reigan-heskey",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-reigan-heskey",
@@ -2105,14 +2092,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-reigan-heskey",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-ron-robert-zieler",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-ron-robert-zieler",
    "field": "height_cm"
   },
@@ -2123,14 +2102,6 @@
   {
    "entity": "de-1-fc-koln-ron-robert-zieler",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-ron-robert-zieler",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-said-el-mala",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-said-el-mala",
@@ -2145,14 +2116,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-said-el-mala",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-sebastian-sebulonsen",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-sebastian-sebulonsen",
    "field": "height_cm"
   },
@@ -2163,14 +2126,6 @@
   {
    "entity": "de-1-fc-koln-sebastian-sebulonsen",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-sebastian-sebulonsen",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-thijs-dallinga",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-thijs-dallinga",
@@ -2185,14 +2140,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-thijs-dallinga",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-timo-hubers",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-timo-hubers",
    "field": "height_cm"
   },
@@ -2203,14 +2150,6 @@
   {
    "entity": "de-1-fc-koln-timo-hubers",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-timo-hubers",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-tom-krau",
-   "field": "dob"
   },
   {
    "entity": "de-1-fc-koln-tom-krau",
@@ -2225,14 +2164,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-1-fc-koln-tom-krau",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-1-fc-koln-youssoupha-niang",
-   "field": "dob"
-  },
-  {
    "entity": "de-1-fc-koln-youssoupha-niang",
    "field": "height_cm"
   },
@@ -2243,10 +2174,6 @@
   {
    "entity": "de-1-fc-koln-youssoupha-niang",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-1-fc-koln-youssoupha-niang",
-   "field": "strong_foot"
   },
   {
    "entity": "de-bayer-leverkusen",
@@ -2270,10 +2197,6 @@
   },
   {
    "entity": "de-bayer-leverkusen-abdoulaye-faye",
-   "field": "dob"
-  },
-  {
-   "entity": "de-bayer-leverkusen-abdoulaye-faye",
    "field": "height_cm"
   },
   {
@@ -2285,14 +2208,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-abdoulaye-faye",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-afonso-moreira",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-afonso-moreira",
    "field": "height_cm"
   },
@@ -2303,14 +2218,6 @@
   {
    "entity": "de-bayer-leverkusen-afonso-moreira",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-afonso-moreira",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-aleix-garcia",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-aleix-garcia",
@@ -2325,14 +2232,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-aleix-garcia",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-artem-stepanov",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-artem-stepanov",
    "field": "height_cm"
   },
@@ -2343,14 +2242,6 @@
   {
    "entity": "de-bayer-leverkusen-artem-stepanov",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-artem-stepanov",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-arthur",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-arthur",
@@ -2365,14 +2256,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-arthur",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-axel-tape",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-axel-tape",
    "field": "height_cm"
   },
@@ -2383,14 +2266,6 @@
   {
    "entity": "de-bayer-leverkusen-axel-tape",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-axel-tape",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-christian-kofane",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-christian-kofane",
@@ -2405,14 +2280,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-christian-kofane",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-edmond-tapsoba",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-edmond-tapsoba",
    "field": "height_cm"
   },
@@ -2423,14 +2290,6 @@
   {
    "entity": "de-bayer-leverkusen-edmond-tapsoba",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-edmond-tapsoba",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-eliesse-ben-seghir",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-eliesse-ben-seghir",
@@ -2445,14 +2304,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-eliesse-ben-seghir",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-equi-fernandez",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-equi-fernandez",
    "field": "height_cm"
   },
@@ -2463,14 +2314,6 @@
   {
    "entity": "de-bayer-leverkusen-equi-fernandez",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-equi-fernandez",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-ernest-poku",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-ernest-poku",
@@ -2485,14 +2328,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-ernest-poku",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-facundo-medina",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-facundo-medina",
    "field": "height_cm"
   },
@@ -2503,14 +2338,6 @@
   {
    "entity": "de-bayer-leverkusen-facundo-medina",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-facundo-medina",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-farid-alfa-ruprecht",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-farid-alfa-ruprecht",
@@ -2525,14 +2352,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-farid-alfa-ruprecht",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-francis-onyeka",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-francis-onyeka",
    "field": "height_cm"
   },
@@ -2543,14 +2362,6 @@
   {
    "entity": "de-bayer-leverkusen-francis-onyeka",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-francis-onyeka",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-guela-doue",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-guela-doue",
@@ -2565,14 +2376,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-guela-doue",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-ibrahim-maza",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-ibrahim-maza",
    "field": "height_cm"
   },
@@ -2583,14 +2386,6 @@
   {
    "entity": "de-bayer-leverkusen-ibrahim-maza",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-ibrahim-maza",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-issa-traore",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-issa-traore",
@@ -2605,14 +2400,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-issa-traore",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-janis-blaswich",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-janis-blaswich",
    "field": "height_cm"
   },
@@ -2623,14 +2410,6 @@
   {
    "entity": "de-bayer-leverkusen-janis-blaswich",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-janis-blaswich",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-jarell-quansah",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-jarell-quansah",
@@ -2645,14 +2424,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-jarell-quansah",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-jeanuel-belocian",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-jeanuel-belocian",
    "field": "height_cm"
   },
@@ -2663,14 +2434,6 @@
   {
    "entity": "de-bayer-leverkusen-jeanuel-belocian",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-jeanuel-belocian",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-jonas-hofmann",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-jonas-hofmann",
@@ -2685,14 +2448,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-jonas-hofmann",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-kennet-eichhorn",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-kennet-eichhorn",
    "field": "height_cm"
   },
@@ -2703,10 +2458,6 @@
   {
    "entity": "de-bayer-leverkusen-kennet-eichhorn",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-kennet-eichhorn",
-   "field": "strong_foot"
   },
   {
    "entity": "de-bayer-leverkusen-loic-bade",
@@ -2725,14 +2476,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-loic-bade",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-luca-erlein",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-luca-erlein",
    "field": "height_cm"
   },
@@ -2743,14 +2486,6 @@
   {
    "entity": "de-bayer-leverkusen-luca-erlein",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-luca-erlein",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-lucas-vazquez",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-lucas-vazquez",
@@ -2765,14 +2500,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-lucas-vazquez",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-malik-tillman",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-malik-tillman",
    "field": "height_cm"
   },
@@ -2783,14 +2510,6 @@
   {
    "entity": "de-bayer-leverkusen-malik-tillman",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-malik-tillman",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-mark-flekken",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-mark-flekken",
@@ -2805,14 +2524,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-mark-flekken",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-martin-terrier",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-martin-terrier",
    "field": "height_cm"
   },
@@ -2823,14 +2534,6 @@
   {
    "entity": "de-bayer-leverkusen-martin-terrier",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-martin-terrier",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-miguel-gutierrez",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-miguel-gutierrez",
@@ -2845,14 +2548,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-miguel-gutierrez",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-montrell-culbreath",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-montrell-culbreath",
    "field": "height_cm"
   },
@@ -2863,14 +2558,6 @@
   {
    "entity": "de-bayer-leverkusen-montrell-culbreath",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-montrell-culbreath",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-moussa-diaby",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-moussa-diaby",
@@ -2885,14 +2572,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-moussa-diaby",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-nathan-tella",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-nathan-tella",
    "field": "height_cm"
   },
@@ -2903,14 +2582,6 @@
   {
    "entity": "de-bayer-leverkusen-nathan-tella",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-nathan-tella",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-niklas-lomb",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-niklas-lomb",
@@ -2925,14 +2596,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-niklas-lomb",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-noah-mbamba",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-noah-mbamba",
    "field": "height_cm"
   },
@@ -2943,14 +2606,6 @@
   {
    "entity": "de-bayer-leverkusen-noah-mbamba",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-noah-mbamba",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-patrik-schick",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-patrik-schick",
@@ -2965,14 +2620,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-patrik-schick",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-robert-andrich",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-robert-andrich",
    "field": "height_cm"
   },
@@ -2983,14 +2630,6 @@
   {
    "entity": "de-bayer-leverkusen-robert-andrich",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-robert-andrich",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-tim-oermann",
-   "field": "dob"
   },
   {
    "entity": "de-bayer-leverkusen-tim-oermann",
@@ -3005,14 +2644,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayer-leverkusen-tim-oermann",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayer-leverkusen-victor-boniface",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayer-leverkusen-victor-boniface",
    "field": "height_cm"
   },
@@ -3023,10 +2654,6 @@
   {
    "entity": "de-bayer-leverkusen-victor-boniface",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayer-leverkusen-victor-boniface",
-   "field": "strong_foot"
   },
   {
    "entity": "de-bayern-munich",
@@ -3050,10 +2677,6 @@
   },
   {
    "entity": "de-bayern-munich-aleksandar-pavlovic",
-   "field": "dob"
-  },
-  {
-   "entity": "de-bayern-munich-aleksandar-pavlovic",
    "field": "height_cm"
   },
   {
@@ -3065,14 +2688,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayern-munich-aleksandar-pavlovic",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayern-munich-alphonso-davies",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayern-munich-alphonso-davies",
    "field": "height_cm"
   },
@@ -3083,14 +2698,6 @@
   {
    "entity": "de-bayern-munich-alphonso-davies",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayern-munich-alphonso-davies",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayern-munich-bara-sapoko-ndiaye",
-   "field": "dob"
   },
   {
    "entity": "de-bayern-munich-bara-sapoko-ndiaye",
@@ -3105,14 +2712,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayern-munich-bara-sapoko-ndiaye",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayern-munich-bastian-assomo",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayern-munich-bastian-assomo",
    "field": "height_cm"
   },
@@ -3125,14 +2724,6 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayern-munich-bastian-assomo",
-   "field": "strong_foot"
-  },
-  {
-   "entity": "de-bayern-munich-cassiano-kiala",
-   "field": "dob"
-  },
-  {
    "entity": "de-bayern-munich-cassiano-kiala",
    "field": "height_cm"
   },
@@ -3143,10 +2734,6 @@
   {
    "entity": "de-bayern-munich-cassiano-kiala",
    "field": "previous_club"
-  },
-  {
-   "entity": "de-bayern-munich-cassiano-kiala",
-   "field": "strong_foot"
   },
   {
    "entity": "de-bayern-munich-david-podar-stiube",
@@ -3165,11 +2752,623 @@
    "field": "previous_club"
   },
   {
-   "entity": "de-bayern-munich-david-podar-stiube",
-   "field": "strong_foot"
+   "entity": "de-bayern-munich-david-santos-daiber",
+   "field": "dob"
+  },
+  {
+   "entity": "de-bayern-munich-david-santos-daiber",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-david-santos-daiber",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-david-santos-daiber",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-dayot-upamecano",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-dayot-upamecano",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-dayot-upamecano",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-erblin-osmani",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-erblin-osmani",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-erblin-osmani",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-filip-pavic",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-filip-pavic",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-filip-pavic",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-guido-della-rovere",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-guido-della-rovere",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-guido-della-rovere",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-harry-kane",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-harry-kane",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-harry-kane",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-hiroki-ito",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-hiroki-ito",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-hiroki-ito",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-ismael-saibari",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-ismael-saibari",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-ismael-saibari",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-jamal-musiala",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-jamal-musiala",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-jamal-musiala",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-jannis-bartl",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-jannis-bartl",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-jannis-bartl",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-jonas-urbig",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-jonas-urbig",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-jonas-urbig",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-jonathan-tah",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-jonathan-tah",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-jonathan-tah",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-joshua-kimmich",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-joshua-kimmich",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-joshua-kimmich",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-josip-stanisic",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-josip-stanisic",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-josip-stanisic",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-kim-min-jae",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-kim-min-jae",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-kim-min-jae",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-konrad-laimer",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-konrad-laimer",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-konrad-laimer",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-lennart-karl",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-lennart-karl",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-lennart-karl",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-leon-klanac",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-leon-klanac",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-leon-klanac",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-leonard-prescott",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-leonard-prescott",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-leonard-prescott",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-luis-diaz",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-luis-diaz",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-luis-diaz",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-manuel-neuer",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-manuel-neuer",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-manuel-neuer",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-maycon-cardozo",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-maycon-cardozo",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-maycon-cardozo",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-michael-olise",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-michael-olise",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-michael-olise",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-nathaniel-brown",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-nathaniel-brown",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-nathaniel-brown",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-noah-codjo-evora",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-noah-codjo-evora",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-noah-codjo-evora",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-sacha-boey",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-sacha-boey",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-sacha-boey",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-serge-gnabry",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-serge-gnabry",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-serge-gnabry",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-sven-ulreich",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-sven-ulreich",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-sven-ulreich",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-tarek-buchmann",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-tarek-buchmann",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-tarek-buchmann",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-tim-binder",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-tim-binder",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-tim-binder",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-tom-bischof",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-tom-bischof",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-tom-bischof",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-vincent-manuba",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-vincent-manuba",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-vincent-manuba",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund",
+   "field": "budget"
+  },
+  {
+   "entity": "de-borussia-dortmund",
+   "field": "founded"
+  },
+  {
+   "entity": "de-borussia-dortmund",
+   "field": "president"
+  },
+  {
+   "entity": "de-borussia-dortmund",
+   "field": "squad_value"
+  },
+  {
+   "entity": "de-borussia-dortmund",
+   "field": "website"
+  },
+  {
+   "entity": "de-borussia-dortmund-alexander-meyer",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-alexander-meyer",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-alexander-meyer",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-almugera-kabar",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-almugera-kabar",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-almugera-kabar",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-carney-chukwuemeka",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-carney-chukwuemeka",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-carney-chukwuemeka",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-daniel-svensson",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-daniel-svensson",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-daniel-svensson",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-diant-ramaj",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-diant-ramaj",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-diant-ramaj",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-emre-can",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-emre-can",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-emre-can",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-enzo-dos-santos",
+   "field": "dob"
+  },
+  {
+   "entity": "de-borussia-dortmund-enzo-dos-santos",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-enzo-dos-santos",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-enzo-dos-santos",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-fabio-silva",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-fabio-silva",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-fabio-silva",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-felix-nmecha",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-felix-nmecha",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-felix-nmecha",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-filippo-mane",
+   "field": "dob"
+  },
+  {
+   "entity": "de-borussia-dortmund-filippo-mane",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-filippo-mane",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-filippo-mane",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-giannis-konstantelias",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-giannis-konstantelias",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-giannis-konstantelias",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-gregor-kobel",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-gregor-kobel",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-gregor-kobel",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-joane-gadou",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-joane-gadou",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-joane-gadou",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-jobe-bellingham",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-jobe-bellingham",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-jobe-bellingham",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-joey-veerman",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-joey-veerman",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-joey-veerman",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-julian-ryerson",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-julian-ryerson",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-julian-ryerson",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-justin-lerma",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-justin-lerma",
+   "field": "joined_date"
   }
  ],
- "known_field_gaps_count": 10267,
+ "known_field_gaps_count": 7025,
  "structural_gaps": [
   "Profondeur de rôle (titulaire/remplaçant/réserve) : non publiée dans les sources — statut UNKNOWN pour tous les joueurs hors prêts.",
   "Nationalité des joueurs de Liverpool et Hull City : non publiée dans les sources récupérées.",

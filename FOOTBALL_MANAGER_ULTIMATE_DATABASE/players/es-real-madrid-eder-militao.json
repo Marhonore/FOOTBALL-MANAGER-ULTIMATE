@@ -3,16 +3,16 @@
  "full_name": "Éder Militão",
  "display_name": "Éder Militão",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "1998-01-18",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q29950055",
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 28,
  "nationality": {
   "value": "Brésil",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q29950055",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },

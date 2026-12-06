@@ -1,0 +1,182 @@
+{
+ "Lens": {
+  "eaId": 64,
+  "slug": "64-rc-lens",
+  "futgg_name": "RC Lens",
+  "league": "16"
+ },
+ "Toulouse": {
+  "eaId": 1809,
+  "slug": "1809-toulouse-fc",
+  "futgg_name": "Toulouse FC",
+  "league": "16"
+ },
+ "Troyes": {
+  "eaId": 294,
+  "slug": "294-estac-troyes",
+  "futgg_name": "ESTAC Troyes",
+  "league": "16"
+ },
+ "Lecce": {
+  "eaId": 347,
+  "slug": "347-us-lecce",
+  "futgg_name": "US Lecce",
+  "league": "31"
+ },
+ "Torino": {
+  "eaId": 54,
+  "slug": "54-torino-fc",
+  "futgg_name": "Torino FC",
+  "league": "31"
+ },
+ "Udinese": {
+  "eaId": 55,
+  "slug": "55-udinese-calcio",
+  "futgg_name": "Udinese Calcio",
+  "league": "31"
+ },
+ "SC Paderborn": {
+  "eaId": 10030,
+  "slug": "10030-sc-paderborn-07",
+  "futgg_name": "SC Paderborn 07",
+  "league": "19"
+ },
+ "Nantes": {
+  "eaId": 71,
+  "slug": "71-fc-nantes",
+  "futgg_name": "FC Nantes",
+  "league": "17"
+ },
+ "Reims": {
+  "eaId": 379,
+  "slug": "379-stade-de-reims",
+  "futgg_name": "Stade de Reims",
+  "league": "17"
+ },
+ "Saint-Étienne": {
+  "eaId": 1819,
+  "slug": "1819-as-saint-etienne",
+  "futgg_name": "AS Saint-Étienne",
+  "league": "17"
+ },
+ "Metz": {
+  "eaId": 68,
+  "slug": "68-fc-metz",
+  "futgg_name": "FC Metz",
+  "league": "17"
+ },
+ "Red Star": {
+  "eaId": 111273,
+  "slug": "111273-red-star-fc",
+  "futgg_name": "Red Star FC",
+  "league": "17"
+ },
+ "Nancy": {
+  "eaId": 1823,
+  "slug": "1823-as-nancy-lorraine",
+  "futgg_name": "AS Nancy Lorraine",
+  "league": "17"
+ },
+ "Pau": {
+  "eaId": 110321,
+  "slug": "110321-pau-fc",
+  "futgg_name": "Pau FC",
+  "league": "17"
+ },
+ "Rodez": {
+  "eaId": 111659,
+  "slug": "111659-rodez-af",
+  "futgg_name": "Rodez AF",
+  "league": "17"
+ },
+ "Annecy": {
+  "eaId": 131447,
+  "slug": "131447-fc-annecy",
+  "futgg_name": "FC Annecy",
+  "league": "17"
+ },
+ "Man Utd": {
+  "eaId": 11,
+  "slug": "11-man-utd",
+  "futgg_name": "Man Utd",
+  "league": "13"
+ },
+ "Leeds": {
+  "eaId": 8,
+  "slug": "8-leeds-united",
+  "futgg_name": "Leeds United",
+  "league": "13"
+ },
+ "Le Mans": {
+  "eaId": 1739,
+  "slug": "1739-le-mans-fc",
+  "futgg_name": "Le Mans FC",
+  "league": "16"
+ },
+ "Paris FC": {
+  "eaId": 111817,
+  "slug": "111817-paris-fc",
+  "futgg_name": "Paris FC",
+  "league": "16"
+ },
+ "Levante": {
+  "eaId": 1853,
+  "slug": "1853-levante-ud",
+  "futgg_name": "Levante UD",
+  "league": "53"
+ },
+ "Cagliari": {
+  "eaId": 1842,
+  "slug": "1842-cagliari-calcio",
+  "futgg_name": "Cagliari Calcio",
+  "league": "31"
+ },
+ "Frosinone": {
+  "eaId": 111657,
+  "slug": "111657-frosinone-calcio",
+  "futgg_name": "Frosinone Calcio",
+  "league": "31"
+ },
+ "Parma": {
+  "eaId": 50,
+  "slug": "50-parma-calcio",
+  "futgg_name": "Parma Calcio",
+  "league": "31"
+ },
+ "Hamburger SV": {
+  "eaId": 28,
+  "slug": "28-hamburger-sv",
+  "futgg_name": "Hamburger SV",
+  "league": "19"
+ },
+ "Clermont": {
+  "eaId": 1815,
+  "slug": "1815-clermont-foot-63",
+  "futgg_name": "Clermont Foot 63",
+  "league": "17"
+ },
+ "Dijon": {
+  "eaId": 110569,
+  "slug": "110569-dijon",
+  "futgg_name": "Dijon",
+  "league": "17"
+ },
+ "Grenoble": {
+  "eaId": 1805,
+  "slug": "1805-grenoble-foot-38",
+  "futgg_name": "Grenoble Foot 38",
+  "league": "17"
+ },
+ "Laval": {
+  "eaId": 1814,
+  "slug": "1814-laval-mfc",
+  "futgg_name": "Laval MFC",
+  "league": "17"
+ },
+ "Montpellier": {
+  "eaId": 70,
+  "slug": "70-montpellier",
+  "futgg_name": "Montpellier",
+  "league": "17"
+ }
+}

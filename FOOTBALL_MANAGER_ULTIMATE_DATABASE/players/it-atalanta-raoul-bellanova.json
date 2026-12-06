@@ -3,16 +3,16 @@
  "full_name": "Raoul Bellanova",
  "display_name": "Raoul Bellanova",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "2000-05-17",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q59914100",
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 26,
  "nationality": {
   "value": "Italie",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q59914100",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },

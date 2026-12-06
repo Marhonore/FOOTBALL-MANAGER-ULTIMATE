@@ -3,16 +3,16 @@
  "full_name": "Wojciech Szczęsny",
  "display_name": "Wojciech Szczęsny",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "1990-04-18",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q188997",
   "checked": "2026-12-06"
  },
  "age": 36,
  "nationality": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "Pologne",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q188997",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },

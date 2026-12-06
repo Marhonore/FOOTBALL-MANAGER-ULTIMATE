@@ -3,16 +3,16 @@
  "full_name": "Nordi Mukiele",
  "display_name": "Nordi Mukiele",
  "dob": {
-  "value": null,
-  "status": "UNKNOWN",
-  "source": null,
+  "value": "1997-11-01",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q20745071",
   "checked": "2026-12-06"
  },
- "age": null,
+ "age": 29,
  "nationality": {
   "value": "France",
   "status": "VERIFIED",
-  "source": null,
+  "source": "https://www.wikidata.org/wiki/Q20745071",
   "checked": "2026-12-06"
  },
  "secondary_nationalities": [],
@@ -29,8 +29,10 @@
   "checked": "2026-12-06"
  },
  "strong_foot": {
-  "value": null,
-  "status": "UNKNOWN",
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
   "source": null,
   "checked": "2026-12-06"
  },
@@ -210,7 +212,7 @@
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 67,
+   "value": 65,
    "status": "ESTIMATED",
    "confidence": "low",
    "source": null,
