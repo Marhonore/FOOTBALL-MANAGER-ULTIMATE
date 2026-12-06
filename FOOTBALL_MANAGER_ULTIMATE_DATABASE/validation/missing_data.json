@@ -1,0 +1,3253 @@
+{
+ "generated": "2026-12-06",
+ "countries_not_covered": [
+  {
+   "country": "Albanie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Andorre",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Arménie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Autriche",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Azerbaïdjan",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Belgique",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Biélorussie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Bosnie-Herzégovine",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Bulgarie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Chypre",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Croatie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Danemark",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Écosse",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Estonie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Finlande",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Galles",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Géorgie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Grèce",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Hongrie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Îles Féroé",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Irlande",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Islande",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Israël",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Kazakhstan",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Kosovo",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Lettonie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Liechtenstein",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Lituanie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Luxembourg",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Macédoine du Nord",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Malte",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Moldavie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Monténégro",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Norvège",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Pays-Bas",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Pologne",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Portugal",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Roumanie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Russie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Saint-Marin",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Serbie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Slovaquie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Slovénie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Suède",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Suisse",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Tchéquie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Turquie",
+   "status": "PLANNED"
+  },
+  {
+   "country": "Ukraine",
+   "status": "PLANNED"
+  }
+ ],
+ "england_divisions_not_covered": [
+  "EFL League One (D3)",
+  "effectifs détaillés du Championship (24 clubs vérifiés sans effectif)"
+ ],
+ "pl_clubs_without_squad": [
+  "Manchester United"
+ ],
+ "clubs_without_squad": [
+  "Manchester United",
+  "Birmingham City",
+  "Blackburn Rovers",
+  "Bolton Wanderers",
+  "Bristol City",
+  "Burnley",
+  "Cardiff City",
+  "Charlton Athletic",
+  "Derby County",
+  "Lincoln City",
+  "Middlesbrough",
+  "Millwall",
+  "Norwich City",
+  "Portsmouth",
+  "Preston North End",
+  "Queens Park Rangers",
+  "Sheffield United",
+  "Southampton",
+  "Stoke City",
+  "Swansea City",
+  "Watford",
+  "West Bromwich Albion",
+  "West Ham United",
+  "Wolverhampton Wanderers",
+  "Wrexham",
+  "Angers",
+  "Brest",
+  "Lille",
+  "Lorient",
+  "Nice",
+  "Rennes",
+  "Strasbourg",
+  "Boulogne",
+  "Clermont",
+  "Dijon",
+  "Dunkerque",
+  "Montpellier",
+  "Nancy",
+  "Red Star",
+  "Rodez",
+  "Sochaux",
+  "Levante",
+  "Frosinone",
+  "Lecce",
+  "Parma",
+  "Sassuolo",
+  "Torino",
+  "SC Paderborn"
+ ],
+ "squads_derived_from_appearances": [
+  "Brighton & Hove Albion",
+  "Crystal Palace",
+  "Fulham",
+  "Sunderland",
+  "SV Elversberg",
+  "Bournemouth"
+ ],
+ "scraped_duplicates_skipped": [
+  {
+   "name": "Alejandro Garnacho",
+   "club": "Chelsea"
+  },
+  {
+   "name": "Ethan Pinnock",
+   "club": "Coventry City"
+  },
+  {
+   "name": "Mykhailo Mudryk",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "name": "Guglielmo Vicario",
+   "club": "Juventus"
+  },
+  {
+   "name": "Pape Matar Sarr",
+   "club": "Juventus"
+  },
+  {
+   "name": "Nick Woltemade",
+   "club": "Juventus"
+  },
+  {
+   "name": "Omari Hutchinson",
+   "club": "AC Milan"
+  },
+  {
+   "name": "Berke Özer",
+   "club": "Brest"
+  },
+  {
+   "name": "Loun Srdanović",
+   "club": "Brest"
+  },
+  {
+   "name": "Nathan Ngoy",
+   "club": "Brest"
+  },
+  {
+   "name": "Alexsandro",
+   "club": "Brest"
+  },
+  {
+   "name": "Nabil Bentaleb",
+   "club": "Brest"
+  },
+  {
+   "name": "Dilane Bakwa",
+   "club": "Brest"
+  },
+  {
+   "name": "Ethan Mbappé",
+   "club": "Brest"
+  },
+  {
+   "name": "Olivier Giroud",
+   "club": "Brest"
+  },
+  {
+   "name": "Hákon Haraldsson",
+   "club": "Brest"
+  },
+  {
+   "name": "Osame Sahraoui",
+   "club": "Brest"
+  },
+  {
+   "name": "Orlando Gill",
+   "club": "Brest"
+  },
+  {
+   "name": "Maurits Kjærgaard",
+   "club": "Brest"
+  },
+  {
+   "name": "Romain Perraud",
+   "club": "Brest"
+  },
+  {
+   "name": "Ngal'ayel Mukau",
+   "club": "Brest"
+  },
+  {
+   "name": "Ayase Ueda",
+   "club": "Brest"
+  },
+  {
+   "name": "Başar Önal",
+   "club": "Brest"
+  },
+  {
+   "name": "Benjamin André",
+   "club": "Brest"
+  },
+  {
+   "name": "Tiago Santos",
+   "club": "Brest"
+  },
+  {
+   "name": "Tanguy Nianzou",
+   "club": "Brest"
+  },
+  {
+   "name": "Calvin Verdonk",
+   "club": "Brest"
+  },
+  {
+   "name": "Isaac Cossier",
+   "club": "Brest"
+  },
+  {
+   "name": "Gaëtan Perrin",
+   "club": "Brest"
+  },
+  {
+   "name": "Hamza Igamane",
+   "club": "Brest"
+  },
+  {
+   "name": "Soriba Diaoune",
+   "club": "Brest"
+  },
+  {
+   "name": "Maxima Goffi",
+   "club": "Brest"
+  },
+  {
+   "name": "Arnaud Bodart",
+   "club": "Brest"
+  },
+  {
+   "name": "Rafael Fernandes",
+   "club": "Brest"
+  },
+  {
+   "name": "Stéphane Noumbissie",
+   "club": "Brest"
+  },
+  {
+   "name": "Ousmane Touré",
+   "club": "Brest"
+  },
+  {
+   "name": "Ignacio Miramón",
+   "club": "Brest"
+  },
+  {
+   "name": "Marius Broholm",
+   "club": "Brest"
+  },
+  {
+   "name": "Félix Correia",
+   "club": "Brest"
+  },
+  {
+   "name": "Noah Edjouma",
+   "club": "Brest"
+  },
+  {
+   "name": "Younes Lachaab",
+   "club": "Brest"
+  },
+  {
+   "name": "Berke Özer",
+   "club": "Lens"
+  },
+  {
+   "name": "Loun Srdanović",
+   "club": "Lens"
+  },
+  {
+   "name": "Nathan Ngoy",
+   "club": "Lens"
+  },
+  {
+   "name": "Alexsandro",
+   "club": "Lens"
+  },
+  {
+   "name": "Nabil Bentaleb",
+   "club": "Lens"
+  },
+  {
+   "name": "Dilane Bakwa",
+   "club": "Lens"
+  },
+  {
+   "name": "Ethan Mbappé",
+   "club": "Lens"
+  },
+  {
+   "name": "Olivier Giroud",
+   "club": "Lens"
+  },
+  {
+   "name": "Hákon Haraldsson",
+   "club": "Lens"
+  },
+  {
+   "name": "Osame Sahraoui",
+   "club": "Lens"
+  },
+  {
+   "name": "Orlando Gill",
+   "club": "Lens"
+  },
+  {
+   "name": "Maurits Kjærgaard",
+   "club": "Lens"
+  },
+  {
+   "name": "Romain Perraud",
+   "club": "Lens"
+  },
+  {
+   "name": "Ngal'ayel Mukau",
+   "club": "Lens"
+  },
+  {
+   "name": "Ayase Ueda",
+   "club": "Lens"
+  },
+  {
+   "name": "Başar Önal",
+   "club": "Lens"
+  },
+  {
+   "name": "Benjamin André",
+   "club": "Lens"
+  },
+  {
+   "name": "Tiago Santos",
+   "club": "Lens"
+  },
+  {
+   "name": "Tanguy Nianzou",
+   "club": "Lens"
+  },
+  {
+   "name": "Calvin Verdonk",
+   "club": "Lens"
+  },
+  {
+   "name": "Isaac Cossier",
+   "club": "Lens"
+  },
+  {
+   "name": "Gaëtan Perrin",
+   "club": "Lens"
+  },
+  {
+   "name": "Hamza Igamane",
+   "club": "Lens"
+  },
+  {
+   "name": "Soriba Diaoune",
+   "club": "Lens"
+  },
+  {
+   "name": "Maxima Goffi",
+   "club": "Lens"
+  },
+  {
+   "name": "Arnaud Bodart",
+   "club": "Lens"
+  },
+  {
+   "name": "Rafael Fernandes",
+   "club": "Lens"
+  },
+  {
+   "name": "Stéphane Noumbissie",
+   "club": "Lens"
+  },
+  {
+   "name": "Ousmane Touré",
+   "club": "Lens"
+  },
+  {
+   "name": "Ignacio Miramón",
+   "club": "Lens"
+  },
+  {
+   "name": "Marius Broholm",
+   "club": "Lens"
+  },
+  {
+   "name": "Félix Correia",
+   "club": "Lens"
+  },
+  {
+   "name": "Noah Edjouma",
+   "club": "Lens"
+  },
+  {
+   "name": "Younes Lachaab",
+   "club": "Lens"
+  },
+  {
+   "name": "Berke Özer",
+   "club": "Lille"
+  },
+  {
+   "name": "Loun Srdanović",
+   "club": "Lille"
+  },
+  {
+   "name": "Nathan Ngoy",
+   "club": "Lille"
+  },
+  {
+   "name": "Alexsandro",
+   "club": "Lille"
+  },
+  {
+   "name": "Nabil Bentaleb",
+   "club": "Lille"
+  },
+  {
+   "name": "Dilane Bakwa",
+   "club": "Lille"
+  },
+  {
+   "name": "Ethan Mbappé",
+   "club": "Lille"
+  },
+  {
+   "name": "Olivier Giroud",
+   "club": "Lille"
+  },
+  {
+   "name": "Hákon Haraldsson",
+   "club": "Lille"
+  },
+  {
+   "name": "Osame Sahraoui",
+   "club": "Lille"
+  },
+  {
+   "name": "Orlando Gill",
+   "club": "Lille"
+  },
+  {
+   "name": "Maurits Kjærgaard",
+   "club": "Lille"
+  },
+  {
+   "name": "Romain Perraud",
+   "club": "Lille"
+  },
+  {
+   "name": "Ngal'ayel Mukau",
+   "club": "Lille"
+  },
+  {
+   "name": "Ayase Ueda",
+   "club": "Lille"
+  },
+  {
+   "name": "Başar Önal",
+   "club": "Lille"
+  },
+  {
+   "name": "Benjamin André",
+   "club": "Lille"
+  },
+  {
+   "name": "Tiago Santos",
+   "club": "Lille"
+  },
+  {
+   "name": "Tanguy Nianzou",
+   "club": "Lille"
+  },
+  {
+   "name": "Calvin Verdonk",
+   "club": "Lille"
+  },
+  {
+   "name": "Isaac Cossier",
+   "club": "Lille"
+  },
+  {
+   "name": "Gaëtan Perrin",
+   "club": "Lille"
+  },
+  {
+   "name": "Hamza Igamane",
+   "club": "Lille"
+  },
+  {
+   "name": "Soriba Diaoune",
+   "club": "Lille"
+  },
+  {
+   "name": "Maxima Goffi",
+   "club": "Lille"
+  },
+  {
+   "name": "Arnaud Bodart",
+   "club": "Lille"
+  },
+  {
+   "name": "Rafael Fernandes",
+   "club": "Lille"
+  },
+  {
+   "name": "Stéphane Noumbissie",
+   "club": "Lille"
+  },
+  {
+   "name": "Ousmane Touré",
+   "club": "Lille"
+  },
+  {
+   "name": "Ignacio Miramón",
+   "club": "Lille"
+  },
+  {
+   "name": "Marius Broholm",
+   "club": "Lille"
+  },
+  {
+   "name": "Félix Correia",
+   "club": "Lille"
+  },
+  {
+   "name": "Noah Edjouma",
+   "club": "Lille"
+  },
+  {
+   "name": "Younes Lachaab",
+   "club": "Lille"
+  },
+  {
+   "name": "Ainsley Maitland-Niles",
+   "club": "Lyon"
+  },
+  {
+   "name": "Berke Özer",
+   "club": "Nice"
+  },
+  {
+   "name": "Loun Srdanović",
+   "club": "Nice"
+  },
+  {
+   "name": "Nathan Ngoy",
+   "club": "Nice"
+  },
+  {
+   "name": "Alexsandro",
+   "club": "Nice"
+  },
+  {
+   "name": "Nabil Bentaleb",
+   "club": "Nice"
+  },
+  {
+   "name": "Dilane Bakwa",
+   "club": "Nice"
+  },
+  {
+   "name": "Ethan Mbappé",
+   "club": "Nice"
+  },
+  {
+   "name": "Olivier Giroud",
+   "club": "Nice"
+  },
+  {
+   "name": "Hákon Haraldsson",
+   "club": "Nice"
+  },
+  {
+   "name": "Osame Sahraoui",
+   "club": "Nice"
+  },
+  {
+   "name": "Orlando Gill",
+   "club": "Nice"
+  },
+  {
+   "name": "Maurits Kjærgaard",
+   "club": "Nice"
+  },
+  {
+   "name": "Romain Perraud",
+   "club": "Nice"
+  },
+  {
+   "name": "Ngal'ayel Mukau",
+   "club": "Nice"
+  },
+  {
+   "name": "Ayase Ueda",
+   "club": "Nice"
+  },
+  {
+   "name": "Başar Önal",
+   "club": "Nice"
+  },
+  {
+   "name": "Benjamin André",
+   "club": "Nice"
+  },
+  {
+   "name": "Tiago Santos",
+   "club": "Nice"
+  },
+  {
+   "name": "Tanguy Nianzou",
+   "club": "Nice"
+  },
+  {
+   "name": "Calvin Verdonk",
+   "club": "Nice"
+  },
+  {
+   "name": "Isaac Cossier",
+   "club": "Nice"
+  },
+  {
+   "name": "Gaëtan Perrin",
+   "club": "Nice"
+  },
+  {
+   "name": "Hamza Igamane",
+   "club": "Nice"
+  },
+  {
+   "name": "Soriba Diaoune",
+   "club": "Nice"
+  },
+  {
+   "name": "Maxima Goffi",
+   "club": "Nice"
+  },
+  {
+   "name": "Arnaud Bodart",
+   "club": "Nice"
+  },
+  {
+   "name": "Rafael Fernandes",
+   "club": "Nice"
+  },
+  {
+   "name": "Stéphane Noumbissie",
+   "club": "Nice"
+  },
+  {
+   "name": "Ousmane Touré",
+   "club": "Nice"
+  },
+  {
+   "name": "Ignacio Miramón",
+   "club": "Nice"
+  },
+  {
+   "name": "Marius Broholm",
+   "club": "Nice"
+  },
+  {
+   "name": "Félix Correia",
+   "club": "Nice"
+  },
+  {
+   "name": "Noah Edjouma",
+   "club": "Nice"
+  },
+  {
+   "name": "Younes Lachaab",
+   "club": "Nice"
+  },
+  {
+   "name": "Berke Özer",
+   "club": "Rennes"
+  },
+  {
+   "name": "Loun Srdanović",
+   "club": "Rennes"
+  },
+  {
+   "name": "Nathan Ngoy",
+   "club": "Rennes"
+  },
+  {
+   "name": "Alexsandro",
+   "club": "Rennes"
+  },
+  {
+   "name": "Nabil Bentaleb",
+   "club": "Rennes"
+  },
+  {
+   "name": "Dilane Bakwa",
+   "club": "Rennes"
+  },
+  {
+   "name": "Ethan Mbappé",
+   "club": "Rennes"
+  },
+  {
+   "name": "Olivier Giroud",
+   "club": "Rennes"
+  },
+  {
+   "name": "Hákon Haraldsson",
+   "club": "Rennes"
+  },
+  {
+   "name": "Osame Sahraoui",
+   "club": "Rennes"
+  },
+  {
+   "name": "Orlando Gill",
+   "club": "Rennes"
+  },
+  {
+   "name": "Maurits Kjærgaard",
+   "club": "Rennes"
+  },
+  {
+   "name": "Romain Perraud",
+   "club": "Rennes"
+  },
+  {
+   "name": "Ngal'ayel Mukau",
+   "club": "Rennes"
+  },
+  {
+   "name": "Ayase Ueda",
+   "club": "Rennes"
+  },
+  {
+   "name": "Başar Önal",
+   "club": "Rennes"
+  },
+  {
+   "name": "Benjamin André",
+   "club": "Rennes"
+  },
+  {
+   "name": "Tiago Santos",
+   "club": "Rennes"
+  },
+  {
+   "name": "Tanguy Nianzou",
+   "club": "Rennes"
+  },
+  {
+   "name": "Calvin Verdonk",
+   "club": "Rennes"
+  },
+  {
+   "name": "Isaac Cossier",
+   "club": "Rennes"
+  },
+  {
+   "name": "Gaëtan Perrin",
+   "club": "Rennes"
+  },
+  {
+   "name": "Hamza Igamane",
+   "club": "Rennes"
+  },
+  {
+   "name": "Soriba Diaoune",
+   "club": "Rennes"
+  },
+  {
+   "name": "Maxima Goffi",
+   "club": "Rennes"
+  },
+  {
+   "name": "Arnaud Bodart",
+   "club": "Rennes"
+  },
+  {
+   "name": "Rafael Fernandes",
+   "club": "Rennes"
+  },
+  {
+   "name": "Stéphane Noumbissie",
+   "club": "Rennes"
+  },
+  {
+   "name": "Ousmane Touré",
+   "club": "Rennes"
+  },
+  {
+   "name": "Ignacio Miramón",
+   "club": "Rennes"
+  },
+  {
+   "name": "Marius Broholm",
+   "club": "Rennes"
+  },
+  {
+   "name": "Félix Correia",
+   "club": "Rennes"
+  },
+  {
+   "name": "Noah Edjouma",
+   "club": "Rennes"
+  },
+  {
+   "name": "Younes Lachaab",
+   "club": "Rennes"
+  },
+  {
+   "name": "Berke Özer",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Loun Srdanović",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Nathan Ngoy",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Alexsandro",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Nabil Bentaleb",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Dilane Bakwa",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Ethan Mbappé",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Olivier Giroud",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Hákon Haraldsson",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Osame Sahraoui",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Orlando Gill",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Maurits Kjærgaard",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Romain Perraud",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Ngal'ayel Mukau",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Ayase Ueda",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Başar Önal",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Benjamin André",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Tiago Santos",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Tanguy Nianzou",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Calvin Verdonk",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Isaac Cossier",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Gaëtan Perrin",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Hamza Igamane",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Soriba Diaoune",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Maxima Goffi",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Arnaud Bodart",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Rafael Fernandes",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Stéphane Noumbissie",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Ousmane Touré",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Ignacio Miramón",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Marius Broholm",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Félix Correia",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Noah Edjouma",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Younes Lachaab",
+   "club": "Strasbourg"
+  },
+  {
+   "name": "Berke Özer",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Loun Srdanović",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Nathan Ngoy",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Alexsandro",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Nabil Bentaleb",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Dilane Bakwa",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Ethan Mbappé",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Olivier Giroud",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Hákon Haraldsson",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Osame Sahraoui",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Orlando Gill",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Maurits Kjærgaard",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Romain Perraud",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Ngal'ayel Mukau",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Ayase Ueda",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Başar Önal",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Benjamin André",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Tiago Santos",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Tanguy Nianzou",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Calvin Verdonk",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Isaac Cossier",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Gaëtan Perrin",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Hamza Igamane",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Soriba Diaoune",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Maxima Goffi",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Arnaud Bodart",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Rafael Fernandes",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Stéphane Noumbissie",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Ousmane Touré",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Ignacio Miramón",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Marius Broholm",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Félix Correia",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Noah Edjouma",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Younes Lachaab",
+   "club": "Toulouse"
+  },
+  {
+   "name": "Abdoulaye Faye",
+   "club": "Celta Vigo"
+  },
+  {
+   "name": "Diego Gómez",
+   "club": "Deportivo A Coruña"
+  },
+  {
+   "name": "Andoni Gorosabel",
+   "club": "Espanyol"
+  },
+  {
+   "name": "Orel Mangala",
+   "club": "Getafe"
+  },
+  {
+   "name": "Jens Cajuste",
+   "club": "Málaga"
+  },
+  {
+   "name": "Carlos Dotor",
+   "club": "Málaga"
+  },
+  {
+   "name": "José Salinas",
+   "club": "Málaga"
+  },
+  {
+   "name": "Jeanuël Belocian",
+   "club": "Racing Santander"
+  },
+  {
+   "name": "Félix Correia",
+   "club": "Sevilla"
+  },
+  {
+   "name": "Manuel Ángel",
+   "club": "Sevilla"
+  },
+  {
+   "name": "Iker Muñoz",
+   "club": "Sevilla"
+  },
+  {
+   "name": "Diego Conde",
+   "club": "Villarreal"
+  },
+  {
+   "name": "Jean Ives Valou",
+   "club": "Villarreal"
+  },
+  {
+   "name": "Robert Sánchez",
+   "club": "Como"
+  },
+  {
+   "name": "Radu Drăgușin",
+   "club": "Fiorentina"
+  },
+  {
+   "name": "Cyril Ngonge",
+   "club": "Monza"
+  },
+  {
+   "name": "Michael Folorunsho",
+   "club": "Monza"
+  },
+  {
+   "name": "Angeliño",
+   "club": "Roma"
+  },
+  {
+   "name": "Marash Kumbulla",
+   "club": "Roma"
+  },
+  {
+   "name": "Jan Ziółkowski",
+   "club": "Roma"
+  },
+  {
+   "name": "Tommaso Baldanzi",
+   "club": "Roma"
+  },
+  {
+   "name": "Pasquale Mazzocchi",
+   "club": "Venezia"
+  },
+  {
+   "name": "Arthur",
+   "club": "Werder Bremen"
+  },
+  {
+   "name": "Francis Onyeka",
+   "club": "SV Elversberg"
+  },
+  {
+   "name": "Noel Futkeu",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "name": "Hugo Larsson",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "name": "Noah Atubolu",
+   "club": "SC Freiburg"
+  },
+  {
+   "name": "Michael Gregoritsch",
+   "club": "SC Freiburg"
+  },
+  {
+   "name": "Neil El Aynaoui",
+   "club": "RB Leipzig"
+  },
+  {
+   "name": "Eljif Elmas",
+   "club": "RB Leipzig"
+  },
+  {
+   "name": "Noah Darvich",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "name": "Yannik Keitel",
+   "club": "VfB Stuttgart"
+  }
+ ],
+ "multi_club_players_merged": [
+  {
+   "player": "Andrés García",
+   "clubs": [
+    "Aston Villa",
+    "Getafe"
+   ],
+   "kept_club": "Aston Villa",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Evann Guessand",
+   "clubs": [
+    "Aston Villa",
+    "Crystal Palace"
+   ],
+   "kept_club": "Aston Villa",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Benoît Badiashile",
+   "clubs": [
+    "Chelsea",
+    "Napoli"
+   ],
+   "kept_club": "Chelsea",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Axel Disasi",
+   "clubs": [
+    "Chelsea",
+    "Crystal Palace"
+   ],
+   "kept_club": "Chelsea",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Mamadou Sarr",
+   "clubs": [
+    "Chelsea",
+    "Real Sociedad"
+   ],
+   "kept_club": "Chelsea",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Daniel Muñoz",
+   "clubs": [
+    "Crystal Palace",
+    "Nottingham Forest"
+   ],
+   "kept_club": "Nottingham Forest",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Kayne van Oevelen",
+   "clubs": [
+    "Ipswich Town",
+    "Valencia"
+   ],
+   "kept_club": "Ipswich Town",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Odysseas Vlachodimos",
+   "clubs": [
+    "Newcastle United",
+    "Sevilla"
+   ],
+   "kept_club": "Newcastle United",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Dilane Bakwa",
+   "clubs": [
+    "Nottingham Forest",
+    "Auxerre"
+   ],
+   "kept_club": "Nottingham Forest",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Kevin Danso",
+   "clubs": [
+    "Sunderland",
+    "Tottenham Hotspur"
+   ],
+   "kept_club": "Tottenham Hotspur",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Malick Fofana",
+   "clubs": [
+    "Sunderland",
+    "Lyon"
+   ],
+   "kept_club": "Lyon",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Mikey Moore",
+   "clubs": [
+    "Tottenham Hotspur",
+    "1. FC Köln"
+   ],
+   "kept_club": "Tottenham Hotspur",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Jonathan David",
+   "clubs": [
+    "Atlético Madrid",
+    "Juventus"
+   ],
+   "kept_club": "Juventus",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Ethan Nwaneri",
+   "clubs": [
+    "Borussia Dortmund",
+    "Arsenal"
+   ],
+   "kept_club": "Arsenal",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Yan Couto",
+   "clubs": [
+    "Borussia Dortmund",
+    "Como"
+   ],
+   "kept_club": "Como",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Vitinha",
+   "clubs": [
+    "Paris Saint-Germain",
+    "Genoa"
+   ],
+   "kept_club": "Paris Saint-Germain",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Michele Di Gregorio",
+   "clubs": [
+    "Juventus",
+    "Bournemouth"
+   ],
+   "kept_club": "Juventus",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Unai Nuñez",
+   "clubs": [
+    "Celta Vigo",
+    "Espanyol"
+   ],
+   "kept_club": "Espanyol",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Harvey Elliott",
+   "clubs": [
+    "Valencia",
+    "Liverpool"
+   ],
+   "kept_club": "Liverpool",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Willy Kambwala",
+   "clubs": [
+    "Villarreal",
+    "Como"
+   ],
+   "kept_club": "Como",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Arthur Theate",
+   "clubs": [
+    "Bologna",
+    "Eintracht Frankfurt"
+   ],
+   "kept_club": "Bologna",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Artem Dovbyk",
+   "clubs": [
+    "Bologna",
+    "Roma"
+   ],
+   "kept_club": "Bologna",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Samuel Mbangula",
+   "clubs": [
+    "Bologna",
+    "Werder Bremen"
+   ],
+   "kept_club": "Bologna",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  },
+  {
+   "player": "Robinio Vaz",
+   "clubs": [
+    "Roma",
+    "Hull City"
+   ],
+   "kept_club": "Hull City",
+   "note": "même joueur listé par plusieurs pages source (prêt ou transfert) ; fiche conservée au club le mieux documenté"
+  }
+ ],
+ "records_with_club_name_dropped": "0 lignes de prêt écartées : le nom extrait était un club (artefact de parsing)",
+ "partially_covered_countries": [
+  {
+   "country": "France",
+   "covered": [
+    "Ligue 1 2026-27 (niveau 1 : 18 clubs vérifiés, effectifs pour 0 clubs)",
+    "Ligue 2 2026-27 (niveau 2 : 18 clubs vérifiés, effectifs pour 0 clubs)"
+   ],
+   "not_covered": [
+    "D3 de France",
+    "effectifs des clubs restants"
+   ]
+  },
+  {
+   "country": "Espagne",
+   "covered": [
+    "La Liga 2026-27 (niveau 1 : 20 clubs vérifiés, effectifs pour 0 clubs)"
+   ],
+   "not_covered": [
+    "D2 de Espagne",
+    "D3 de Espagne",
+    "effectifs des clubs restants"
+   ]
+  },
+  {
+   "country": "Italie",
+   "covered": [
+    "Serie A 2026-27 (niveau 1 : 20 clubs vérifiés, effectifs pour 0 clubs)"
+   ],
+   "not_covered": [
+    "D2 de Italie",
+    "D3 de Italie",
+    "effectifs des clubs restants"
+   ]
+  },
+  {
+   "country": "Allemagne",
+   "covered": [
+    "Bundesliga 2026-27 (niveau 1 : 18 clubs vérifiés, effectifs pour 0 clubs)"
+   ],
+   "not_covered": [
+    "D2 de Allemagne",
+    "D3 de Allemagne",
+    "effectifs des clubs restants"
+   ]
+  }
+ ],
+ "known_field_gaps": [
+  {
+   "entity": "de-1-fc-koln",
+   "field": "budget"
+  },
+  {
+   "entity": "de-1-fc-koln",
+   "field": "founded"
+  },
+  {
+   "entity": "de-1-fc-koln",
+   "field": "president"
+  },
+  {
+   "entity": "de-1-fc-koln",
+   "field": "squad_value"
+  },
+  {
+   "entity": "de-1-fc-koln",
+   "field": "website"
+  },
+  {
+   "entity": "de-1-fc-koln-alessio-castro-montes",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-alessio-castro-montes",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-elias-bakatukanda",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-elias-bakatukanda",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-ellyes-skhiri",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-ellyes-skhiri",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-fynn-schenten",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-fynn-schenten",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-gideon-mensah",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-1-fc-koln-gideon-mensah",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-gideon-mensah",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-gil-neves",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-gil-neves",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-imad-rondic",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-imad-rondic",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-isak-bergmann-johannesson",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-isak-bergmann-johannesson",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-jahmai-simpson-pusey",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-jahmai-simpson-pusey",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-jan-thielmann",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-jan-thielmann",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-joel-schmied",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-joel-schmied",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-julian-pauli",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-julian-pauli",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-jusuf-gazibegovic",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-jusuf-gazibegovic",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-linton-maina",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-linton-maina",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-luca-waldschmidt",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-luca-waldschmidt",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-luka-lochoshvili",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-luka-lochoshvili",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-malek-el-mala",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-malek-el-mala",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-marius-bulter",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-marius-bulter",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-martin-james",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-1-fc-koln-martin-james",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-martin-james",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-marvin-schwabe",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-marvin-schwabe",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-matthias-kobbing",
+   "field": "dob"
+  },
+  {
+   "entity": "de-1-fc-koln-matthias-kobbing",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-1-fc-koln-matthias-kobbing",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-matthias-kobbing",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-paul-okon-engstler",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-paul-okon-engstler",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-ragnar-ache",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-ragnar-ache",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-rav-van-den-berg",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-rav-van-den-berg",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-reigan-heskey",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-reigan-heskey",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-ron-robert-zieler",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-ron-robert-zieler",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-said-el-mala",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-said-el-mala",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-sebastian-sebulonsen",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-sebastian-sebulonsen",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-thijs-dallinga",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-thijs-dallinga",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-timo-hubers",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-timo-hubers",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-tom-krau",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-tom-krau",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-1-fc-koln-youssoupha-niang",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-1-fc-koln-youssoupha-niang",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen",
+   "field": "budget"
+  },
+  {
+   "entity": "de-bayer-leverkusen",
+   "field": "founded"
+  },
+  {
+   "entity": "de-bayer-leverkusen",
+   "field": "president"
+  },
+  {
+   "entity": "de-bayer-leverkusen",
+   "field": "squad_value"
+  },
+  {
+   "entity": "de-bayer-leverkusen",
+   "field": "website"
+  },
+  {
+   "entity": "de-bayer-leverkusen-abdoulaye-faye",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-abdoulaye-faye",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-afonso-moreira",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-afonso-moreira",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-aleix-garcia",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-aleix-garcia",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-artem-stepanov",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-artem-stepanov",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-arthur",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayer-leverkusen-arthur",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-arthur",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-axel-tape",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-axel-tape",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-christian-kofane",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-christian-kofane",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-edmond-tapsoba",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-edmond-tapsoba",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-eliesse-ben-seghir",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-eliesse-ben-seghir",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-equi-fernandez",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-equi-fernandez",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-ernest-poku",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-ernest-poku",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-facundo-medina",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-facundo-medina",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-farid-alfa-ruprecht",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-farid-alfa-ruprecht",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-francis-onyeka",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-francis-onyeka",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-guela-doue",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-guela-doue",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-ibrahim-maza",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-ibrahim-maza",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-issa-traore",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-issa-traore",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-janis-blaswich",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-janis-blaswich",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-jarell-quansah",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-jarell-quansah",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-jeanuel-belocian",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-jeanuel-belocian",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-jonas-hofmann",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-jonas-hofmann",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-kennet-eichhorn",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-kennet-eichhorn",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-loic-bade",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-loic-bade",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-luca-erlein",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-luca-erlein",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-lucas-vazquez",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-lucas-vazquez",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-malik-tillman",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-malik-tillman",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-mark-flekken",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-mark-flekken",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-martin-terrier",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-martin-terrier",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-miguel-gutierrez",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayer-leverkusen-miguel-gutierrez",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-miguel-gutierrez",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-montrell-culbreath",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-montrell-culbreath",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-moussa-diaby",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-moussa-diaby",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-nathan-tella",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-nathan-tella",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-niklas-lomb",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-niklas-lomb",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-noah-mbamba",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-noah-mbamba",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-patrik-schick",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-patrik-schick",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-robert-andrich",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-robert-andrich",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-tim-oermann",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-tim-oermann",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayer-leverkusen-victor-boniface",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayer-leverkusen-victor-boniface",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich",
+   "field": "budget"
+  },
+  {
+   "entity": "de-bayern-munich",
+   "field": "founded"
+  },
+  {
+   "entity": "de-bayern-munich",
+   "field": "president"
+  },
+  {
+   "entity": "de-bayern-munich",
+   "field": "squad_value"
+  },
+  {
+   "entity": "de-bayern-munich",
+   "field": "website"
+  },
+  {
+   "entity": "de-bayern-munich-aleksandar-pavlovic",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-aleksandar-pavlovic",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-aleksandar-pavlovic",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-alphonso-davies",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-alphonso-davies",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-bara-sapoko-ndiaye",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-bara-sapoko-ndiaye",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-bastian-assomo",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-bastian-assomo",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-cassiano-kiala",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-cassiano-kiala",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-david-podar-stiube",
+   "field": "dob"
+  },
+  {
+   "entity": "de-bayern-munich-david-podar-stiube",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-david-podar-stiube",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-david-podar-stiube",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-david-santos-daiber",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-david-santos-daiber",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-dayot-upamecano",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-dayot-upamecano",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-erblin-osmani",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-erblin-osmani",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-filip-pavic",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-filip-pavic",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-guido-della-rovere",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-guido-della-rovere",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-harry-kane",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-harry-kane",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-hiroki-ito",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-hiroki-ito",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-hiroki-ito",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-ismael-saibari",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-ismael-saibari",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-jamal-musiala",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-jamal-musiala",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-jannis-bartl",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-jannis-bartl",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-jonas-urbig",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-jonas-urbig",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-jonathan-tah",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-jonathan-tah",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-joshua-kimmich",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-joshua-kimmich",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-josip-stanisic",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-josip-stanisic",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-kim-min-jae",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-kim-min-jae",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-kim-min-jae",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-konrad-laimer",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-konrad-laimer",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-lennart-karl",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-lennart-karl",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-leon-klanac",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-leon-klanac",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-leonard-prescott",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-leonard-prescott",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-luis-diaz",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-luis-diaz",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-luis-diaz",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-manuel-neuer",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-manuel-neuer",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-maycon-cardozo",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-maycon-cardozo",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-michael-olise",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-michael-olise",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-nathaniel-brown",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-bayern-munich-nathaniel-brown",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-nathaniel-brown",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-noah-codjo-evora",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-noah-codjo-evora",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-sacha-boey",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-sacha-boey",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-serge-gnabry",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-serge-gnabry",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-sven-ulreich",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-sven-ulreich",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-tarek-buchmann",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-tarek-buchmann",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-tim-binder",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-tim-binder",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-tom-bischof",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-tom-bischof",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-bayern-munich-vincent-manuba",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-bayern-munich-vincent-manuba",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund",
+   "field": "budget"
+  },
+  {
+   "entity": "de-borussia-dortmund",
+   "field": "founded"
+  },
+  {
+   "entity": "de-borussia-dortmund",
+   "field": "president"
+  },
+  {
+   "entity": "de-borussia-dortmund",
+   "field": "squad_value"
+  },
+  {
+   "entity": "de-borussia-dortmund",
+   "field": "website"
+  },
+  {
+   "entity": "de-borussia-dortmund-alexander-meyer",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-alexander-meyer",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-alexander-meyer",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-almugera-kabar",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-almugera-kabar",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-carney-chukwuemeka",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-carney-chukwuemeka",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-daniel-svensson",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-daniel-svensson",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-daniel-svensson",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-diant-ramaj",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-diant-ramaj",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-emre-can",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-emre-can",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-enzo-dos-santos",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-enzo-dos-santos",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-fabio-silva",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-fabio-silva",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-fabio-silva",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-felix-nmecha",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-felix-nmecha",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-filippo-mane",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-filippo-mane",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-giannis-konstantelias",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-giannis-konstantelias",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-gregor-kobel",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-gregor-kobel",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-joane-gadou",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-joane-gadou",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-jobe-bellingham",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-jobe-bellingham",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-joey-veerman",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-joey-veerman",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-julian-ryerson",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-julian-ryerson",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-justin-lerma",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-dortmund-justin-lerma",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-justin-lerma",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-kaua-prates",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-kaua-prates",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-konstantinos-karetsas",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-konstantinos-karetsas",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-luca-reggiani",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-luca-reggiani",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-marcel-sabitzer",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-marcel-sabitzer",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-mathis-albert",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-mathis-albert",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-maximilian-beier",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-maximilian-beier",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-mussa-kaba",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-mussa-kaba",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-nico-schlotterbeck",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-nico-schlotterbeck",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-patrick-drewes",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-patrick-drewes",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-ramy-bensebaini",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-ramy-bensebaini",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-samuele-inacio",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-samuele-inacio",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-serhou-guirassy",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-serhou-guirassy",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-silas-ostrzinski",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-silas-ostrzinski",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-dortmund-waldemar-anton",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-dortmund-waldemar-anton",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach",
+   "field": "budget"
+  },
+  {
+   "entity": "de-borussia-monchengladbach",
+   "field": "founded"
+  },
+  {
+   "entity": "de-borussia-monchengladbach",
+   "field": "president"
+  },
+  {
+   "entity": "de-borussia-monchengladbach",
+   "field": "squad_value"
+  },
+  {
+   "entity": "de-borussia-monchengladbach",
+   "field": "website"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-daiki-hashioka",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-daiki-hashioka",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-daniel-batz",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-daniel-batz",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-david-herold",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-david-herold",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-david-herold",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-enzo-leopold",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-enzo-leopold",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-fabio-chiarodia",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-fabio-chiarodia",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-florian-neuhaus",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-florian-neuhaus",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-franck-honorat",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-franck-honorat",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-fritz-fleck",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-fritz-fleck",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-hugo-bolin",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-hugo-bolin",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-iaia-manco-danfa",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-iaia-manco-danfa",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-isac-lidberg",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-isac-lidberg",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-jan-leszczynski",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-jan-leszczynski",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-jan-leszczynski",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-jan-olschowsky",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-jan-olschowsky",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-jens-castrop",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-jens-castrop",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-joe-scally",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-joe-scally",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-kevin-diks",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-kevin-diks",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-kevin-stoger",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-kevin-stoger",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-ko-itakura",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-ko-itakura",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-lukas-ullrich",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-lukas-ullrich",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-mathieu-nguefack",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-mathieu-nguefack",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-moritz-nicolas",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-moritz-nicolas",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-nicolas-kuhn",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-nicolas-kuhn",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-philipp-sander",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-philipp-sander",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-robin-hack",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-robin-hack",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-shuto-machino",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-shuto-machino",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-tim-kleindienst",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-tim-kleindienst",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-tobias-sippel",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-tobias-sippel",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-wael-mohya",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-wael-mohya",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-yukhym-konoplya",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-yukhym-konoplya",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-zento-uno",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-borussia-monchengladbach-zento-uno",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-eintracht-frankfurt",
+   "field": "budget"
+  },
+  {
+   "entity": "de-eintracht-frankfurt",
+   "field": "founded"
+  },
+  {
+   "entity": "de-eintracht-frankfurt",
+   "field": "president"
+  },
+  {
+   "entity": "de-eintracht-frankfurt",
+   "field": "squad_value"
+  },
+  {
+   "entity": "de-eintracht-frankfurt",
+   "field": "website"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-alexander-staff",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-alexander-staff",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-amil-siljevic",
+   "field": "height_cm"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-amil-siljevic",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-amil-siljevic",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-ansgar-knauff",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-ansgar-knauff",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-ayoube-amaimouni",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-ayoube-amaimouni",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-can-uzun",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-can-uzun",
+   "field": "previous_club"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-eba-bekir-is",
+   "field": "joined_date"
+  },
+  {
+   "entity": "de-eintracht-frankfurt-eba-bekir-is",
+   "field": "previous_club"
+  }
+ ],
+ "known_field_gaps_count": 5494,
+ "structural_gaps": [
+  "Profondeur de rôle (titulaire/remplaçant/réserve) : non publiée dans les sources — statut UNKNOWN pour tous les joueurs hors prêts.",
+  "Nationalité des joueurs de Liverpool et Hull City : non publiée dans les sources récupérées.",
+  "Taille et pied fort : vérifiés pour Arsenal uniquement ; UNKNOWN partout ailleurs.",
+  "Dates de naissance : UNKNOWN pour les effectifs dérivés des apparitions et le format espagnol (âge seul publié).",
+  "Format, règlements, dates des compétitions hors Premier League : UNKNOWN (clubs vérifiés uniquement).",
+  "Classement complet de Premier League : table source non étiquetée, non intégrée.",
+  "Salaires réels : non publics — uniquement des estimations."
+ ]
+}

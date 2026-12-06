@@ -1,0 +1,83 @@
+{
+ "id": "eng-manchester-united",
+ "name": "Manchester United",
+ "short_name": "Man United",
+ "country": "england",
+ "city": {
+  "value": "Manchester (Trafford)",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "competition": "eng-premier-league",
+ "division": 1,
+ "stadium": {
+  "value": "Old Trafford",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "stadium_capacity": {
+  "value": 74158,
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "founded": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "coach": {
+  "value": "Mauricio Pochettino",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "president": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "budget": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "squad_value": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "colors": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "kit_supplier": {
+  "value": "Adidas",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "main_sponsor": {
+  "value": "Qualcomm Snapdragon",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "website": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "season": "2026-27",
+ "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+ "source_checked": "2026-12-06"
+}

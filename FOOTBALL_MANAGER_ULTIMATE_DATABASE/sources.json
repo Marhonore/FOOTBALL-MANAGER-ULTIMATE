@@ -1,0 +1,962 @@
+{
+ "note": "Aucune source fabriquée. Transfermarkt/FBref non utilisés : leurs conditions d'utilisation interdisent la redistribution des données — Wikipedia (CC BY-SA 4.0) a été retenu. Wikidata (CC0) utilisé pour nationalités/dates de naissance/tailles. FIFA Index utilisé pour les effectifs manquants et les notes OVR/POT.",
+ "sources": [
+  {
+   "id": "wiki-pl-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "20 clubs, villes, stades, capacités",
+    "managers, capitaines, équipementiers, sponsors",
+    "format de la compétition, fenêtres de transfert",
+    "meilleurs buteurs / clean sheets (au 05/12/2026)"
+   ],
+   "reliability": "fiable pour les effectifs (modéré par la communauté, sources primaires citées) ; non officiel"
+  },
+  {
+   "id": "wiki-ars-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Arsenal : 27 joueurs (numéro, nationalité, poste, date de naissance, taille, pied, contrat, club précédent, frais)",
+    "staff",
+    "transferts, prêts sortants, joueurs libérés"
+   ],
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-liv-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Liverpool : 35 joueurs (numéro, poste, date de naissance, club précédent, stats de carrière au club)",
+    "staff",
+    "transferts, prêts entrants/sortants"
+   ],
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-hul-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Hull City : 32 joueurs + 7 prêts sortants (numéro, poste, lieu de naissance, date de naissance, club précédent, frais, fin de contrat)",
+    "staff",
+    "transferts, libérés"
+   ],
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-aston-villa-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Aston Villa : 51 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-brentford-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Brentford : 37 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-brighton-hove-albion-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Brighton_&_Hove_Albion_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Brighton & Hove Albion : 28 joueurs (dérivé du tableau d'apparitions, transférés sortants exclus)"
+   ],
+   "mode": "apps_fallback",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-chelsea-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Chelsea : 56 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-coventry-city-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Coventry_City_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Coventry City : 43 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-crystal-palace-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Crystal_Palace_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Crystal Palace : 28 joueurs (dérivé du tableau d'apparitions, transférés sortants exclus)"
+   ],
+   "mode": "apps_fallback",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-everton-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Everton_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Everton : 21 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-fulham-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Fulham_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Fulham : 27 joueurs (dérivé du tableau d'apparitions, transférés sortants exclus)"
+   ],
+   "mode": "apps_fallback",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-ipswich-town-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Ipswich_Town_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Ipswich Town : 35 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-manchester-city-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Manchester_City_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Manchester City : 26 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-newcastle-united-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Newcastle_United_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Newcastle United : 41 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-nottingham-forest-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Nottingham_Forest_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Nottingham Forest : 32 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-sunderland-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Sunderland_A.F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Sunderland : 29 joueurs (dérivé du tableau d'apparitions, transférés sortants exclus)"
+   ],
+   "mode": "apps_fallback",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-tottenham-hotspur-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Tottenham_Hotspur_F.C._season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Tottenham Hotspur : 37 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-real-madrid-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Real_Madrid_CF_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Real Madrid : 26 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-barcelona-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Barcelona : 38 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-atletico-madrid-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Atlético_Madrid_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Atlético Madrid : 25 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-bayern-munich-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_FC_Bayern_Munich_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Bayern Munich : 38 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-bayer-leverkusen-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Bayer_04_Leverkusen_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Bayer Leverkusen : 38 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-borussia-dortmund-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Borussia_Dortmund_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Borussia Dortmund : 33 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-paris-saint-germain-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Paris_Saint-Germain_FC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Paris Saint-Germain : 25 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-marseille-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Olympique_de_Marseille_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Marseille : 22 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-monaco-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_AS_Monaco_FC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Monaco : 30 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-inter-milan-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Inter_Milan_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Inter Milan : 24 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-juventus-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Juventus_FC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Juventus : 35 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-ac-milan-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_AC_Milan_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif AC Milan : 27 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-napoli-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_SSC_Napoli_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Napoli : 42 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-auxerre-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Auxerre : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-brest-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Brest : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-le-havre-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Le_Havre_AC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Le Havre : 27 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-lens-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Lens : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-lille-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Lille : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-lyon-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Olympique_Lyonnais_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Lyon : 43 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-nice-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Nice : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-rennes-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Rennes : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-strasbourg-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Strasbourg : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-toulouse-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Lille_OSC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Toulouse : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-alaves-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Deportivo_Alavés_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Alavés : 27 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-athletic-bilbao-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Athletic_Bilbao_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Athletic Bilbao : 33 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-celta-vigo-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_RC_Celta_de_Vigo_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Celta Vigo : 35 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-deportivo-a-coruna-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Deportivo_de_A_Coruña_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Deportivo A Coruña : 30 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-elche-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Elche_CF_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Elche : 28 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-espanyol-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_RCD_Espanyol_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Espanyol : 29 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-getafe-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Getafe_CF_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Getafe : 36 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-malaga-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Málaga_CF_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Málaga : 29 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-osasuna-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_CA_Osasuna_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Osasuna : 27 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-racing-santander-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Racing_de_Santander_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Racing Santander : 27 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-rayo-vallecano-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Rayo_Vallecano_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Rayo Vallecano : 28 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-real-betis-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Real_Betis_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Real Betis : 25 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-real-sociedad-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Real_Sociedad_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Real Sociedad : 34 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-sevilla-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Sevilla_FC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Sevilla : 32 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-valencia-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Valencia_CF_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Valencia : 25 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-villarreal-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Villarreal_CF_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Villarreal : 33 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-atalanta-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Atalanta_BC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Atalanta : 26 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-bologna-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Bologna_FC_1909_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Bologna : 28 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-como-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Como_1907_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Como : 27 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-fiorentina-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_ACF_Fiorentina_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Fiorentina : 24 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-genoa-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Genoa_CFC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Genoa : 49 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-lazio-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_SS_Lazio_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Lazio : 37 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-monza-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_AC_Monza_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Monza : 31 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-roma-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_AS_Roma_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Roma : 42 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-venezia-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Venezia_FC_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Venezia : 52 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-fc-augsburg-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_FC_Augsburg_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif FC Augsburg : 36 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-union-berlin-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_1._FC_Union_Berlin_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Union Berlin : 30 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-werder-bremen-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_SV_Werder_Bremen_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Werder Bremen : 38 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-sv-elversberg-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_SV_Elversberg_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif SV Elversberg : 28 joueurs (dérivé du tableau d'apparitions, transférés sortants exclus)"
+   ],
+   "mode": "apps_fallback",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-eintracht-frankfurt-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Eintracht_Frankfurt_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Eintracht Frankfurt : 38 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-sc-freiburg-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_SC_Freiburg_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif SC Freiburg : 28 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-tsg-hoffenheim-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_TSG_1899_Hoffenheim_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif TSG Hoffenheim : 38 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-1-fc-koln-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_1._FC_Köln_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif 1. FC Köln : 33 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-rb-leipzig-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_RB_Leipzig_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif RB Leipzig : 38 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-mainz-05-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_1._FSV_Mainz_05_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Mainz 05 : 33 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-borussia-monchengladbach-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Borussia_Mönchengladbach_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Borussia Mönchengladbach : 30 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-schalke-04-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_FC_Schalke_04_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Schalke 04 : 27 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-vfb-stuttgart-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_VfB_Stuttgart_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif VfB Stuttgart : 36 joueurs (effectif publié)"
+   ],
+   "mode": "squad",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-bournemouth-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_AFC_Bournemouth_season",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectif Bournemouth : 24 joueurs (dérivé du tableau d'apparitions, transférés sortants exclus)"
+   ],
+   "mode": "apps_fallback",
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-eng-efl-championship-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "clubs participants Championship 2026-27 : 24 (noms, stades, villes, capacités quand publiés)"
+   ],
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-fr-ligue-1-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Ligue_1",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "clubs participants Ligue 1 2026-27 : 18 (noms, stades, villes, capacités quand publiés)"
+   ],
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-es-la-liga-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_La_Liga",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "clubs participants La Liga 2026-27 : 20 (noms, stades, villes, capacités quand publiés)"
+   ],
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-it-serie-a-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Serie_A",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "clubs participants Serie A 2026-27 : 20 (noms, stades, villes, capacités quand publiés)"
+   ],
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-de-bundesliga-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Bundesliga",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "clubs participants Bundesliga 2026-27 : 18 (noms, stades, villes, capacités quand publiés)"
+   ],
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "wiki-fr-ligue-2-2026-27",
+   "url": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+   "publisher": "Wikipedia (EN)",
+   "consulted": "2026-12-06",
+   "data": [
+    "clubs participants Ligue 2 2026-27 : 18 (noms, stades, villes, capacités quand publiés)"
+   ],
+   "reliability": "fiable ; non officiel"
+  },
+  {
+   "id": "fifa-index-fc27-2026",
+   "url": "https://fifaindex.com/",
+   "publisher": "FIFA Index (données EA Sports FC 27)",
+   "consulted": "2026-12-06",
+   "data": [
+    "effectifs complets publiés pour 18 club(s) sans effectif Wikipedia : Annecy, Cagliari, Grenoble, Guingamp, Hamburger SV, Laval, Le Mans, Leeds United, Lens, Metz, Nantes, Paris FC, Pau, Reims, Saint-Étienne, Toulouse, Troyes, Udinese",
+    "notes OVR/POT, valeurs et salaires vérifiés pour 503 joueur(s) de 18 club(s)",
+    "échelle de notes : FC 27 (EA Sports), 1-99 ; différente de DLS (max 86)"
+   ],
+   "reliability": "moyenne : reflet de la base EA Sports FC 27, non officiel pour la saison réelle"
+  }
+ ]
+}

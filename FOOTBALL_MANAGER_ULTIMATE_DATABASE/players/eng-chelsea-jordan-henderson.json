@@ -1,0 +1,245 @@
+{
+ "id": "eng-chelsea-jordan-henderson",
+ "full_name": "Jordan Henderson",
+ "display_name": "Jordan Henderson",
+ "dob": {
+  "value": "1990-06-17",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q273715",
+  "checked": "2026-12-06"
+ },
+ "age": 36,
+ "nationality": {
+  "value": "Angleterre",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q273715",
+  "checked": "2026-12-06"
+ },
+ "secondary_nationalities": [],
+ "height_cm": {
+  "value": 183,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q273715",
+  "checked": "2026-12-06"
+ },
+ "birthplace": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "strong_foot": {
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "positions": {
+  "main": {
+   "value": "CM",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "secondary": {
+   "value": [],
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club": {
+  "current": "Chelsea",
+  "owner": null,
+  "id": "eng-chelsea"
+ },
+ "shirt_number": {
+  "value": 14,
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "joined_date": {
+  "value": "2026",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "previous_club": {
+  "value": "Brentford",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "status": "squad",
+ "squad_role": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "loan": null,
+ "attributes": {
+  "vitesse": {
+   "value": 63,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "acceleration": {
+   "value": 61,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "endurance": {
+   "value": 73,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "force": {
+   "value": 60,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "controle": {
+   "value": 77,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "dribble": {
+   "value": 72,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_courte": {
+   "value": 77,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_longue": {
+   "value": 72,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "vision": {
+   "value": 70,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "finition": {
+   "value": 49,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "puissance_tir": {
+   "value": 63,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "jeu_de_tete": {
+   "value": 54,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "tacle": {
+   "value": 57,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "interception": {
+   "value": 60,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "placement": {
+   "value": 61,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "reactivite": {
+   "value": 62,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "gardiennage": {
+   "value": 30,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
+ "evaluation": {
+  "overall": {
+   "value": 62,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "potential": {
+   "value": 62,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "market_value_eur": {
+   "value": 200000,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "wage_week_eur": {
+   "value": 10780,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "known_transfer_fee": {
+   "value": "Free",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club_career": null,
+ "source": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season",
+ "source_checked": "2026-12-06"
+}

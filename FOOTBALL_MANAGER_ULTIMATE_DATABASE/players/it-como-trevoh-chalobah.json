@@ -1,0 +1,248 @@
+{
+ "id": "it-como-trevoh-chalobah",
+ "full_name": "Trevoh Chalobah",
+ "display_name": "Trevoh Chalobah",
+ "dob": {
+  "value": "1999-07-05",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q36696865",
+  "checked": "2026-12-06"
+ },
+ "age": 27,
+ "nationality": {
+  "value": "Angleterre",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q36696865",
+  "checked": "2026-12-06"
+ },
+ "secondary_nationalities": [],
+ "height_cm": {
+  "value": 192,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q36696865",
+  "checked": "2026-12-06"
+ },
+ "birthplace": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "strong_foot": {
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "positions": {
+  "main": {
+   "value": "CB",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "secondary": {
+   "value": [
+    "RB",
+    "DM"
+   ],
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club": {
+  "current": "Como",
+  "owner": null,
+  "id": "it-como"
+ },
+ "shirt_number": {
+  "value": 99,
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "joined_date": {
+  "value": "2026",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "previous_club": {
+  "value": "Chelsea",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "status": "squad",
+ "squad_role": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "loan": null,
+ "attributes": {
+  "vitesse": {
+   "value": 59,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "acceleration": {
+   "value": 54,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "endurance": {
+   "value": 65,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "force": {
+   "value": 83,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "controle": {
+   "value": 65,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "dribble": {
+   "value": 52,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_courte": {
+   "value": 69,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_longue": {
+   "value": 62,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "vision": {
+   "value": 60,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "finition": {
+   "value": 39,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "puissance_tir": {
+   "value": 73,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "jeu_de_tete": {
+   "value": 73,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "tacle": {
+   "value": 81,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "interception": {
+   "value": 82,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "placement": {
+   "value": 79,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "reactivite": {
+   "value": 72,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "gardiennage": {
+   "value": 30,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
+ "evaluation": {
+  "overall": {
+   "value": 65,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "potential": {
+   "value": 67,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "market_value_eur": {
+   "value": 900000,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "wage_week_eur": {
+   "value": 15895,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "known_transfer_fee": {
+   "value": "€30.00m",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club_career": null,
+ "source": "https://en.wikipedia.org/wiki/2026–27_Como_1907_season",
+ "source_checked": "2026-12-06"
+}

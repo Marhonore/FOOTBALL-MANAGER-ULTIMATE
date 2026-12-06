@@ -1,0 +1,130 @@
+[
+ {
+  "club": "Arsenal",
+  "role": "manager",
+  "name": "Mikel Arteta",
+  "nationality": "Espagne",
+  "since": "2019-12-20",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+ },
+ {
+  "club": "Arsenal",
+  "role": "assistant_coach",
+  "name": "Albert Stuivenberg",
+  "nationality": "Pays-Bas",
+  "since": "2019-12-24",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+ },
+ {
+  "club": "Arsenal",
+  "role": "assistant_coach",
+  "name": "Miguel Molina",
+  "nationality": "Espagne",
+  "since": "2020-08-28",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+ },
+ {
+  "club": "Arsenal",
+  "role": "first_team_coach",
+  "name": "Gabriel Heinze",
+  "nationality": "Argentine",
+  "since": "2025-07-08",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+ },
+ {
+  "club": "Arsenal",
+  "role": "set_piece_coach",
+  "name": "Nicolas Jover",
+  "nationality": "France",
+  "since": "2021-07-05",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+ },
+ {
+  "club": "Arsenal",
+  "role": "goalkeeping_coach",
+  "name": "Iñaki Caña",
+  "nationality": "Espagne",
+  "since": "2019-12-24",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+ },
+ {
+  "club": "Liverpool",
+  "role": "head_coach",
+  "name": "Andoni Iraola",
+  "nationality": "Espagne",
+  "since": "2026-06-04",
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "club": "Liverpool",
+  "role": "assistant_coach",
+  "name": "Pablo de la Torre",
+  "nationality": null,
+  "since": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "club": "Liverpool",
+  "role": "first_team_coach",
+  "name": "Tommy Elphick",
+  "nationality": null,
+  "since": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "club": "Liverpool",
+  "role": "goalkeeping_coach",
+  "name": "Alejandro Rosalen",
+  "nationality": null,
+  "since": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "club": "Liverpool",
+  "role": "head_of_physical_performance",
+  "name": "Conall Murtagh",
+  "nationality": null,
+  "since": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season"
+ },
+ {
+  "club": "Hull City",
+  "role": "head_coach",
+  "name": "Sergej Jakirović",
+  "nationality": null,
+  "since": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ },
+ {
+  "club": "Hull City",
+  "role": "assistant_head_coach",
+  "name": "Dean Holden",
+  "nationality": null,
+  "since": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ },
+ {
+  "club": "Hull City",
+  "role": "assistant_head_coach",
+  "name": "Marko Salatović",
+  "nationality": null,
+  "since": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ },
+ {
+  "club": "Hull City",
+  "role": "fitness_coach",
+  "name": "Marin Ivančić",
+  "nationality": null,
+  "since": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ },
+ {
+  "club": "Hull City",
+  "role": "goalkeeping_coach",
+  "name": "Erbil Bozkurt",
+  "nationality": null,
+  "since": null,
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season"
+ }
+]

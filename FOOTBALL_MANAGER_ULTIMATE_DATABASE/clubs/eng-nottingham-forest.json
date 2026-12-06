@@ -1,0 +1,83 @@
+{
+ "id": "eng-nottingham-forest",
+ "name": "Nottingham Forest",
+ "short_name": "Forest",
+ "country": "england",
+ "city": {
+  "value": "West Bridgford",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "competition": "eng-premier-league",
+ "division": 1,
+ "stadium": {
+  "value": "City Ground",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "stadium_capacity": {
+  "value": 31212,
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "founded": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "coach": {
+  "value": "Oliver Glasner",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "president": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "budget": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "squad_value": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "colors": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "kit_supplier": {
+  "value": "Adidas",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "main_sponsor": {
+  "value": "Marex",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "website": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "season": "2026-27",
+ "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+ "source_checked": "2026-12-06"
+}

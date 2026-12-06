@@ -1,0 +1,245 @@
+{
+ "id": "de-schalke-04-edin-dzeko",
+ "full_name": "Edin Džeko",
+ "display_name": "Edin Džeko",
+ "dob": {
+  "value": "1986-03-17",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q153786",
+  "checked": "2026-12-06"
+ },
+ "age": 40,
+ "nationality": {
+  "value": "Bosnie-Herzégovine",
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q153786",
+  "checked": "2026-12-06"
+ },
+ "secondary_nationalities": [],
+ "height_cm": {
+  "value": 193,
+  "status": "VERIFIED",
+  "source": "https://www.wikidata.org/wiki/Q153786",
+  "checked": "2026-12-06"
+ },
+ "birthplace": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "strong_foot": {
+  "value": "droit",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels) ; aucune donnée source trouvée (Wikidata P423 vide pour ces joueurs).",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "positions": {
+  "main": {
+   "value": "ST",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "secondary": {
+   "value": [],
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club": {
+  "current": "Schalke 04",
+  "owner": null,
+  "id": "de-schalke-04"
+ },
+ "shirt_number": {
+  "value": 10,
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "joined_date": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "previous_club": {
+  "value": "Jun 2027",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "status": "squad",
+ "squad_role": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "loan": null,
+ "attributes": {
+  "vitesse": {
+   "value": 69,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "acceleration": {
+   "value": 68,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "endurance": {
+   "value": 61,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "force": {
+   "value": 66,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "controle": {
+   "value": 76,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "dribble": {
+   "value": 64,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_courte": {
+   "value": 66,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_longue": {
+   "value": 59,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "vision": {
+   "value": 64,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "finition": {
+   "value": 81,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "puissance_tir": {
+   "value": 78,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "jeu_de_tete": {
+   "value": 71,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "tacle": {
+   "value": 30,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "interception": {
+   "value": 37,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "placement": {
+   "value": 70,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "reactivite": {
+   "value": 63,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "gardiennage": {
+   "value": 30,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
+ "evaluation": {
+  "overall": {
+   "value": 62,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "potential": {
+   "value": 62,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "market_value_eur": {
+   "value": 200000,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "wage_week_eur": {
+   "value": 10780,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "known_transfer_fee": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club_career": null,
+ "source": "https://en.wikipedia.org/wiki/2026–27_FC_Schalke_04_season",
+ "source_checked": "2026-12-06"
+}

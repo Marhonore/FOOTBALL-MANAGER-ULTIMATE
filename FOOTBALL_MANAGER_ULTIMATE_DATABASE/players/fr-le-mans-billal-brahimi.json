@@ -1,0 +1,248 @@
+{
+ "id": "fr-le-mans-billal-brahimi",
+ "full_name": "Billal Brahimi",
+ "display_name": "Billal Brahimi",
+ "dob": {
+  "value": "2000-03-14",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "age": 26,
+ "nationality": {
+  "value": "Algérie",
+  "status": "VERIFIED",
+  "note": "FIFA Index (FC 27).",
+  "source": "https://fifaindex.com/teams/1739-le-mans-fc/",
+  "checked": "2026-12-06"
+ },
+ "secondary_nationalities": [],
+ "height_cm": {
+  "value": 183,
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "birthplace": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "strong_foot": {
+  "value": "gauche",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels).",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "positions": {
+  "main": {
+   "value": "RW",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "secondary": {
+   "value": [],
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club": {
+  "current": "Le Mans",
+  "owner": null,
+  "id": "fr-le-mans"
+ },
+ "shirt_number": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "joined_date": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06",
+  "note": "Non publié par la source (FC 27/FIFA Index) ; non inventé."
+ },
+ "previous_club": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06",
+  "note": "Non publié par la source (FC 27/FIFA Index) ; non inventé."
+ },
+ "status": "squad",
+ "squad_role": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "loan": null,
+ "attributes": {
+  "vitesse": {
+   "value": 89,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "acceleration": {
+   "value": 88,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "endurance": {
+   "value": 83,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "force": {
+   "value": 64,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "controle": {
+   "value": 89,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "dribble": {
+   "value": 92,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_courte": {
+   "value": 85,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_longue": {
+   "value": 76,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "vision": {
+   "value": 76,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "finition": {
+   "value": 69,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "puissance_tir": {
+   "value": 74,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "jeu_de_tete": {
+   "value": 57,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "tacle": {
+   "value": 46,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "interception": {
+   "value": 53,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "placement": {
+   "value": 70,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "reactivite": {
+   "value": 79,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "gardiennage": {
+   "value": 36,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE, recalées sur la note FC 27 (EA Sports) vérifiée via FIFA Index ; confiance faible.",
+ "evaluation": {
+  "overall": {
+   "value": 72,
+   "status": "VERIFIED",
+   "note": "Note globale FC 27 (EA Sports) via FIFA Index (échelle 1-99).",
+   "source": "https://fifaindex.com/teams/1739-le-mans-fc/",
+   "checked": "2026-12-06"
+  },
+  "potential": {
+   "value": 73,
+   "status": "VERIFIED",
+   "note": "Potentiel FC 27 (EA Sports) via FIFA Index (échelle 1-99).",
+   "source": "https://fifaindex.com/teams/1739-le-mans-fc/",
+   "checked": "2026-12-06"
+  },
+  "market_value_eur": {
+   "value": 2800000,
+   "status": "VERIFIED",
+   "note": "Valeur marchande FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/1739-le-mans-fc/",
+   "checked": "2026-12-06"
+  },
+  "wage_week_eur": {
+   "value": 12000,
+   "status": "VERIFIED",
+   "note": "Salaire FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/1739-le-mans-fc/",
+   "checked": "2026-12-06"
+  },
+  "known_transfer_fee": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club_career": null,
+ "source": "https://fifaindex.com/teams/1739-le-mans-fc/",
+ "source_checked": "2026-12-06"
+}

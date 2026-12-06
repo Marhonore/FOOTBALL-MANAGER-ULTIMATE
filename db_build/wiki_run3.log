@@ -1,0 +1,123 @@
+OK  Aston Villa            51 joueurs
+ECHEC Bournemouth
+OK  Brentford              37 joueurs
+OK  Brighton & Hove Albion 28 joueurs
+OK  Chelsea                56 joueurs
+OK  Coventry City          43 joueurs
+OK  Crystal Palace         28 joueurs
+OK  Everton                21 joueurs
+OK  Fulham                 27 joueurs
+OK  Ipswich Town           35 joueurs
+ECHEC Leeds United
+OK  Manchester City        26 joueurs
+ECHEC Manchester United
+OK  Newcastle United       41 joueurs
+OK  Nottingham Forest      32 joueurs
+OK  Sunderland             29 joueurs
+OK  Tottenham Hotspur      37 joueurs
+OK  Real Madrid            26 joueurs
+OK  Barcelona              38 joueurs
+OK  Atlético Madrid        25 joueurs
+OK  Bayern Munich          38 joueurs
+OK  Bayer Leverkusen       38 joueurs
+OK  Borussia Dortmund      33 joueurs
+OK  Paris Saint-Germain    25 joueurs
+OK  Marseille              22 joueurs
+OK  Monaco                 30 joueurs
+OK  Inter Milan            24 joueurs
+OK  Juventus               35 joueurs
+OK  AC Milan               27 joueurs
+OK  Napoli                 42 joueurs
+OK  ligue Championship       24 clubs
+OK  ligue Ligue 1            18 clubs
+OK  ligue La Liga            20 clubs
+OK  ligue Serie A            20 clubs
+OK  ligue Bundesliga         18 clubs
+OK  ligue Ligue 2            18 clubs
+ECHEC ligue Championnat National HTTP Error 404: Not Found
+PASS 2 : 84 effectifs a collecter
+ECHEC Angers
+OK  Auxerre                        34 joueurs (squad)
+OK  Brest                          34 joueurs (squad)
+OK  Le Havre                       27 joueurs (squad)
+ECHEC Le Mans
+OK  Lens                           34 joueurs (squad)
+OK  Lille                          34 joueurs (squad)
+ECHEC Lorient
+OK  Lyon                           43 joueurs (squad)
+OK  Nice                           34 joueurs (squad)
+ECHEC Paris FC
+OK  Rennes                         34 joueurs (squad)
+OK  Strasbourg                     34 joueurs (squad)
+OK  Toulouse                       34 joueurs (squad)
+ECHEC Troyes
+OK  Alavés                         27 joueurs (squad)
+OK  Athletic Bilbao                33 joueurs (squad)
+OK  Celta Vigo                     35 joueurs (squad)
+OK  Deportivo A Coruña             30 joueurs (squad)
+OK  Elche                          28 joueurs (squad)
+OK  Espanyol                       29 joueurs (squad)
+OK  Getafe                         36 joueurs (squad)
+ECHEC Levante
+OK  Málaga                         29 joueurs (squad)
+OK  Osasuna                        27 joueurs (squad)
+OK  Racing Santander               27 joueurs (squad)
+OK  Rayo Vallecano                 28 joueurs (squad)
+OK  Real Betis                     25 joueurs (squad)
+OK  Real Sociedad                  34 joueurs (squad)
+OK  Sevilla                        32 joueurs (squad)
+OK  Valencia                       25 joueurs (squad)
+OK  Villarreal                     33 joueurs (squad)
+OK  Atalanta                       26 joueurs (squad)
+OK  Bologna                        28 joueurs (squad)
+ECHEC Cagliari
+OK  Como                           27 joueurs (squad)
+OK  Fiorentina                     24 joueurs (squad)
+ECHEC Frosinone
+OK  Genoa                          49 joueurs (squad)
+OK  Lazio                          37 joueurs (squad)
+ECHEC Lecce
+OK  Monza                          31 joueurs (squad)
+ECHEC Parma
+OK  Roma                           42 joueurs (squad)
+ECHEC Sassuolo
+ECHEC Torino
+ECHEC Udinese
+OK  Venezia                        52 joueurs (squad)
+OK  FC Augsburg                    36 joueurs (squad)
+OK  Union Berlin                   30 joueurs (squad)
+OK  Werder Bremen                  38 joueurs (squad)
+OK  SV Elversberg                  28 joueurs (apps_fallback)
+OK  Eintracht Frankfurt            38 joueurs (squad)
+OK  SC Freiburg                    28 joueurs (squad)
+ECHEC Hamburger SV
+OK  TSG Hoffenheim                 38 joueurs (squad)
+OK  1. FC Köln                     33 joueurs (squad)
+OK  RB Leipzig                     38 joueurs (squad)
+OK  Mainz 05                       33 joueurs (squad)
+OK  Borussia Mönchengladbach       30 joueurs (squad)
+ECHEC SC Paderborn
+OK  Schalke 04                     27 joueurs (squad)
+OK  VfB Stuttgart                  36 joueurs (squad)
+ECHEC Annecy
+ECHEC Boulogne
+ECHEC Clermont
+ECHEC Dijon
+ECHEC Dunkerque
+ECHEC Grenoble
+ECHEC Guingamp
+ECHEC Laval
+ECHEC Metz
+ECHEC Montpellier
+ECHEC Nancy
+ECHEC Nantes
+ECHEC Pau
+ECHEC Red Star
+ECHEC Reims
+ECHEC Rodez
+ECHEC Saint-Étienne
+ECHEC Sochaux
+OK  Bournemouth                    24 joueurs (apps_fallback)
+ECHEC Leeds United
+ECHEC Manchester United
+Total: 76 clubs avec effectif (515 joueurs PL), 6 ligues, 38 echecs

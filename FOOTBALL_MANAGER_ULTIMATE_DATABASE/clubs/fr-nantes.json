@@ -1,0 +1,84 @@
+{
+ "id": "fr-nantes",
+ "name": "Nantes",
+ "short_name": "Nantes",
+ "country": "france",
+ "city": {
+  "value": "Nantes",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "competition": "fr-ligue-2",
+ "division": 2,
+ "stadium": {
+  "value": "Stade de la Beaujoire",
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "stadium_capacity": {
+  "value": 35322,
+  "status": "VERIFIED",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "founded": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "coach": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "president": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "budget": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "squad_value": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "colors": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "kit_supplier": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "main_sponsor": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "website": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "season": "2026-27",
+ "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+ "source_checked": "2026-12-06",
+ "squad_status": "Effectif publié (FC 27 via FIFA Index, 32 joueurs : les 23-32 meilleurs de l'effectif ; liste non exhaustive)"
+}

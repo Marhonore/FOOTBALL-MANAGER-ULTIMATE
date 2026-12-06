@@ -3,3 +3,6 @@
 export/*.exe
 export/*.apk
 saves/
+db_build/cache/
+db_build/cache_players/
+__pycache__/

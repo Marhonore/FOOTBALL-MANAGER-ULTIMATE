@@ -1,0 +1,19 @@
+{
+ "id": "germany",
+ "name": "Allemagne",
+ "code": "GER",
+ "coverage": {
+  "divisions_planned": 3,
+  "divisions_covered": 1,
+  "covered": [
+   "Bundesliga 2026-27 (niveau 1 : 18 clubs vérifiés, effectifs pour 0 clubs)"
+  ],
+  "not_covered": [
+   "D2 de Allemagne",
+   "D3 de Allemagne",
+   "effectifs des clubs restants"
+  ]
+ },
+ "source": "https://en.wikipedia.org/wiki/2026–27_Bundesliga",
+ "checked": "2026-12-06"
+}

@@ -1,0 +1,5932 @@
+{
+ "11": {
+  "slug": "11-man-utd",
+  "name": "Man Utd",
+  "aliases": [
+   "Manchester United"
+  ],
+  "league": "13"
+ },
+ "9": {
+  "slug": "9-liverpool",
+  "name": "Liverpool",
+  "aliases": [
+   "Liverpool FC"
+  ],
+  "league": "13"
+ },
+ "5": {
+  "slug": "5-chelsea",
+  "name": "Chelsea",
+  "aliases": [],
+  "league": "13"
+ },
+ "241": {
+  "slug": "241-fc-barcelona",
+  "name": "FC Barcelona",
+  "aliases": [],
+  "league": "53"
+ },
+ "1": {
+  "slug": "1-arsenal",
+  "name": "Arsenal",
+  "aliases": [],
+  "league": "13"
+ },
+ "18": {
+  "slug": "18-spurs",
+  "name": "Spurs",
+  "aliases": [
+   "Tottenham Hotspur"
+  ],
+  "league": "13"
+ },
+ "243": {
+  "slug": "243-real-madrid",
+  "name": "Real Madrid",
+  "aliases": [],
+  "league": "53"
+ },
+ "10": {
+  "slug": "10-manchester-city",
+  "name": "Manchester City",
+  "aliases": [],
+  "league": "13"
+ },
+ "73": {
+  "slug": "73-psg",
+  "name": "PSG",
+  "aliases": [
+   "Paris Saint-Germain"
+  ],
+  "league": "16"
+ },
+ "13": {
+  "slug": "13-newcastle-utd",
+  "name": "Newcastle Utd",
+  "aliases": [
+   "Newcastle United"
+  ],
+  "league": "13"
+ },
+ "21": {
+  "slug": "21-fc-bayern-munchen",
+  "name": "FC Bayern München",
+  "aliases": [],
+  "league": "19"
+ },
+ "7": {
+  "slug": "7-everton",
+  "name": "Everton",
+  "aliases": [],
+  "league": "13"
+ },
+ "131681": {
+  "slug": "131681-milano-fc",
+  "name": "Milano FC",
+  "aliases": [
+   "AC Milan"
+  ],
+  "league": "31"
+ },
+ "2": {
+  "slug": "2-aston-villa",
+  "name": "Aston Villa",
+  "aliases": [],
+  "league": "13"
+ },
+ "245": {
+  "slug": "245-ajax",
+  "name": "Ajax",
+  "aliases": [
+   "AFC Ajax"
+  ],
+  "league": "10"
+ },
+ "8": {
+  "slug": "8-leeds-united",
+  "name": "Leeds United",
+  "aliases": [],
+  "league": "13"
+ },
+ "19": {
+  "slug": "19-west-ham",
+  "name": "West Ham",
+  "aliases": [
+   "West Ham United"
+  ],
+  "league": "14"
+ },
+ "45": {
+  "slug": "45-juventus-fc",
+  "name": "Juventus FC",
+  "aliases": [],
+  "league": "31"
+ },
+ "22": {
+  "slug": "22-borussia-dortmund",
+  "name": "Borussia Dortmund",
+  "aliases": [],
+  "league": "19"
+ },
+ "78": {
+  "slug": "78-celtic",
+  "name": "Celtic",
+  "aliases": [],
+  "league": "50"
+ },
+ "95": {
+  "slug": "95-leicester-city",
+  "name": "Leicester City",
+  "aliases": [],
+  "league": "60"
+ },
+ "131682": {
+  "slug": "131682-lombardia-fc",
+  "name": "Lombardia FC",
+  "aliases": [
+   "Inter",
+   "Inter Milan",
+   "Internazionale"
+  ],
+  "league": "31"
+ },
+ "110": {
+  "slug": "110-wolves",
+  "name": "Wolves",
+  "aliases": [
+   "Wolverhampton"
+  ],
+  "league": "14"
+ },
+ "1799": {
+  "slug": "1799-crystal-palace",
+  "name": "Crystal Palace",
+  "aliases": [],
+  "league": "13"
+ },
+ "14": {
+  "slug": "14-nottm-forest",
+  "name": "Nott'm Forest",
+  "aliases": [
+   "Nottingham Forest"
+  ],
+  "league": "13"
+ },
+ "48": {
+  "slug": "48-ssc-napoli",
+  "name": "SSC Napoli",
+  "aliases": [],
+  "league": "31"
+ },
+ "52": {
+  "slug": "52-as-roma",
+  "name": "AS Roma",
+  "aliases": [],
+  "league": "31"
+ },
+ "240": {
+  "slug": "240-atletico-de-madrid",
+  "name": "Atlético de Madrid",
+  "aliases": [
+   "Atlético Madrid"
+  ],
+  "league": "53"
+ },
+ "1808": {
+  "slug": "1808-brighton",
+  "name": "Brighton",
+  "aliases": [
+   "Brighton & Hove Albion"
+  ],
+  "league": "13"
+ },
+ "237": {
+  "slug": "237-sporting-cp",
+  "name": "Sporting CP",
+  "aliases": [],
+  "league": "308"
+ },
+ "247": {
+  "slug": "247-psv",
+  "name": "PSV",
+  "aliases": [
+   "PSV Eindhoven"
+  ],
+  "league": "10"
+ },
+ "234": {
+  "slug": "234-sl-benfica",
+  "name": "SL Benfica",
+  "aliases": [],
+  "league": "308"
+ },
+ "106": {
+  "slug": "106-sunderland",
+  "name": "Sunderland",
+  "aliases": [],
+  "league": "13"
+ },
+ "246": {
+  "slug": "246-feyenoord",
+  "name": "Feyenoord",
+  "aliases": [],
+  "league": "10"
+ },
+ "17": {
+  "slug": "17-southampton",
+  "name": "Southampton",
+  "aliases": [],
+  "league": "14"
+ },
+ "86": {
+  "slug": "86-rangers",
+  "name": "Rangers",
+  "aliases": [],
+  "league": "50"
+ },
+ "236": {
+  "slug": "236-fc-porto",
+  "name": "FC Porto",
+  "aliases": [],
+  "league": "308"
+ },
+ "1043": {
+  "slug": "1043-flamengo",
+  "name": "Flamengo",
+  "aliases": [],
+  "league": "1003"
+ },
+ "12": {
+  "slug": "12-middlesbrough",
+  "name": "Middlesbrough",
+  "aliases": [],
+  "league": "14"
+ },
+ "325": {
+  "slug": "325-galatasaray",
+  "name": "Galatasaray",
+  "aliases": [],
+  "league": "68"
+ },
+ "109": {
+  "slug": "109-west-brom",
+  "name": "West Brom",
+  "aliases": [
+   "West Bromwich Albion"
+  ],
+  "league": "14"
+ },
+ "144": {
+  "slug": "144-fulham",
+  "name": "Fulham",
+  "aliases": [],
+  "league": "13"
+ },
+ "32": {
+  "slug": "32-leverkusen",
+  "name": "Leverkusen",
+  "aliases": [
+   "Bayer 04 Leverkusen"
+  ],
+  "league": "19"
+ },
+ "1792": {
+  "slug": "1792-norwich",
+  "name": "Norwich",
+  "aliases": [
+   "Norwich City"
+  ],
+  "league": "14"
+ },
+ "1800": {
+  "slug": "1800-coventry-city",
+  "name": "Coventry City",
+  "aliases": [],
+  "league": "13"
+ },
+ "1952": {
+  "slug": "1952-hull-city",
+  "name": "Hull City",
+  "aliases": [],
+  "league": "13"
+ },
+ "34": {
+  "slug": "34-fc-schalke-04",
+  "name": "FC Schalke 04",
+  "aliases": [],
+  "league": "19"
+ },
+ "1943": {
+  "slug": "1943-afc-bournemouth",
+  "name": "AFC Bournemouth",
+  "aliases": [],
+  "league": "13"
+ },
+ "91": {
+  "slug": "91-derby-county",
+  "name": "Derby County",
+  "aliases": [],
+  "league": "14"
+ },
+ "219": {
+  "slug": "219-om",
+  "name": "OM",
+  "aliases": [
+   "Olympique de Marseille"
+  ],
+  "league": "16"
+ },
+ "66": {
+  "slug": "66-ol",
+  "name": "OL",
+  "aliases": [
+   "Olympique Lyonnais"
+  ],
+  "league": "16"
+ },
+ "31": {
+  "slug": "31-1-fc-koln",
+  "name": "1. FC Köln",
+  "aliases": [],
+  "league": "19"
+ },
+ "110588": {
+  "slug": "110588-1-fc-magdeburg",
+  "name": "1. FC Magdeburg",
+  "aliases": [],
+  "league": "20"
+ },
+ "171": {
+  "slug": "171-1-fc-nurnberg",
+  "name": "1. FC Nürnberg",
+  "aliases": [],
+  "league": "20"
+ },
+ "169": {
+  "slug": "169-1-fsv-mainz-05",
+  "name": "1. FSV Mainz 05",
+  "aliases": [],
+  "league": "19"
+ },
+ "33": {
+  "slug": "33-1860-munchen",
+  "name": "1860 München",
+  "aliases": [],
+  "league": "2076"
+ },
+ "1755": {
+  "slug": "1755-aalesunds-fk",
+  "name": "Aalesunds FK",
+  "aliases": [],
+  "league": "41"
+ },
+ "77": {
+  "slug": "77-aberdeen",
+  "name": "Aberdeen",
+  "aliases": [],
+  "league": "50"
+ },
+ "113058": {
+  "slug": "113058-abha",
+  "name": "Abha",
+  "aliases": [],
+  "league": "350"
+ },
+ "1446": {
+  "slug": "1446-ac-horsens",
+  "name": "AC Horsens",
+  "aliases": [],
+  "league": "1"
+ },
+ "111811": {
+  "slug": "111811-ac-monza",
+  "name": "AC Monza",
+  "aliases": [],
+  "league": "31"
+ },
+ "112587": {
+  "slug": "112587-academico",
+  "name": "Académico",
+  "aliases": [
+   "Académico Viseu FC"
+  ],
+  "league": "308"
+ },
+ "110313": {
+  "slug": "110313-accrington",
+  "name": "Accrington",
+  "aliases": [],
+  "league": "61"
+ },
+ "110374": {
+  "slug": "110374-acf-fiorentina",
+  "name": "ACF Fiorentina",
+  "aliases": [],
+  "league": "31"
+ },
+ "1894": {
+  "slug": "1894-ad-ceuta-fc",
+  "name": "AD Ceuta FC",
+  "aliases": [],
+  "league": "54"
+ },
+ "111393": {
+  "slug": "111393-adelaide-united",
+  "name": "Adelaide United",
+  "aliases": [],
+  "league": "351"
+ },
+ "650": {
+  "slug": "650-ado-den-haag",
+  "name": "ADO Den Haag",
+  "aliases": [],
+  "league": "10"
+ },
+ "278": {
+  "slug": "278-aek-athens",
+  "name": "AEK Athens",
+  "aliases": [],
+  "league": "63"
+ },
+ "112259": {
+  "slug": "112259-afc-wimbledon",
+  "name": "AFC Wimbledon",
+  "aliases": [],
+  "league": "60"
+ },
+ "271": {
+  "slug": "271-agf",
+  "name": "AGF",
+  "aliases": [],
+  "league": "1"
+ },
+ "433": {
+  "slug": "433-aik",
+  "name": "AIK",
+  "aliases": [],
+  "league": "56"
+ },
+ "57": {
+  "slug": "57-aj-auxerre",
+  "name": "AJ Auxerre",
+  "aliases": [],
+  "league": "16"
+ },
+ "112387": {
+  "slug": "112387-al-ahli",
+  "name": "Al Ahli",
+  "aliases": [],
+  "league": "350"
+ },
+ "111701": {
+  "slug": "111701-al-ain-fc",
+  "name": "Al Ain FC",
+  "aliases": [],
+  "league": "2172"
+ },
+ "112096": {
+  "slug": "112096-al-ettifaq",
+  "name": "Al Ettifaq",
+  "aliases": [],
+  "league": "350"
+ },
+ "112389": {
+  "slug": "112389-al-faisaly",
+  "name": "Al Faisaly",
+  "aliases": [],
+  "league": "350"
+ },
+ "112390": {
+  "slug": "112390-al-fateh",
+  "name": "Al Fateh",
+  "aliases": [],
+  "league": "350"
+ },
+ "113057": {
+  "slug": "113057-al-fayha",
+  "name": "Al Fayha",
+  "aliases": [],
+  "league": "350"
+ },
+ "113222": {
+  "slug": "113222-al-hazem",
+  "name": "Al Hazem",
+  "aliases": [],
+  "league": "350"
+ },
+ "605": {
+  "slug": "605-al-hilal",
+  "name": "Al Hilal",
+  "aliases": [],
+  "league": "350"
+ },
+ "607": {
+  "slug": "607-al-ittihad",
+  "name": "Al Ittihad",
+  "aliases": [],
+  "league": "350"
+ },
+ "112883": {
+  "slug": "112883-al-khaleej",
+  "name": "Al Khaleej",
+  "aliases": [],
+  "league": "350"
+ },
+ "131735": {
+  "slug": "131735-al-kholood",
+  "name": "Al Kholood",
+  "aliases": [],
+  "league": "350"
+ },
+ "112139": {
+  "slug": "112139-al-nassr",
+  "name": "Al Nassr",
+  "aliases": [],
+  "league": "350"
+ },
+ "113060": {
+  "slug": "113060-al-okhdood",
+  "name": "Al Okhdood",
+  "aliases": [],
+  "league": "350"
+ },
+ "112391": {
+  "slug": "112391-al-qadsiah",
+  "name": "Al Qadsiah",
+  "aliases": [],
+  "league": "350"
+ },
+ "113037": {
+  "slug": "113037-al-riyadh",
+  "name": "Al Riyadh",
+  "aliases": [],
+  "league": "350"
+ },
+ "111674": {
+  "slug": "111674-al-shabab",
+  "name": "Al Shabab",
+  "aliases": [],
+  "league": "350"
+ },
+ "112393": {
+  "slug": "112393-al-taawoun",
+  "name": "Al Taawoun",
+  "aliases": [],
+  "league": "350"
+ },
+ "113142": {
+  "slug": "113142-alanyaspor",
+  "name": "Alanyaspor",
+  "aliases": [],
+  "league": "68"
+ },
+ "1854": {
+  "slug": "1854-albacete-bp",
+  "name": "Albacete BP",
+  "aliases": [],
+  "league": "54"
+ },
+ "111707": {
+  "slug": "111707-aldosivi",
+  "name": "Aldosivi",
+  "aliases": [],
+  "league": "353"
+ },
+ "1826": {
+  "slug": "1826-aleman-aachen",
+  "name": "Aleman. Aachen",
+  "aliases": [],
+  "league": "2076"
+ },
+ "131123": {
+  "slug": "131123-alhama-cf",
+  "name": "Alhama CF",
+  "aliases": [],
+  "league": "2222"
+ },
+ "111012": {
+  "slug": "111012-alianza-atletico",
+  "name": "Alianza Atlético",
+  "aliases": [],
+  "league": "1014"
+ },
+ "111010": {
+  "slug": "111010-alianza-lima",
+  "name": "Alianza Lima",
+  "aliases": [],
+  "league": "1003"
+ },
+ "114577": {
+  "slug": "114577-always-ready",
+  "name": "Always Ready",
+  "aliases": [],
+  "league": "1003"
+ },
+ "132392": {
+  "slug": "132392-amed",
+  "name": "Amed",
+  "aliases": [
+   "Amedspor"
+  ],
+  "league": "68"
+ },
+ "101099": {
+  "slug": "101099-america-de-cali",
+  "name": "América de Cali",
+  "aliases": [],
+  "league": "1014"
+ },
+ "1816": {
+  "slug": "1816-amiens-sc",
+  "name": "Amiens SC",
+  "aliases": [],
+  "league": "17"
+ },
+ "116311": {
+  "slug": "116311-angel-city-fc",
+  "name": "Angel City FC",
+  "aliases": [],
+  "league": "2221"
+ },
+ "1530": {
+  "slug": "1530-angers-sco",
+  "name": "Angers SCO",
+  "aliases": [],
+  "league": "16"
+ },
+ "741": {
+  "slug": "741-antalyaspor",
+  "name": "Antalyaspor",
+  "aliases": [],
+  "league": "68"
+ },
+ "100135": {
+  "slug": "100135-apoel-fc",
+  "name": "APOEL FC",
+  "aliases": [],
+  "league": "2210"
+ },
+ "113996": {
+  "slug": "113996-argentina",
+  "name": "Argentina",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1369": {
+  "slug": "1369-argentina",
+  "name": "Argentina",
+  "aliases": [],
+  "league": "78"
+ },
+ "111019": {
+  "slug": "111019-argentinos-jrs",
+  "name": "Argentinos Jrs.",
+  "aliases": [
+   "Argentinos Juniors"
+  ],
+  "league": "353"
+ },
+ "111082": {
+  "slug": "111082-arka-gdynia",
+  "name": "Arka Gdynia",
+  "aliases": [],
+  "league": "66"
+ },
+ "159": {
+  "slug": "159-arminia-bielefeld",
+  "name": "Arminia Bielefeld",
+  "aliases": [],
+  "league": "20"
+ },
+ "112513": {
+  "slug": "112513-arouca",
+  "name": "Arouca",
+  "aliases": [
+   "FC Arouca"
+  ],
+  "league": "308"
+ },
+ "69": {
+  "slug": "69-as-monaco",
+  "name": "AS Monaco",
+  "aliases": [],
+  "league": "16"
+ },
+ "1823": {
+  "slug": "1823-as-nancy-lorraine",
+  "name": "AS Nancy Lorraine",
+  "aliases": [],
+  "league": "17"
+ },
+ "1819": {
+  "slug": "1819-as-saint-etienne",
+  "name": "AS Saint-Étienne",
+  "aliases": [],
+  "league": "17"
+ },
+ "1847": {
+  "slug": "1847-ascoli",
+  "name": "Ascoli",
+  "aliases": [],
+  "league": "32"
+ },
+ "448": {
+  "slug": "448-athletic-club",
+  "name": "Athletic Club",
+  "aliases": [],
+  "league": "53"
+ },
+ "101100": {
+  "slug": "101100-atl-nacional",
+  "name": "Atl. Nacional",
+  "aliases": [],
+  "league": "2209"
+ },
+ "112885": {
+  "slug": "112885-atlanta-united",
+  "name": "Atlanta United",
+  "aliases": [],
+  "league": "39"
+ },
+ "101116": {
+  "slug": "101116-atlante-fc",
+  "name": "Atlante FC",
+  "aliases": [],
+  "league": "341"
+ },
+ "101114": {
+  "slug": "101114-atlas-fc",
+  "name": "Atlas FC",
+  "aliases": [],
+  "league": "341"
+ },
+ "112678": {
+  "slug": "112678-atletico-de-sl",
+  "name": "Atlético de SL",
+  "aliases": [
+   "Atlético San Luis"
+  ],
+  "league": "341"
+ },
+ "114598": {
+  "slug": "114598-atletico-grau",
+  "name": "Atlético Grau",
+  "aliases": [],
+  "league": "1014"
+ },
+ "1035": {
+  "slug": "1035-atletico-mineiro",
+  "name": "Atlético Mineiro",
+  "aliases": [],
+  "league": "1014"
+ },
+ "111708": {
+  "slug": "111708-atletico-tucuman",
+  "name": "Atlético Tucumán",
+  "aliases": [],
+  "league": "353"
+ },
+ "131739": {
+  "slug": "131739-auckland-fc",
+  "name": "Auckland FC",
+  "aliases": [],
+  "league": "351"
+ },
+ "101097": {
+  "slug": "101097-audax-italiano",
+  "name": "Audax Italiano",
+  "aliases": [],
+  "league": "1014"
+ },
+ "114161": {
+  "slug": "114161-austin-fc",
+  "name": "Austin FC",
+  "aliases": [],
+  "league": "39"
+ },
+ "1415": {
+  "slug": "1415-australia",
+  "name": "Australia",
+  "aliases": [],
+  "league": "78"
+ },
+ "1322": {
+  "slug": "1322-austria",
+  "name": "Austria",
+  "aliases": [],
+  "league": "78"
+ },
+ "2038": {
+  "slug": "2038-avellino",
+  "name": "Avellino",
+  "aliases": [],
+  "league": "32"
+ },
+ "131463": {
+  "slug": "131463-avs-futebol-sad",
+  "name": "AVS Futebol SAD",
+  "aliases": [],
+  "league": "308"
+ },
+ "1906": {
+  "slug": "1906-az",
+  "name": "AZ",
+  "aliases": [
+   "AZ Alkmaar"
+  ],
+  "league": "10"
+ },
+ "131125": {
+  "slug": "131125-badalona-women",
+  "name": "Badalona Women",
+  "aliases": [
+   "FC Badalona Women"
+  ],
+  "league": "2222"
+ },
+ "1598": {
+  "slug": "1598-bahia",
+  "name": "Bahia",
+  "aliases": [],
+  "league": "2267"
+ },
+ "110404": {
+  "slug": "110404-banfield",
+  "name": "Banfield",
+  "aliases": [],
+  "league": "353"
+ },
+ "110981": {
+  "slug": "110981-barcelona-sc",
+  "name": "Barcelona SC",
+  "aliases": [],
+  "league": "1003"
+ },
+ "1848": {
+  "slug": "1848-bari",
+  "name": "Bari",
+  "aliases": [],
+  "league": "32"
+ },
+ "135": {
+  "slug": "135-barnet",
+  "name": "Barnet",
+  "aliases": [],
+  "league": "61"
+ },
+ "1932": {
+  "slug": "1932-barnsley",
+  "name": "Barnsley",
+  "aliases": [],
+  "league": "60"
+ },
+ "113044": {
+  "slug": "113044-barracas-central",
+  "name": "Barracas Central",
+  "aliases": [],
+  "league": "353"
+ },
+ "381": {
+  "slug": "381-barrow",
+  "name": "Barrow",
+  "aliases": [],
+  "league": "61"
+ },
+ "101014": {
+  "slug": "101014-basaksehir",
+  "name": "Başakşehir",
+  "aliases": [
+   "Başakşehir FK"
+  ],
+  "league": "68"
+ },
+ "131477": {
+  "slug": "131477-bay-fc",
+  "name": "Bay FC",
+  "aliases": [],
+  "league": "2221"
+ },
+ "111768": {
+  "slug": "111768-beijing-fc",
+  "name": "Beijing FC",
+  "aliases": [],
+  "league": "2012"
+ },
+ "1325": {
+  "slug": "1325-belgium",
+  "name": "Belgium",
+  "aliases": [],
+  "league": "78"
+ },
+ "111022": {
+  "slug": "111022-belgrano",
+  "name": "Belgrano",
+  "aliases": [
+   "Club Atlético Belgrano"
+  ],
+  "league": "353"
+ },
+ "112026": {
+  "slug": "112026-benevento",
+  "name": "Benevento",
+  "aliases": [],
+  "league": "32"
+ },
+ "113302": {
+  "slug": "113302-bengaluru-fc",
+  "name": "Bengaluru FC",
+  "aliases": [],
+  "league": "2149"
+ },
+ "115845": {
+  "slug": "115845-bergamo-calcio",
+  "name": "Bergamo Calcio",
+  "aliases": [
+   "Atalanta"
+  ],
+  "league": "31"
+ },
+ "327": {
+  "slug": "327-besiktas",
+  "name": "Beşiktaş",
+  "aliases": [
+   "Beşiktaş JK"
+  ],
+  "league": "68"
+ },
+ "88": {
+  "slug": "88-birmingham-city",
+  "name": "Birmingham City",
+  "aliases": [],
+  "league": "14"
+ },
+ "711": {
+  "slug": "711-bk-hacken",
+  "name": "BK Häcken",
+  "aliases": [],
+  "league": "56"
+ },
+ "3": {
+  "slug": "3-blackburn-rovers",
+  "name": "Blackburn Rovers",
+  "aliases": [],
+  "league": "14"
+ },
+ "1926": {
+  "slug": "1926-blackpool",
+  "name": "Blackpool",
+  "aliases": [],
+  "league": "60"
+ },
+ "110720": {
+  "slug": "110720-blau-weiss-linz",
+  "name": "Blau-Weiss Linz",
+  "aliases": [],
+  "league": "80"
+ },
+ "110967": {
+  "slug": "110967-blooming",
+  "name": "Blooming",
+  "aliases": [],
+  "league": "1014"
+ },
+ "1877": {
+  "slug": "1877-boca-juniors",
+  "name": "Boca Juniors",
+  "aliases": [],
+  "league": "353"
+ },
+ "305": {
+  "slug": "305-bohemians",
+  "name": "Bohemians",
+  "aliases": [],
+  "league": "65"
+ },
+ "110968": {
+  "slug": "110968-bolivar",
+  "name": "Bolívar",
+  "aliases": [],
+  "league": "1003"
+ },
+ "189": {
+  "slug": "189-bologna-fc",
+  "name": "Bologna FC",
+  "aliases": [],
+  "league": "31"
+ },
+ "4": {
+  "slug": "4-bolton",
+  "name": "Bolton",
+  "aliases": [
+   "Bolton Wanderers"
+  ],
+  "league": "14"
+ },
+ "132697": {
+  "slug": "132697-boston-legacy",
+  "name": "Boston Legacy",
+  "aliases": [
+   "Boston Legacy FC"
+  ],
+  "league": "2221"
+ },
+ "112868": {
+  "slug": "112868-boston-river",
+  "name": "Boston River",
+  "aliases": [],
+  "league": "1014"
+ },
+ "517": {
+  "slug": "517-botafogo",
+  "name": "Botafogo",
+  "aliases": [],
+  "league": "1014"
+ },
+ "1804": {
+  "slug": "1804-bradford-city",
+  "name": "Bradford City",
+  "aliases": [],
+  "league": "60"
+ },
+ "110500": {
+  "slug": "110500-braunschweig",
+  "name": "Braunschweig",
+  "aliases": [],
+  "league": "20"
+ },
+ "1370": {
+  "slug": "1370-brazil",
+  "name": "Brazil",
+  "aliases": [],
+  "league": "78"
+ },
+ "112999": {
+  "slug": "112999-brazil",
+  "name": "Brazil",
+  "aliases": [],
+  "league": "2136"
+ },
+ "132890": {
+  "slug": "132890-breidablik",
+  "name": "Breidablik",
+  "aliases": [],
+  "league": "2273"
+ },
+ "1925": {
+  "slug": "1925-brentford",
+  "name": "Brentford",
+  "aliases": [],
+  "league": "13"
+ },
+ "111395": {
+  "slug": "111395-brisbane-roar",
+  "name": "Brisbane Roar",
+  "aliases": [],
+  "league": "351"
+ },
+ "1919": {
+  "slug": "1919-bristol-city",
+  "name": "Bristol City",
+  "aliases": [],
+  "league": "14"
+ },
+ "1962": {
+  "slug": "1962-bristol-rovers",
+  "name": "Bristol Rovers",
+  "aliases": [],
+  "league": "61"
+ },
+ "112764": {
+  "slug": "112764-bromley-fc",
+  "name": "Bromley FC",
+  "aliases": [],
+  "league": "60"
+ },
+ "111705": {
+  "slug": "111705-brommapojkarna",
+  "name": "Brommapojkarna",
+  "aliases": [],
+  "league": "56"
+ },
+ "269": {
+  "slug": "269-brondby-if",
+  "name": "Brøndby IF",
+  "aliases": [],
+  "league": "1"
+ },
+ "112510": {
+  "slug": "112510-bruk-bet",
+  "name": "Bruk-Bet",
+  "aliases": [],
+  "league": "66"
+ },
+ "1523": {
+  "slug": "1523-bryne-fk",
+  "name": "Bryne FK",
+  "aliases": [],
+  "league": "41"
+ },
+ "900": {
+  "slug": "900-bsc-young-boys",
+  "name": "BSC Young Boys",
+  "aliases": [],
+  "league": "189"
+ },
+ "112992": {
+  "slug": "112992-bucaramanga",
+  "name": "Bucaramanga",
+  "aliases": [],
+  "league": "1003"
+ },
+ "112554": {
+  "slug": "112554-bucheon-fc-1995",
+  "name": "Bucheon FC 1995",
+  "aliases": [],
+  "league": "83"
+ },
+ "10846": {
+  "slug": "10846-burgos-cf",
+  "name": "Burgos CF",
+  "aliases": [],
+  "league": "54"
+ },
+ "112638": {
+  "slug": "112638-buriram-united",
+  "name": "Buriram United",
+  "aliases": [],
+  "league": "2271"
+ },
+ "1796": {
+  "slug": "1796-burnley",
+  "name": "Burnley",
+  "aliases": [],
+  "league": "14"
+ },
+ "15015": {
+  "slug": "15015-burton-albion",
+  "name": "Burton Albion",
+  "aliases": [],
+  "league": "60"
+ },
+ "116332": {
+  "slug": "116332-c-adeje-tenerife",
+  "name": "C. Adeje Tenerife",
+  "aliases": [
+   "Costa Adeje Tenerife"
+  ],
+  "league": "2222"
+ },
+ "479": {
+  "slug": "479-ca-osasuna",
+  "name": "CA Osasuna",
+  "aliases": [],
+  "league": "53"
+ },
+ "1968": {
+  "slug": "1968-cadiz-cf",
+  "name": "Cádiz CF",
+  "aliases": [],
+  "league": "54"
+ },
+ "1842": {
+  "slug": "1842-cagliari-calcio",
+  "name": "Cagliari Calcio",
+  "aliases": [],
+  "league": "31"
+ },
+ "1944": {
+  "slug": "1944-cambridge-utd",
+  "name": "Cambridge Utd",
+  "aliases": [],
+  "league": "60"
+ },
+ "1395": {
+  "slug": "1395-cameroon",
+  "name": "Cameroon",
+  "aliases": [],
+  "league": "78"
+ },
+ "113000": {
+  "slug": "113000-canada",
+  "name": "Canada",
+  "aliases": [],
+  "league": "2136"
+ },
+ "110991": {
+  "slug": "110991-carabobo-fc",
+  "name": "Carabobo FC",
+  "aliases": [],
+  "league": "1014"
+ },
+ "110989": {
+  "slug": "110989-caracas-fc",
+  "name": "Caracas FC",
+  "aliases": [],
+  "league": "1014"
+ },
+ "1961": {
+  "slug": "1961-cardiff-city",
+  "name": "Cardiff City",
+  "aliases": [],
+  "league": "14"
+ },
+ "116005": {
+  "slug": "116005-carl-zeiss-jena",
+  "name": "Carl Zeiss Jena",
+  "aliases": [],
+  "league": "2215"
+ },
+ "112493": {
+  "slug": "112493-carrarese-calcio",
+  "name": "Carrarese Calcio",
+  "aliases": [],
+  "league": "32"
+ },
+ "114510": {
+  "slug": "114510-casa-pia-ac",
+  "name": "Casa Pia AC",
+  "aliases": [],
+  "league": "308"
+ },
+ "110908": {
+  "slug": "110908-catanzaro",
+  "name": "Catanzaro",
+  "aliases": [],
+  "league": "32"
+ },
+ "100852": {
+  "slug": "100852-cd-castellon",
+  "name": "CD Castellón",
+  "aliases": [],
+  "league": "54"
+ },
+ "131110": {
+  "slug": "131110-cd-eldense",
+  "name": "CD Eldense",
+  "aliases": [],
+  "league": "54"
+ },
+ "100888": {
+  "slug": "100888-cd-leganes",
+  "name": "CD Leganés",
+  "aliases": [],
+  "league": "54"
+ },
+ "110069": {
+  "slug": "110069-cd-mirandes",
+  "name": "CD Mirandés",
+  "aliases": [],
+  "league": "54"
+ },
+ "260": {
+  "slug": "260-cd-tenerife",
+  "name": "CD Tenerife",
+  "aliases": [],
+  "league": "54"
+ },
+ "112516": {
+  "slug": "112516-cd-tondela",
+  "name": "CD Tondela",
+  "aliases": [],
+  "league": "308"
+ },
+ "15021": {
+  "slug": "15021-ce-sabadell",
+  "name": "CE Sabadell",
+  "aliases": [],
+  "league": "54"
+ },
+ "450": {
+  "slug": "450-celta",
+  "name": "Celta",
+  "aliases": [
+   "Celta Vigo"
+  ],
+  "league": "53"
+ },
+ "110716": {
+  "slug": "110716-celta-fortuna",
+  "name": "Celta Fortuna",
+  "aliases": [],
+  "league": "54"
+ },
+ "111396": {
+  "slug": "111396-central-coast",
+  "name": "Central Coast",
+  "aliases": [],
+  "league": "351"
+ },
+ "112965": {
+  "slug": "112965-central-cordoba",
+  "name": "Central Córdoba",
+  "aliases": [],
+  "league": "353"
+ },
+ "1750": {
+  "slug": "1750-cercle-brugge",
+  "name": "Cercle Brugge",
+  "aliases": [],
+  "league": "4"
+ },
+ "115536": {
+  "slug": "115536-cerro-largo",
+  "name": "Cerro Largo",
+  "aliases": [],
+  "league": "1014"
+ },
+ "112716": {
+  "slug": "112716-cerro-porteno",
+  "name": "Cerro Porteño",
+  "aliases": [],
+  "league": "1003"
+ },
+ "110915": {
+  "slug": "110915-cesena",
+  "name": "Cesena",
+  "aliases": [],
+  "league": "32"
+ },
+ "1878": {
+  "slug": "1878-cf-cruz-azul",
+  "name": "CF Cruz Azul",
+  "aliases": [],
+  "league": "341"
+ },
+ "111139": {
+  "slug": "111139-cf-montreal",
+  "name": "CF Montréal",
+  "aliases": [],
+  "league": "39"
+ },
+ "114385": {
+  "slug": "114385-cfr-1907-cluj",
+  "name": "CFR 1907 Cluj",
+  "aliases": [],
+  "league": "330"
+ },
+ "111769": {
+  "slug": "111769-changchun-yatai",
+  "name": "Changchun Yatai",
+  "aliases": [],
+  "league": "2012"
+ },
+ "114640": {
+  "slug": "114640-charlotte-fc",
+  "name": "Charlotte FC",
+  "aliases": [],
+  "league": "39"
+ },
+ "89": {
+  "slug": "89-charlton-ath",
+  "name": "Charlton Ath",
+  "aliases": [
+   "Charlton Athletic"
+  ],
+  "league": "14"
+ },
+ "1936": {
+  "slug": "1936-cheltenham-town",
+  "name": "Cheltenham Town",
+  "aliases": [],
+  "league": "61"
+ },
+ "116360": {
+  "slug": "116360-chengdu-fc",
+  "name": "Chengdu FC",
+  "aliases": [],
+  "league": "2012"
+ },
+ "113297": {
+  "slug": "113297-chennaiyin-fc",
+  "name": "Chennaiyin FC",
+  "aliases": [],
+  "league": "2149"
+ },
+ "1924": {
+  "slug": "1924-chesterfield",
+  "name": "Chesterfield",
+  "aliases": [],
+  "league": "61"
+ },
+ "693": {
+  "slug": "693-chicago-fire-fc",
+  "name": "Chicago Fire FC",
+  "aliases": [],
+  "league": "39"
+ },
+ "116305": {
+  "slug": "116305-chicago-stars-fc",
+  "name": "Chicago Stars FC",
+  "aliases": [],
+  "league": "2221"
+ },
+ "111459": {
+  "slug": "111459-chile",
+  "name": "Chile",
+  "aliases": [],
+  "league": "78"
+ },
+ "132784": {
+  "slug": "132784-chongqing-fc",
+  "name": "Chongqing FC",
+  "aliases": [],
+  "league": "2012"
+ },
+ "111011": {
+  "slug": "111011-cienciano",
+  "name": "Cienciano",
+  "aliases": [],
+  "league": "1014"
+ },
+ "113143": {
+  "slug": "113143-city-torque",
+  "name": "City Torque",
+  "aliases": [],
+  "league": "1014"
+ },
+ "1815": {
+  "slug": "1815-clermont-foot-63",
+  "name": "Clermont Foot 63",
+  "aliases": [],
+  "league": "17"
+ },
+ "1879": {
+  "slug": "1879-club-america",
+  "name": "Club América",
+  "aliases": [],
+  "league": "341"
+ },
+ "231": {
+  "slug": "231-club-brugge",
+  "name": "Club Brugge",
+  "aliases": [
+   "Club Brugge KV"
+  ],
+  "league": "4"
+ },
+ "1880": {
+  "slug": "1880-club-guadalajara",
+  "name": "Club Guadalajara",
+  "aliases": [
+   "CD Guadalajara"
+  ],
+  "league": "341"
+ },
+ "110781": {
+  "slug": "110781-club-leon",
+  "name": "Club León",
+  "aliases": [],
+  "league": "341"
+ },
+ "101121": {
+  "slug": "101121-club-necaxa",
+  "name": "Club Necaxa",
+  "aliases": [],
+  "league": "341"
+ },
+ "110147": {
+  "slug": "110147-club-pachuca",
+  "name": "Club Pachuca",
+  "aliases": [
+   "CF Pachuca"
+  ],
+  "league": "341"
+ },
+ "110152": {
+  "slug": "110152-club-puebla",
+  "name": "Club Puebla",
+  "aliases": [],
+  "league": "341"
+ },
+ "1970": {
+  "slug": "1970-club-tigres",
+  "name": "Club Tigres",
+  "aliases": [
+   "Tigres UANL"
+  ],
+  "league": "341"
+ },
+ "111678": {
+  "slug": "111678-club-tijuana",
+  "name": "Club Tijuana",
+  "aliases": [],
+  "league": "341"
+ },
+ "1935": {
+  "slug": "1935-colchester",
+  "name": "Colchester",
+  "aliases": [],
+  "league": "61"
+ },
+ "110980": {
+  "slug": "110980-colo-colo",
+  "name": "Colo-Colo",
+  "aliases": [],
+  "league": "1003"
+ },
+ "111109": {
+  "slug": "111109-colombia",
+  "name": "Colombia",
+  "aliases": [],
+  "league": "78"
+ },
+ "694": {
+  "slug": "694-colorado-rapids",
+  "name": "Colorado Rapids",
+  "aliases": [],
+  "league": "39"
+ },
+ "687": {
+  "slug": "687-columbus-crew",
+  "name": "Columbus Crew",
+  "aliases": [],
+  "league": "39"
+ },
+ "1745": {
+  "slug": "1745-como-1907",
+  "name": "Como 1907",
+  "aliases": [],
+  "league": "31"
+ },
+ "111545": {
+  "slug": "111545-congo-dr",
+  "name": "Congo DR",
+  "aliases": [],
+  "league": "78"
+ },
+ "112705": {
+  "slug": "112705-coquimbo-unido",
+  "name": "Coquimbo Unido",
+  "aliases": [],
+  "league": "1003"
+ },
+ "1867": {
+  "slug": "1867-cordoba-cf",
+  "name": "Córdoba CF",
+  "aliases": [],
+  "league": "54"
+ },
+ "1041": {
+  "slug": "1041-corinthians",
+  "name": "Corinthians",
+  "aliases": [],
+  "league": "1003"
+ },
+ "422": {
+  "slug": "422-cork-city",
+  "name": "Cork City",
+  "aliases": [],
+  "league": "65"
+ },
+ "132868": {
+  "slug": "132868-corum-fk",
+  "name": "Çorum FK",
+  "aliases": [],
+  "league": "68"
+ },
+ "113449": {
+  "slug": "113449-corvinul-1921",
+  "name": "Corvinul 1921",
+  "aliases": [],
+  "league": "330"
+ },
+ "110747": {
+  "slug": "110747-cracovia",
+  "name": "Cracovia",
+  "aliases": [],
+  "league": "66"
+ },
+ "110890": {
+  "slug": "110890-crawley-town",
+  "name": "Crawley Town",
+  "aliases": [],
+  "league": "61"
+ },
+ "111434": {
+  "slug": "111434-cremonese",
+  "name": "Cremonese",
+  "aliases": [],
+  "league": "32"
+ },
+ "121": {
+  "slug": "121-crewe-alexandra",
+  "name": "Crewe Alexandra",
+  "aliases": [],
+  "league": "61"
+ },
+ "1328": {
+  "slug": "1328-croatia",
+  "name": "Croatia",
+  "aliases": [],
+  "league": "78"
+ },
+ "568": {
+  "slug": "568-cruzeiro",
+  "name": "Cruzeiro",
+  "aliases": [],
+  "league": "1003"
+ },
+ "15012": {
+  "slug": "15012-cultural-leonesa",
+  "name": "Cultural Leonesa",
+  "aliases": [],
+  "league": "54"
+ },
+ "112659": {
+  "slug": "112659-cusco-fc",
+  "name": "Cusco FC",
+  "aliases": [],
+  "league": "1003"
+ },
+ "1330": {
+  "slug": "1330-czechia",
+  "name": "Czechia",
+  "aliases": [],
+  "league": "78"
+ },
+ "463": {
+  "slug": "463-d-alaves",
+  "name": "D. Alavés",
+  "aliases": [
+   "Deportivo Alavés"
+  ],
+  "league": "53"
+ },
+ "688": {
+  "slug": "688-dc-united",
+  "name": "D.C. United",
+  "aliases": [],
+  "league": "39"
+ },
+ "2056": {
+  "slug": "2056-daegu-fc",
+  "name": "Daegu FC",
+  "aliases": [],
+  "league": "83"
+ },
+ "980": {
+  "slug": "980-daejeon-hana",
+  "name": "Daejeon Hana",
+  "aliases": [],
+  "league": "83"
+ },
+ "132305": {
+  "slug": "132305-dalian-yingbo",
+  "name": "Dalian Yingbo",
+  "aliases": [],
+  "league": "2012"
+ },
+ "113217": {
+  "slug": "113217-damac-fc",
+  "name": "Damac FC",
+  "aliases": [],
+  "league": "350"
+ },
+ "111710": {
+  "slug": "111710-defensa",
+  "name": "Defensa",
+  "aliases": [
+   "Defensa y Justicia"
+  ],
+  "league": "353"
+ },
+ "113892": {
+  "slug": "113892-degerfors-if",
+  "name": "Degerfors IF",
+  "aliases": [],
+  "league": "56"
+ },
+ "115362": {
+  "slug": "115362-denmark",
+  "name": "Denmark",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1331": {
+  "slug": "1331-denmark",
+  "name": "Denmark",
+  "aliases": [],
+  "league": "78"
+ },
+ "132698": {
+  "slug": "132698-denver-summit",
+  "name": "Denver Summit",
+  "aliases": [
+   "Denver Summit FC"
+  ],
+  "league": "2221"
+ },
+ "110982": {
+  "slug": "110982-dep-cuenca",
+  "name": "Dep. Cuenca",
+  "aliases": [],
+  "league": "1014"
+ },
+ "112853": {
+  "slug": "112853-dep-la-guaira",
+  "name": "Dep. La Guaira",
+  "aliases": [],
+  "league": "1003"
+ },
+ "115472": {
+  "slug": "115472-dep-riestra",
+  "name": "Dep. Riestra",
+  "aliases": [
+   "Deportivo Riestra"
+  ],
+  "league": "353"
+ },
+ "110990": {
+  "slug": "110990-dep-tachira",
+  "name": "Dep. Táchira",
+  "aliases": [],
+  "league": "1003"
+ },
+ "112531": {
+  "slug": "112531-deportes-iquique",
+  "name": "Deportes Iquique",
+  "aliases": [],
+  "league": "1014"
+ },
+ "111722": {
+  "slug": "111722-deportes-tolima",
+  "name": "Deportes Tolima",
+  "aliases": [],
+  "league": "1003"
+ },
+ "445": {
+  "slug": "445-derry-city",
+  "name": "Derry City",
+  "aliases": [],
+  "league": "65"
+ },
+ "110569": {
+  "slug": "110569-dijon",
+  "name": "Dijon",
+  "aliases": [],
+  "league": "17"
+ },
+ "116039": {
+  "slug": "116039-dijon-fco",
+  "name": "Dijon FCO",
+  "aliases": [],
+  "league": "2218"
+ },
+ "211": {
+  "slug": "211-dinamo-zagreb",
+  "name": "Dinamo Zagreb",
+  "aliases": [
+   "GNK Dinamo Zagreb"
+  ],
+  "league": "317"
+ },
+ "113224": {
+  "slug": "113224-diriyah",
+  "name": "Diriyah",
+  "aliases": [],
+  "league": "350"
+ },
+ "710": {
+  "slug": "710-djurgardens-if",
+  "name": "Djurgårdens IF",
+  "aliases": [],
+  "league": "56"
+ },
+ "142": {
+  "slug": "142-doncaster",
+  "name": "Doncaster",
+  "aliases": [],
+  "league": "60"
+ },
+ "1572": {
+  "slug": "1572-drogheda-united",
+  "name": "Drogheda United",
+  "aliases": [],
+  "league": "65"
+ },
+ "837": {
+  "slug": "837-dundalk",
+  "name": "Dundalk",
+  "aliases": [],
+  "league": "65"
+ },
+ "180": {
+  "slug": "180-dundee-fc",
+  "name": "Dundee FC",
+  "aliases": [],
+  "league": "50"
+ },
+ "181": {
+  "slug": "181-dundee-united",
+  "name": "Dundee United",
+  "aliases": [],
+  "league": "50"
+ },
+ "110636": {
+  "slug": "110636-dusseldorf",
+  "name": "Düsseldorf",
+  "aliases": [],
+  "league": "2076"
+ },
+ "503": {
+  "slug": "503-dynamo-dresden",
+  "name": "Dynamo Dresden",
+  "aliases": [],
+  "league": "20"
+ },
+ "101047": {
+  "slug": "101047-dynamo-kyiv",
+  "name": "Dynamo Kyiv",
+  "aliases": [],
+  "league": "332"
+ },
+ "111629": {
+  "slug": "111629-east-bengal",
+  "name": "East Bengal",
+  "aliases": [],
+  "league": "2149"
+ },
+ "111130": {
+  "slug": "111130-egypt",
+  "name": "Egypt",
+  "aliases": [],
+  "league": "78"
+ },
+ "468": {
+  "slug": "468-elche-cf",
+  "name": "Elche CF",
+  "aliases": [],
+  "league": "53"
+ },
+ "1746": {
+  "slug": "1746-empoli",
+  "name": "Empoli",
+  "aliases": [],
+  "league": "32"
+ },
+ "62": {
+  "slug": "62-en-avant-guingamp",
+  "name": "En Avant Guingamp",
+  "aliases": [],
+  "league": "17"
+ },
+ "162": {
+  "slug": "162-energie-cottbus",
+  "name": "Energie Cottbus",
+  "aliases": [],
+  "league": "20"
+ },
+ "113002": {
+  "slug": "113002-england",
+  "name": "England",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1318": {
+  "slug": "1318-england",
+  "name": "England",
+  "aliases": [],
+  "league": "78"
+ },
+ "113147": {
+  "slug": "113147-entella",
+  "name": "Entella",
+  "aliases": [],
+  "league": "32"
+ },
+ "749": {
+  "slug": "749-erzurum-fk",
+  "name": "Erzurum FK",
+  "aliases": [
+   "Erzurumspor FK"
+  ],
+  "league": "68"
+ },
+ "294": {
+  "slug": "294-estac-troyes",
+  "name": "ESTAC Troyes",
+  "aliases": [],
+  "league": "16"
+ },
+ "10020": {
+  "slug": "10020-estoril-praia",
+  "name": "Estoril Praia",
+  "aliases": [],
+  "league": "308"
+ },
+ "718": {
+  "slug": "718-estrela-amadora",
+  "name": "Estrela Amadora",
+  "aliases": [
+   "CF Estrela Amadora"
+  ],
+  "league": "308"
+ },
+ "101083": {
+  "slug": "101083-estudiantes",
+  "name": "Estudiantes",
+  "aliases": [
+   "Estudiantes de La Plata"
+  ],
+  "league": "353"
+ },
+ "115470": {
+  "slug": "115470-estudiantes-rc",
+  "name": "Estudiantes RC",
+  "aliases": [
+   "Estudiantes de Río Cuarto"
+  ],
+  "league": "353"
+ },
+ "1971": {
+  "slug": "1971-excelsior",
+  "name": "Excelsior",
+  "aliases": [],
+  "league": "10"
+ },
+ "143": {
+  "slug": "143-exeter-city",
+  "name": "Exeter City",
+  "aliases": [],
+  "league": "61"
+ },
+ "131174": {
+  "slug": "131174-eyupspor",
+  "name": "Eyüpspor",
+  "aliases": [],
+  "league": "68"
+ },
+ "819": {
+  "slug": "819-fc-kobenhavn",
+  "name": "F.C. København",
+  "aliases": [],
+  "league": "1"
+ },
+ "79": {
+  "slug": "79-falkirk",
+  "name": "Falkirk",
+  "aliases": [],
+  "league": "50"
+ },
+ "110075": {
+  "slug": "110075-farul-constanta",
+  "name": "Farul Constanța",
+  "aliases": [],
+  "league": "330"
+ },
+ "111334": {
+  "slug": "111334-fbc-melgar",
+  "name": "FBC Melgar",
+  "aliases": [],
+  "league": "1014"
+ },
+ "717": {
+  "slug": "717-fc-alverca",
+  "name": "FC Alverca",
+  "aliases": [],
+  "league": "308"
+ },
+ "114554": {
+  "slug": "114554-fc-andorra",
+  "name": "FC Andorra",
+  "aliases": [],
+  "league": "54"
+ },
+ "131447": {
+  "slug": "131447-fc-annecy",
+  "name": "FC Annecy",
+  "aliases": [],
+  "league": "17"
+ },
+ "112555": {
+  "slug": "112555-fc-anyang",
+  "name": "FC Anyang",
+  "aliases": [],
+  "league": "83"
+ },
+ "100759": {
+  "slug": "100759-fc-arges",
+  "name": "FC Argeș",
+  "aliases": [],
+  "league": "330"
+ },
+ "100409": {
+  "slug": "100409-fc-augsburg",
+  "name": "FC Augsburg",
+  "aliases": [],
+  "league": "19"
+ },
+ "896": {
+  "slug": "896-fc-basel-1893",
+  "name": "FC Basel 1893",
+  "aliases": [],
+  "league": "189"
+ },
+ "110752": {
+  "slug": "110752-fc-botosani",
+  "name": "FC Botoșani",
+  "aliases": [],
+  "league": "330"
+ },
+ "113149": {
+  "slug": "113149-fc-cincinnati",
+  "name": "FC Cincinnati",
+  "aliases": [],
+  "league": "39"
+ },
+ "695": {
+  "slug": "695-fc-dallas",
+  "name": "FC Dallas",
+  "aliases": [],
+  "league": "39"
+ },
+ "100757": {
+  "slug": "100757-fc-dinamo-1948",
+  "name": "FC Dinamo 1948",
+  "aliases": [],
+  "league": "330"
+ },
+ "506": {
+  "slug": "506-fc-erzgebirge-aue",
+  "name": "FC Erzgebirge Aue",
+  "aliases": [],
+  "league": "2076"
+ },
+ "112809": {
+  "slug": "112809-fc-famalicao",
+  "name": "FC Famalicão",
+  "aliases": [],
+  "league": "308"
+ },
+ "116036": {
+  "slug": "116036-fc-fleury-91",
+  "name": "FC Fleury 91",
+  "aliases": [],
+  "league": "2218"
+ },
+ "113298": {
+  "slug": "113298-fc-goa",
+  "name": "FC Goa",
+  "aliases": [],
+  "league": "2149"
+ },
+ "1915": {
+  "slug": "1915-fc-groningen",
+  "name": "FC Groningen",
+  "aliases": [],
+  "league": "10"
+ },
+ "27": {
+  "slug": "27-fc-hansa-rostock",
+  "name": "FC Hansa Rostock",
+  "aliases": [],
+  "league": "2076"
+ },
+ "114147": {
+  "slug": "114147-fc-hermannstadt",
+  "name": "FC Hermannstadt",
+  "aliases": [],
+  "league": "330"
+ },
+ "111239": {
+  "slug": "111239-fc-ingolstadt-04",
+  "name": "FC Ingolstadt 04",
+  "aliases": [],
+  "league": "2076"
+ },
+ "113134": {
+  "slug": "113134-fc-juarez",
+  "name": "FC Juárez",
+  "aliases": [],
+  "league": "341"
+ },
+ "217": {
+  "slug": "217-fc-lorient",
+  "name": "FC Lorient",
+  "aliases": [],
+  "league": "16"
+ },
+ "10032": {
+  "slug": "10032-fc-lugano",
+  "name": "FC Lugano",
+  "aliases": [],
+  "league": "189"
+ },
+ "897": {
+  "slug": "897-fc-luzern",
+  "name": "FC Luzern",
+  "aliases": [],
+  "league": "189"
+ },
+ "114545": {
+  "slug": "114545-fc-metaloglobus",
+  "name": "FC Metaloglobus",
+  "aliases": [],
+  "league": "330"
+ },
+ "68": {
+  "slug": "68-fc-metz",
+  "name": "FC Metz",
+  "aliases": [],
+  "league": "17"
+ },
+ "1516": {
+  "slug": "1516-fc-midtjylland",
+  "name": "FC Midtjylland",
+  "aliases": [],
+  "league": "1"
+ },
+ "71": {
+  "slug": "71-fc-nantes",
+  "name": "FC Nantes",
+  "aliases": [],
+  "league": "17"
+ },
+ "1788": {
+  "slug": "1788-fc-nordsjaelland",
+  "name": "FC Nordsjælland",
+  "aliases": [],
+  "league": "1"
+ },
+ "110078": {
+  "slug": "110078-fc-petrolul",
+  "name": "FC Petrolul",
+  "aliases": [],
+  "league": "330"
+ },
+ "310": {
+  "slug": "310-fc-rapid-1923",
+  "name": "FC Rapid 1923",
+  "aliases": [],
+  "league": "330"
+ },
+ "131362": {
+  "slug": "131362-fc-rosengard",
+  "name": "FC Rosengård",
+  "aliases": [],
+  "league": "2232"
+ },
+ "583": {
+  "slug": "583-fc-schweinfurt-05",
+  "name": "FC Schweinfurt 05",
+  "aliases": [],
+  "league": "2076"
+ },
+ "982": {
+  "slug": "982-fc-seoul",
+  "name": "FC Seoul",
+  "aliases": [],
+  "league": "83"
+ },
+ "110770": {
+  "slug": "110770-fc-sion",
+  "name": "FC Sion",
+  "aliases": [],
+  "league": "189"
+ },
+ "898": {
+  "slug": "898-fc-st-gallen",
+  "name": "FC St. Gallen",
+  "aliases": [],
+  "league": "189"
+ },
+ "110329": {
+  "slug": "110329-fc-st-pauli",
+  "name": "FC St. Pauli",
+  "aliases": [],
+  "league": "20"
+ },
+ "1715": {
+  "slug": "1715-fc-thun",
+  "name": "FC Thun",
+  "aliases": [],
+  "league": "189"
+ },
+ "1908": {
+  "slug": "1908-fc-twente",
+  "name": "FC Twente",
+  "aliases": [],
+  "league": "10"
+ },
+ "110751": {
+  "slug": "110751-fc-univ-cluj",
+  "name": "FC Univ. Cluj",
+  "aliases": [],
+  "league": "330"
+ },
+ "1903": {
+  "slug": "1903-fc-utrecht",
+  "name": "FC Utrecht",
+  "aliases": [],
+  "league": "10"
+ },
+ "286": {
+  "slug": "286-fc-vaduz",
+  "name": "FC Vaduz",
+  "aliases": [],
+  "league": "189"
+ },
+ "645": {
+  "slug": "645-fc-volendam",
+  "name": "FC Volendam",
+  "aliases": [],
+  "league": "10"
+ },
+ "113182": {
+  "slug": "113182-fc-voluntari",
+  "name": "FC Voluntari",
+  "aliases": [],
+  "league": "330"
+ },
+ "1713": {
+  "slug": "1713-fc-winterthur",
+  "name": "FC Winterthur",
+  "aliases": [],
+  "league": "189"
+ },
+ "894": {
+  "slug": "894-fc-zurich",
+  "name": "FC Zürich",
+  "aliases": [],
+  "league": "189"
+ },
+ "100761": {
+  "slug": "100761-fcsb",
+  "name": "FCSB",
+  "aliases": [],
+  "league": "330"
+ },
+ "226": {
+  "slug": "226-fcsm",
+  "name": "FCSM",
+  "aliases": [],
+  "league": "17"
+ },
+ "537": {
+  "slug": "537-fcv-dender-eh",
+  "name": "FCV Dender EH",
+  "aliases": [],
+  "league": "4"
+ },
+ "326": {
+  "slug": "326-fenerbahce",
+  "name": "Fenerbahçe",
+  "aliases": [],
+  "league": "68"
+ },
+ "1874": {
+  "slug": "1874-ferencvarosi-tc",
+  "name": "Ferencvárosi TC",
+  "aliases": [
+   "Ferencváros TC"
+  ],
+  "league": "2211"
+ },
+ "131124": {
+  "slug": "131124-finland",
+  "name": "Finland",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1334": {
+  "slug": "1334-finland",
+  "name": "Finland",
+  "aliases": [],
+  "league": "78"
+ },
+ "256": {
+  "slug": "256-fk-austria-wien",
+  "name": "FK Austria Wien",
+  "aliases": [],
+  "league": "80"
+ },
+ "918": {
+  "slug": "918-fk-bodoglimt",
+  "name": "FK Bodø/Glimt",
+  "aliases": [],
+  "league": "41"
+ },
+ "114546": {
+  "slug": "114546-fk-csikszereda",
+  "name": "FK Csíkszereda",
+  "aliases": [],
+  "league": "330"
+ },
+ "1463": {
+  "slug": "1463-fk-haugesund",
+  "name": "FK Haugesund",
+  "aliases": [],
+  "league": "41"
+ },
+ "112260": {
+  "slug": "112260-fleetwood-town",
+  "name": "Fleetwood Town",
+  "aliases": [],
+  "league": "61"
+ },
+ "567": {
+  "slug": "567-fluminense",
+  "name": "Fluminense",
+  "aliases": [],
+  "league": "1003"
+ },
+ "111052": {
+  "slug": "111052-fortaleza",
+  "name": "Fortaleza",
+  "aliases": [],
+  "league": "1003"
+ },
+ "110169": {
+  "slug": "110169-fortuna-koln",
+  "name": "Fortuna Köln",
+  "aliases": [],
+  "league": "2076"
+ },
+ "634": {
+  "slug": "634-fortuna-sittard",
+  "name": "Fortuna Sittard",
+  "aliases": [],
+  "league": "10"
+ },
+ "113003": {
+  "slug": "113003-france",
+  "name": "France",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1335": {
+  "slug": "1335-france",
+  "name": "France",
+  "aliases": [],
+  "league": "78"
+ },
+ "1824": {
+  "slug": "1824-frankfurt",
+  "name": "Frankfurt",
+  "aliases": [
+   "Eintracht Frankfurt"
+  ],
+  "league": "19"
+ },
+ "15006": {
+  "slug": "15006-fredericia",
+  "name": "Fredericia",
+  "aliases": [],
+  "league": "1"
+ },
+ "2041": {
+  "slug": "2041-fredrikstad-fk",
+  "name": "Fredrikstad FK",
+  "aliases": [],
+  "league": "41"
+ },
+ "111657": {
+  "slug": "111657-frosinone-calcio",
+  "name": "Frosinone Calcio",
+  "aliases": [],
+  "league": "31"
+ },
+ "165": {
+  "slug": "165-furth",
+  "name": "Fürth ",
+  "aliases": [],
+  "league": "20"
+ },
+ "111594": {
+  "slug": "111594-gais",
+  "name": "GAIS",
+  "aliases": [],
+  "league": "56"
+ },
+ "1571": {
+  "slug": "1571-galway-united",
+  "name": "Galway United",
+  "aliases": [],
+  "league": "65"
+ },
+ "112115": {
+  "slug": "112115-gangwon-fc",
+  "name": "Gangwon FC",
+  "aliases": [],
+  "league": "83"
+ },
+ "110776": {
+  "slug": "110776-gaziantep",
+  "name": "Gaziantep",
+  "aliases": [
+   "Gaziantep FK"
+  ],
+  "league": "68"
+ },
+ "322": {
+  "slug": "322-gc-zurich",
+  "name": "GC Zürich",
+  "aliases": [],
+  "league": "189"
+ },
+ "101025": {
+  "slug": "101025-genclerbirligi",
+  "name": "Gençlerbirliği",
+  "aliases": [],
+  "league": "68"
+ },
+ "110556": {
+  "slug": "110556-genoa-cfc",
+  "name": "Genoa CFC",
+  "aliases": [],
+  "league": "31"
+ },
+ "113004": {
+  "slug": "113004-germany",
+  "name": "Germany",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1337": {
+  "slug": "1337-germany",
+  "name": "Germany",
+  "aliases": [],
+  "league": "78"
+ },
+ "1860": {
+  "slug": "1860-getafe-cf",
+  "name": "Getafe CF",
+  "aliases": [],
+  "league": "53"
+ },
+ "111462": {
+  "slug": "111462-ghana",
+  "name": "Ghana",
+  "aliases": [],
+  "league": "78"
+ },
+ "1888": {
+  "slug": "1888-gil-vicente",
+  "name": "Gil Vicente",
+  "aliases": [],
+  "league": "308"
+ },
+ "1802": {
+  "slug": "1802-gillingham",
+  "name": "Gillingham",
+  "aliases": [],
+  "league": "61"
+ },
+ "2055": {
+  "slug": "2055-gimcheon-sangmu",
+  "name": "Gimcheon Sangmu",
+  "aliases": [],
+  "league": "83"
+ },
+ "101084": {
+  "slug": "101084-gimnasia-la-plata",
+  "name": "Gimnasia La Plata",
+  "aliases": [
+   "Gimnasia y Esgrima"
+  ],
+  "league": "353"
+ },
+ "113050": {
+  "slug": "113050-gimnasia-mendoza",
+  "name": "Gimnasia Mendoza",
+  "aliases": [
+   "Gimnasia y Esgrima Mendoza"
+  ],
+  "league": "353"
+ },
+ "110062": {
+  "slug": "110062-girona-fc",
+  "name": "Girona FC",
+  "aliases": [],
+  "league": "54"
+ },
+ "110206": {
+  "slug": "110206-gks-katowice",
+  "name": "GKS Katowice",
+  "aliases": [],
+  "league": "66"
+ },
+ "131363": {
+  "slug": "131363-glasgow-city-fc",
+  "name": "Glasgow City FC",
+  "aliases": [],
+  "league": "2233"
+ },
+ "100632": {
+  "slug": "100632-go-ahead-eagles",
+  "name": "Go Ahead Eagles",
+  "aliases": [],
+  "league": "10"
+ },
+ "111706": {
+  "slug": "111706-godoy-cruz",
+  "name": "Godoy Cruz",
+  "aliases": [],
+  "league": "353"
+ },
+ "420": {
+  "slug": "420-gornik-zabrze",
+  "name": "Górnik Zabrze",
+  "aliases": [],
+  "league": "66"
+ },
+ "116310": {
+  "slug": "116310-gotham-fc",
+  "name": "Gotham FC",
+  "aliases": [
+   "NJ/NY Gotham FC"
+  ],
+  "league": "2221"
+ },
+ "101026": {
+  "slug": "101026-goztepe",
+  "name": "Göztepe",
+  "aliases": [],
+  "league": "68"
+ },
+ "110832": {
+  "slug": "110832-granada-cf",
+  "name": "Granada CF",
+  "aliases": [],
+  "league": "54"
+ },
+ "113616": {
+  "slug": "113616-grazer-ak",
+  "name": "Grazer AK",
+  "aliases": [],
+  "league": "80"
+ },
+ "1338": {
+  "slug": "1338-greece",
+  "name": "Greece",
+  "aliases": [],
+  "league": "78"
+ },
+ "1629": {
+  "slug": "1629-gremio",
+  "name": "Grêmio",
+  "aliases": [],
+  "league": "1014"
+ },
+ "1805": {
+  "slug": "1805-grenoble-foot-38",
+  "name": "Grenoble Foot 38",
+  "aliases": [],
+  "league": "17"
+ },
+ "92": {
+  "slug": "92-grimsby-town",
+  "name": "Grimsby Town",
+  "aliases": [],
+  "league": "61"
+ },
+ "111329": {
+  "slug": "111329-guarani",
+  "name": "Guaraní",
+  "aliases": [],
+  "league": "1014"
+ },
+ "132375": {
+  "slug": "132375-gv-san-jose",
+  "name": "GV San José",
+  "aliases": [],
+  "league": "1014"
+ },
+ "112258": {
+  "slug": "112258-gwangju-fc",
+  "name": "Gwangju FC",
+  "aliases": [],
+  "league": "83"
+ },
+ "263": {
+  "slug": "263-hajduk-split",
+  "name": "Hajduk Split",
+  "aliases": [
+   "HNK Hajduk Split"
+  ],
+  "league": "317"
+ },
+ "132794": {
+  "slug": "132794-hall-of-fut",
+  "name": "HALL OF FUT",
+  "aliases": [],
+  "league": "2118"
+ },
+ "321": {
+  "slug": "321-halmstads-bk",
+  "name": "Halmstads BK",
+  "aliases": [],
+  "league": "56"
+ },
+ "28": {
+  "slug": "28-hamburger-sv",
+  "name": "Hamburger SV",
+  "aliases": [],
+  "league": "19"
+ },
+ "1756": {
+  "slug": "1756-hamkam-fotball",
+  "name": "HamKam Fotball",
+  "aliases": [],
+  "league": "41"
+ },
+ "708": {
+  "slug": "708-hammarby-if",
+  "name": "Hammarby IF",
+  "aliases": [],
+  "league": "56"
+ },
+ "485": {
+  "slug": "485-hannover-96",
+  "name": "Hannover 96",
+  "aliases": [],
+  "league": "20"
+ },
+ "112222": {
+  "slug": "112222-harrogate-town",
+  "name": "Harrogate Town",
+  "aliases": [],
+  "league": "61"
+ },
+ "1738": {
+  "slug": "1738-havre-ac",
+  "name": "Havre AC",
+  "aliases": [
+   "Le Havre"
+  ],
+  "league": "16"
+ },
+ "80": {
+  "slug": "80-hearts",
+  "name": "Hearts",
+  "aliases": [
+   "Heart of Midlothian"
+  ],
+  "league": "50"
+ },
+ "111235": {
+  "slug": "111235-heidenheim",
+  "name": "Heidenheim",
+  "aliases": [],
+  "league": "20"
+ },
+ "206": {
+  "slug": "206-hellas-verona",
+  "name": "Hellas Verona",
+  "aliases": [],
+  "league": "32"
+ },
+ "111779": {
+  "slug": "111779-henan-fc",
+  "name": "Henan FC",
+  "aliases": [],
+  "league": "2012"
+ },
+ "100634": {
+  "slug": "100634-heracles-almelo",
+  "name": "Heracles Almelo",
+  "aliases": [],
+  "league": "10"
+ },
+ "114605": {
+  "slug": "114605-hero",
+  "name": "HERO",
+  "aliases": [],
+  "league": "2118"
+ },
+ "166": {
+  "slug": "166-hertha-bsc",
+  "name": "Hertha BSC",
+  "aliases": [],
+  "league": "20"
+ },
+ "81": {
+  "slug": "81-hibernian",
+  "name": "Hibernian",
+  "aliases": [],
+  "league": "50"
+ },
+ "100325": {
+  "slug": "100325-hjk-helsinki",
+  "name": "HJK Helsinki",
+  "aliases": [],
+  "league": "322"
+ },
+ "576": {
+  "slug": "576-holstein-kiel",
+  "name": "Holstein Kiel",
+  "aliases": [],
+  "league": "20"
+ },
+ "116306": {
+  "slug": "116306-houston-dash",
+  "name": "Houston Dash",
+  "aliases": [],
+  "league": "2221"
+ },
+ "698": {
+  "slug": "698-houston-dynamo",
+  "name": "Houston Dynamo",
+  "aliases": [],
+  "league": "39"
+ },
+ "1939": {
+  "slug": "1939-huddersfield",
+  "name": "Huddersfield",
+  "aliases": [],
+  "league": "60"
+ },
+ "1886": {
+  "slug": "1886-hungary",
+  "name": "Hungary",
+  "aliases": [],
+  "league": "78"
+ },
+ "111711": {
+  "slug": "111711-huracan",
+  "name": "Huracán",
+  "aliases": [],
+  "league": "353"
+ },
+ "1341": {
+  "slug": "1341-iceland",
+  "name": "Iceland",
+  "aliases": [],
+  "league": "78"
+ },
+ "116428": {
+  "slug": "116428-iceland",
+  "name": "Iceland",
+  "aliases": [],
+  "league": "2136"
+ },
+ "112658": {
+  "slug": "112658-icon",
+  "name": "ICON",
+  "aliases": [],
+  "league": "2118"
+ },
+ "112908": {
+  "slug": "112908-idv",
+  "name": "IDV",
+  "aliases": [],
+  "league": "1003"
+ },
+ "700": {
+  "slug": "700-if-elfsborg",
+  "name": "IF Elfsborg",
+  "aliases": [],
+  "league": "56"
+ },
+ "319": {
+  "slug": "319-ifk-goteborg",
+  "name": "IFK Göteborg",
+  "aliases": [],
+  "league": "56"
+ },
+ "702": {
+  "slug": "702-ifk-norrkoping",
+  "name": "IFK Norrköping",
+  "aliases": [],
+  "league": "56"
+ },
+ "112126": {
+  "slug": "112126-ifk-varnamo",
+  "name": "IFK Värnamo",
+  "aliases": [],
+  "league": "56"
+ },
+ "113458": {
+  "slug": "113458-ik-sirius",
+  "name": "IK Sirius",
+  "aliases": [],
+  "league": "56"
+ },
+ "1524": {
+  "slug": "1524-ik-start",
+  "name": "IK Start",
+  "aliases": [],
+  "league": "41"
+ },
+ "110765": {
+  "slug": "110765-incheon-united",
+  "name": "Incheon United",
+  "aliases": [],
+  "league": "83"
+ },
+ "115517": {
+  "slug": "115517-ind-petrolero",
+  "name": "Ind. Petrolero",
+  "aliases": [],
+  "league": "1014"
+ },
+ "111020": {
+  "slug": "111020-ind-rivadavia",
+  "name": "Ind. Rivadavia",
+  "aliases": [
+   "Independiente Rivadavia"
+  ],
+  "league": "353"
+ },
+ "101103": {
+  "slug": "101103-indep-medellin",
+  "name": "Indep. Medellín",
+  "aliases": [],
+  "league": "1003"
+ },
+ "101104": {
+  "slug": "101104-indep-santa-fe",
+  "name": "Indep. Santa Fe",
+  "aliases": [],
+  "league": "1003"
+ },
+ "110093": {
+  "slug": "110093-independiente",
+  "name": "Independiente",
+  "aliases": [
+   "CA Independiente"
+  ],
+  "league": "353"
+ },
+ "111466": {
+  "slug": "111466-india",
+  "name": "India",
+  "aliases": [],
+  "league": "78"
+ },
+ "111510": {
+  "slug": "111510-indonesia",
+  "name": "Indonesia",
+  "aliases": [],
+  "league": "78"
+ },
+ "110953": {
+  "slug": "110953-instituto",
+  "name": "Instituto",
+  "aliases": [
+   "Instituto De Córdoba"
+  ],
+  "league": "353"
+ },
+ "131461": {
+  "slug": "131461-inter-kashi",
+  "name": "Inter Kashi",
+  "aliases": [],
+  "league": "2149"
+ },
+ "112893": {
+  "slug": "112893-inter-miami-cf",
+  "name": "Inter Miami CF",
+  "aliases": [],
+  "league": "39"
+ },
+ "1048": {
+  "slug": "1048-internacional",
+  "name": "Internacional",
+  "aliases": [],
+  "league": "1003"
+ },
+ "94": {
+  "slug": "94-ipswich",
+  "name": "Ipswich",
+  "aliases": [
+   "Ipswich Town"
+  ],
+  "league": "13"
+ },
+ "1355": {
+  "slug": "1355-ireland",
+  "name": "Ireland",
+  "aliases": [],
+  "league": "78"
+ },
+ "1343": {
+  "slug": "1343-italy",
+  "name": "Italy",
+  "aliases": [],
+  "league": "78"
+ },
+ "110745": {
+  "slug": "110745-jagiellonia",
+  "name": "Jagiellonia",
+  "aliases": [
+   "Jagiellonia Białystok"
+  ],
+  "league": "66"
+ },
+ "543": {
+  "slug": "543-jahn-regensburg",
+  "name": "Jahn Regensburg",
+  "aliases": [],
+  "league": "2076"
+ },
+ "114168": {
+  "slug": "114168-jamshedpur-fc",
+  "name": "Jamshedpur FC",
+  "aliases": [],
+  "league": "2149"
+ },
+ "1411": {
+  "slug": "1411-japan",
+  "name": "Japan",
+  "aliases": [],
+  "league": "78"
+ },
+ "1478": {
+  "slug": "1478-jeju-sk",
+  "name": "Jeju SK",
+  "aliases": [],
+  "league": "83"
+ },
+ "1477": {
+  "slug": "1477-jeonbuk-hyundai",
+  "name": "Jeonbuk Hyundai",
+  "aliases": [],
+  "league": "83"
+ },
+ "101101": {
+  "slug": "101101-junior",
+  "name": "Junior",
+  "aliases": [],
+  "league": "1003"
+ },
+ "112112": {
+  "slug": "112112-juventud",
+  "name": "Juventud",
+  "aliases": [],
+  "league": "1014"
+ },
+ "674": {
+  "slug": "674-kaa-gent",
+  "name": "KAA Gent",
+  "aliases": [],
+  "league": "4"
+ },
+ "29": {
+  "slug": "29-kaiserslautern",
+  "name": "Kaiserslautern",
+  "aliases": [],
+  "league": "20"
+ },
+ "1439": {
+  "slug": "1439-kalmar-ff",
+  "name": "Kalmar FF",
+  "aliases": [],
+  "league": "56"
+ },
+ "111117": {
+  "slug": "111117-karagumruk-sk",
+  "name": "Karagümrük SK",
+  "aliases": [],
+  "league": "68"
+ },
+ "1832": {
+  "slug": "1832-karlsruher-sc",
+  "name": "Karlsruher SC",
+  "aliases": [],
+  "league": "20"
+ },
+ "111339": {
+  "slug": "111339-kasimpasa",
+  "name": "Kasımpaşa",
+  "aliases": [],
+  "league": "68"
+ },
+ "101020": {
+  "slug": "101020-kayserispor",
+  "name": "Kayserispor",
+  "aliases": [],
+  "league": "68"
+ },
+ "116309": {
+  "slug": "116309-kc-current",
+  "name": "KC Current",
+  "aliases": [
+   "Kansas City Current"
+  ],
+  "league": "2221"
+ },
+ "113299": {
+  "slug": "113299-kerala-blasters",
+  "name": "Kerala Blasters",
+  "aliases": [],
+  "league": "2149"
+ },
+ "131491": {
+  "slug": "131491-kfum-kameratene",
+  "name": "KFUM-Kameratene",
+  "aliases": [],
+  "league": "41"
+ },
+ "82": {
+  "slug": "82-kilmarnock",
+  "name": "Kilmarnock",
+  "aliases": [],
+  "league": "50"
+ },
+ "101032": {
+  "slug": "101032-kocaelispor",
+  "name": "Kocaelispor",
+  "aliases": [],
+  "league": "68"
+ },
+ "101033": {
+  "slug": "101033-konyaspor",
+  "name": "Konyaspor",
+  "aliases": [],
+  "league": "68"
+ },
+ "974": {
+  "slug": "974-korea-republic",
+  "name": "Korea Republic",
+  "aliases": [],
+  "league": "78"
+ },
+ "111083": {
+  "slug": "111083-korona-kielce",
+  "name": "Korona Kielce",
+  "aliases": [],
+  "league": "66"
+ },
+ "673": {
+  "slug": "673-krc-genk",
+  "name": "KRC Genk",
+  "aliases": [],
+  "league": "4"
+ },
+ "113459": {
+  "slug": "113459-kristiansund-bk",
+  "name": "Kristiansund BK",
+  "aliases": [],
+  "league": "41"
+ },
+ "100081": {
+  "slug": "100081-kv-kortrijk",
+  "name": "KV Kortrijk",
+  "aliases": [],
+  "league": "4"
+ },
+ "110724": {
+  "slug": "110724-kv-mechelen",
+  "name": "KV Mechelen",
+  "aliases": [],
+  "league": "4"
+ },
+ "681": {
+  "slug": "681-kvc-westerlo",
+  "name": "KVC Westerlo",
+  "aliases": [],
+  "league": "4"
+ },
+ "697": {
+  "slug": "697-la-galaxy",
+  "name": "LA Galaxy",
+  "aliases": [],
+  "league": "39"
+ },
+ "112996": {
+  "slug": "112996-lafc",
+  "name": "LAFC",
+  "aliases": [
+   "Los Angeles FC"
+  ],
+  "league": "39"
+ },
+ "110395": {
+  "slug": "110395-lanus",
+  "name": "Lanús",
+  "aliases": [
+   "CA Lanús"
+  ],
+  "league": "353"
+ },
+ "252": {
+  "slug": "252-lask",
+  "name": "LASK",
+  "aliases": [],
+  "league": "80"
+ },
+ "1862": {
+  "slug": "1862-lausanne-sport",
+  "name": "Lausanne-Sport",
+  "aliases": [],
+  "league": "189"
+ },
+ "1814": {
+  "slug": "1814-laval-mfc",
+  "name": "Laval MFC",
+  "aliases": [],
+  "league": "17"
+ },
+ "110986": {
+  "slug": "110986-ldu-quito",
+  "name": "LDU Quito",
+  "aliases": [],
+  "league": "1003"
+ },
+ "1739": {
+  "slug": "1739-le-mans-fc",
+  "name": "Le Mans FC",
+  "aliases": [],
+  "league": "16"
+ },
+ "873": {
+  "slug": "873-lech-poznan",
+  "name": "Lech Poznań",
+  "aliases": [],
+  "league": "66"
+ },
+ "111091": {
+  "slug": "111091-lechia-gdansk",
+  "name": "Lechia Gdańsk",
+  "aliases": [],
+  "league": "66"
+ },
+ "1871": {
+  "slug": "1871-legia-warszawa",
+  "name": "Legia Warszawa",
+  "aliases": [],
+  "league": "66"
+ },
+ "1853": {
+  "slug": "1853-levante-ud",
+  "name": "Levante UD",
+  "aliases": [],
+  "league": "53"
+ },
+ "1958": {
+  "slug": "1958-leyton-orient",
+  "name": "Leyton Orient",
+  "aliases": [],
+  "league": "60"
+ },
+ "132139": {
+  "slug": "132139-liaoning-fc",
+  "name": "Liaoning FC",
+  "aliases": [],
+  "league": "2012"
+ },
+ "111008": {
+  "slug": "111008-libertad",
+  "name": "Libertad",
+  "aliases": [],
+  "league": "1003"
+ },
+ "299": {
+  "slug": "299-lillestrom-sk",
+  "name": "Lillestrøm SK",
+  "aliases": [],
+  "league": "41"
+ },
+ "149": {
+  "slug": "149-lincoln-city",
+  "name": "Lincoln City",
+  "aliases": [],
+  "league": "14"
+ },
+ "621": {
+  "slug": "621-livingston",
+  "name": "Livingston",
+  "aliases": [],
+  "league": "50"
+ },
+ "132629": {
+  "slug": "132629-logrono-united",
+  "name": "Logroño United",
+  "aliases": [],
+  "league": "2222"
+ },
+ "37": {
+  "slug": "37-lommel-sk",
+  "name": "Lommel SK",
+  "aliases": [],
+  "league": "4"
+ },
+ "132176": {
+  "slug": "132176-london-city",
+  "name": "London City",
+  "aliases": [
+   "London City Lionesses"
+  ],
+  "league": "2216"
+ },
+ "65": {
+  "slug": "65-losc",
+  "name": "LOSC",
+  "aliases": [
+   "LOSC Lille"
+  ],
+  "league": "16"
+ },
+ "1923": {
+  "slug": "1923-luton-town",
+  "name": "Luton Town",
+  "aliases": [],
+  "league": "60"
+ },
+ "15001": {
+  "slug": "15001-lyngby-bk",
+  "name": "Lyngby BK",
+  "aliases": [],
+  "league": "1"
+ },
+ "23": {
+  "slug": "23-mgladbach",
+  "name": "M'gladbach",
+  "aliases": [
+   "Borussia M'gladbach"
+  ],
+  "league": "19"
+ },
+ "114578": {
+  "slug": "114578-macara",
+  "name": "Macará",
+  "aliases": [],
+  "league": "1014"
+ },
+ "114604": {
+  "slug": "114604-macarthur-fc",
+  "name": "Macarthur FC",
+  "aliases": [],
+  "league": "351"
+ },
+ "116334": {
+  "slug": "116334-madrid-cff",
+  "name": "Madrid CFF",
+  "aliases": [],
+  "league": "2222"
+ },
+ "573": {
+  "slug": "573-malaga-cf",
+  "name": "Málaga CF",
+  "aliases": [],
+  "league": "53"
+ },
+ "320": {
+  "slug": "320-malmo-ff",
+  "name": "Malmö FF",
+  "aliases": [],
+  "league": "56"
+ },
+ "1940": {
+  "slug": "1940-mansfield-town",
+  "name": "Mansfield Town",
+  "aliases": [],
+  "league": "60"
+ },
+ "111433": {
+  "slug": "111433-mantova",
+  "name": "Mantova",
+  "aliases": [],
+  "league": "32"
+ },
+ "1893": {
+  "slug": "1893-maritimo-m",
+  "name": "Marítimo M.",
+  "aliases": [
+   "CS Marítimo"
+  ],
+  "league": "308"
+ },
+ "114628": {
+  "slug": "114628-meizhou-hakka-fc",
+  "name": "Meizhou Hakka FC",
+  "aliases": [],
+  "league": "2012"
+ },
+ "111397": {
+  "slug": "111397-melb-victory",
+  "name": "Melb. Victory",
+  "aliases": [],
+  "league": "351"
+ },
+ "112224": {
+  "slug": "112224-melbourne-city",
+  "name": "Melbourne City",
+  "aliases": [],
+  "league": "351"
+ },
+ "113010": {
+  "slug": "113010-mexico",
+  "name": "Mexico",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1386": {
+  "slug": "1386-mexico",
+  "name": "Mexico",
+  "aliases": [],
+  "league": "78"
+ },
+ "101105": {
+  "slug": "101105-millonarios",
+  "name": "Millonarios",
+  "aliases": [],
+  "league": "1014"
+ },
+ "97": {
+  "slug": "97-millwall",
+  "name": "Millwall",
+  "aliases": [],
+  "league": "14"
+ },
+ "111138": {
+  "slug": "111138-minnesota-united",
+  "name": "Minnesota United",
+  "aliases": [],
+  "league": "39"
+ },
+ "111975": {
+  "slug": "111975-mirassol",
+  "name": "Mirassol",
+  "aliases": [],
+  "league": "1003"
+ },
+ "112072": {
+  "slug": "112072-mjallby-aif",
+  "name": "Mjällby AIF",
+  "aliases": [],
+  "league": "56"
+ },
+ "1798": {
+  "slug": "1798-mk-dons",
+  "name": "MK Dons",
+  "aliases": [],
+  "league": "60"
+ },
+ "1744": {
+  "slug": "1744-modena",
+  "name": "Modena",
+  "aliases": [],
+  "league": "32"
+ },
+ "111633": {
+  "slug": "111633-mohammedan-sc",
+  "name": "Mohammedan SC",
+  "aliases": [],
+  "league": "2149"
+ },
+ "113146": {
+  "slug": "113146-mohun-bagan-sg",
+  "name": "Mohun Bagan SG",
+  "aliases": [],
+  "league": "2149"
+ },
+ "417": {
+  "slug": "417-molde-fk",
+  "name": "Molde FK",
+  "aliases": [],
+  "league": "41"
+ },
+ "1032": {
+  "slug": "1032-monterrey",
+  "name": "Monterrey",
+  "aliases": [
+   "CF Monterrey"
+  ],
+  "league": "341"
+ },
+ "70": {
+  "slug": "70-montpellier",
+  "name": "Montpellier",
+  "aliases": [],
+  "league": "17"
+ },
+ "1900": {
+  "slug": "1900-moreirense-fc",
+  "name": "Moreirense FC",
+  "aliases": [],
+  "league": "308"
+ },
+ "111111": {
+  "slug": "111111-morocco",
+  "name": "Morocco",
+  "aliases": [],
+  "league": "78"
+ },
+ "83": {
+  "slug": "83-motherwell",
+  "name": "Motherwell",
+  "aliases": [],
+  "league": "50"
+ },
+ "111097": {
+  "slug": "111097-motor-lublin",
+  "name": "Motor Lublin",
+  "aliases": [],
+  "league": "66"
+ },
+ "1825": {
+  "slug": "1825-msv-duisburg",
+  "name": "MSV Duisburg",
+  "aliases": [],
+  "league": "2076"
+ },
+ "113300": {
+  "slug": "113300-mumbai-city-fc",
+  "name": "Mumbai City FC",
+  "aliases": [],
+  "league": "2149"
+ },
+ "114615": {
+  "slug": "114615-mushuc-runa",
+  "name": "Mushuc Runa",
+  "aliases": [],
+  "league": "1014"
+ },
+ "1910": {
+  "slug": "1910-nec-nijmegen",
+  "name": "N.E.C. Nijmegen",
+  "aliases": [],
+  "league": "10"
+ },
+ "1904": {
+  "slug": "1904-nac-breda",
+  "name": "NAC Breda",
+  "aliases": [],
+  "league": "10"
+ },
+ "1891": {
+  "slug": "1891-nacional",
+  "name": "Nacional",
+  "aliases": [
+   "CD Nacional"
+  ],
+  "league": "308"
+ },
+ "111325": {
+  "slug": "111325-nacional",
+  "name": "Nacional",
+  "aliases": [],
+  "league": "1003"
+ },
+ "112667": {
+  "slug": "112667-nacional-potosi",
+  "name": "Nacional Potosí",
+  "aliases": [],
+  "league": "1014"
+ },
+ "114162": {
+  "slug": "114162-nashville-sc",
+  "name": "Nashville SC",
+  "aliases": [],
+  "league": "39"
+ },
+ "116303": {
+  "slug": "116303-nc-courage",
+  "name": "NC Courage",
+  "aliases": [
+   "North Carolina Courage"
+  ],
+  "league": "2221"
+ },
+ "131798": {
+  "slug": "131798-neom-sc",
+  "name": "Neom SC",
+  "aliases": [],
+  "league": "350"
+ },
+ "113011": {
+  "slug": "113011-netherlands",
+  "name": "Netherlands",
+  "aliases": [],
+  "league": "2136"
+ },
+ "105035": {
+  "slug": "105035-netherlands",
+  "name": "Netherlands",
+  "aliases": [],
+  "league": "78"
+ },
+ "691": {
+  "slug": "691-new-england",
+  "name": "New England",
+  "aliases": [
+   "New England Revolution"
+  ],
+  "league": "39"
+ },
+ "112828": {
+  "slug": "112828-new-york-city-fc",
+  "name": "New York City FC",
+  "aliases": [],
+  "league": "39"
+ },
+ "111473": {
+  "slug": "111473-new-zealand",
+  "name": "New Zealand",
+  "aliases": [],
+  "league": "78"
+ },
+ "111398": {
+  "slug": "111398-newcastle-jets",
+  "name": "Newcastle Jets",
+  "aliases": [],
+  "league": "351"
+ },
+ "110396": {
+  "slug": "110396-newells",
+  "name": "Newell's",
+  "aliases": [
+   "Newell's Old Boys"
+  ],
+  "league": "353"
+ },
+ "112254": {
+  "slug": "112254-newport-county",
+  "name": "Newport County",
+  "aliases": [],
+  "league": "61"
+ },
+ "1930": {
+  "slug": "1930-northampton",
+  "name": "Northampton",
+  "aliases": [],
+  "league": "61"
+ },
+ "113040": {
+  "slug": "113040-northeast-united",
+  "name": "NorthEast United",
+  "aliases": [],
+  "league": "2149"
+ },
+ "110081": {
+  "slug": "110081-northern-ireland",
+  "name": "Northern Ireland",
+  "aliases": [],
+  "league": "78"
+ },
+ "1352": {
+  "slug": "1352-norway",
+  "name": "Norway",
+  "aliases": [],
+  "league": "78"
+ },
+ "113007": {
+  "slug": "113007-norway",
+  "name": "Norway",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1937": {
+  "slug": "1937-notts-county",
+  "name": "Notts County",
+  "aliases": [],
+  "league": "60"
+ },
+ "112116": {
+  "slug": "112116-ohiggins",
+  "name": "O'Higgins",
+  "aliases": [],
+  "league": "1014"
+ },
+ "272": {
+  "slug": "272-odense-bk",
+  "name": "Odense BK",
+  "aliases": [],
+  "league": "1"
+ },
+ "113257": {
+  "slug": "113257-odisha-fc",
+  "name": "Odisha FC",
+  "aliases": [],
+  "league": "2149"
+ },
+ "72": {
+  "slug": "72-ogc-nice",
+  "name": "OGC Nice",
+  "aliases": [],
+  "league": "16"
+ },
+ "100087": {
+  "slug": "100087-oh-leuven",
+  "name": "OH Leuven",
+  "aliases": [
+   "Oud-Heverlee Leuven"
+  ],
+  "league": "4"
+ },
+ "1920": {
+  "slug": "1920-oldham-athletic",
+  "name": "Oldham Athletic",
+  "aliases": [],
+  "league": "61"
+ },
+ "101108": {
+  "slug": "101108-olimpia",
+  "name": "Olimpia",
+  "aliases": [],
+  "league": "1014"
+ },
+ "280": {
+  "slug": "280-olympiacos-fc",
+  "name": "Olympiacos FC",
+  "aliases": [],
+  "league": "63"
+ },
+ "264": {
+  "slug": "264-omonia-fc",
+  "name": "Omonia FC",
+  "aliases": [
+   "Omonia Nicosia"
+  ],
+  "league": "2210"
+ },
+ "101106": {
+  "slug": "101106-once-caldas",
+  "name": "Once Caldas",
+  "aliases": [],
+  "league": "1014"
+ },
+ "706": {
+  "slug": "706-orgryte-is",
+  "name": "Örgryte IS",
+  "aliases": [],
+  "league": "56"
+ },
+ "112606": {
+  "slug": "112606-orlando-city",
+  "name": "Orlando City",
+  "aliases": [
+   "Orlando City SC"
+  ],
+  "league": "39"
+ },
+ "116307": {
+  "slug": "116307-orlando-pride",
+  "name": "Orlando Pride",
+  "aliases": [],
+  "league": "2221"
+ },
+ "1870": {
+  "slug": "1870-osters-if",
+  "name": "Osters IF",
+  "aliases": [],
+  "league": "56"
+ },
+ "1951": {
+  "slug": "1951-oxford-united",
+  "name": "Oxford United",
+  "aliases": [],
+  "league": "60"
+ },
+ "110912": {
+  "slug": "110912-padova",
+  "name": "Padova",
+  "aliases": [],
+  "league": "32"
+ },
+ "1843": {
+  "slug": "1843-palermo",
+  "name": "Palermo",
+  "aliases": [],
+  "league": "32"
+ },
+ "111328": {
+  "slug": "111328-palestino",
+  "name": "Palestino",
+  "aliases": [],
+  "league": "1014"
+ },
+ "383": {
+  "slug": "383-palmeiras",
+  "name": "Palmeiras",
+  "aliases": [],
+  "league": "1003"
+ },
+ "1884": {
+  "slug": "1884-panathinaikos",
+  "name": "Panathinaikos",
+  "aliases": [
+   "Panathinaikos FC"
+  ],
+  "league": "63"
+ },
+ "393": {
+  "slug": "393-paok-fc",
+  "name": "PAOK FC",
+  "aliases": [],
+  "league": "63"
+ },
+ "1375": {
+  "slug": "1375-paraguay",
+  "name": "Paraguay",
+  "aliases": [],
+  "league": "78"
+ },
+ "111817": {
+  "slug": "111817-paris-fc",
+  "name": "Paris FC",
+  "aliases": [],
+  "league": "16"
+ },
+ "50": {
+  "slug": "50-parma-calcio",
+  "name": "Parma Calcio",
+  "aliases": [],
+  "league": "31"
+ },
+ "132792": {
+  "slug": "132792-partners",
+  "name": "Partners",
+  "aliases": [],
+  "league": "2265"
+ },
+ "113307": {
+  "slug": "113307-partnerships",
+  "name": "Partnerships",
+  "aliases": [],
+  "league": "2265"
+ },
+ "115892": {
+  "slug": "115892-pathfinder",
+  "name": "Pathfinder",
+  "aliases": [],
+  "league": "350"
+ },
+ "110321": {
+  "slug": "110321-pau-fc",
+  "name": "Pau FC",
+  "aliases": [],
+  "league": "17"
+ },
+ "1914": {
+  "slug": "1914-pec-zwolle",
+  "name": "PEC Zwolle",
+  "aliases": [],
+  "league": "10"
+ },
+ "101110": {
+  "slug": "101110-penarol",
+  "name": "Peñarol",
+  "aliases": [],
+  "league": "1003"
+ },
+ "111399": {
+  "slug": "111399-perth-glory",
+  "name": "Perth Glory",
+  "aliases": [],
+  "league": "351"
+ },
+ "111108": {
+  "slug": "111108-peru",
+  "name": "Peru",
+  "aliases": [],
+  "league": "78"
+ },
+ "200": {
+  "slug": "200-pescara",
+  "name": "Pescara",
+  "aliases": [],
+  "league": "32"
+ },
+ "1938": {
+  "slug": "1938-peterborough",
+  "name": "Peterborough",
+  "aliases": [],
+  "league": "60"
+ },
+ "112372": {
+  "slug": "112372-pfc-ludogorets",
+  "name": "PFC Ludogorets",
+  "aliases": [],
+  "league": "2274"
+ },
+ "112134": {
+  "slug": "112134-philadelphia",
+  "name": "Philadelphia",
+  "aliases": [
+   "Philadelphia Union"
+  ],
+  "league": "39"
+ },
+ "111086": {
+  "slug": "111086-piast-gliwice",
+  "name": "Piast Gliwice",
+  "aliases": [],
+  "league": "66"
+ },
+ "110738": {
+  "slug": "110738-pisa",
+  "name": "Pisa",
+  "aliases": [],
+  "league": "32"
+ },
+ "112689": {
+  "slug": "112689-platense",
+  "name": "Platense",
+  "aliases": [
+   "Club Atlético Platense"
+  ],
+  "league": "353"
+ },
+ "1929": {
+  "slug": "1929-plymouth-argyle",
+  "name": "Plymouth Argyle",
+  "aliases": [],
+  "league": "60"
+ },
+ "110746": {
+  "slug": "110746-pogon-szczecin",
+  "name": "Pogoń Szczecin",
+  "aliases": [],
+  "league": "66"
+ },
+ "1474": {
+  "slug": "1474-pohang-steelers",
+  "name": "Pohang Steelers",
+  "aliases": [],
+  "league": "83"
+ },
+ "1353": {
+  "slug": "1353-poland",
+  "name": "Poland",
+  "aliases": [],
+  "league": "78"
+ },
+ "131877": {
+  "slug": "131877-poland",
+  "name": "Poland",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1928": {
+  "slug": "1928-port-vale",
+  "name": "Port Vale",
+  "aliases": [],
+  "league": "61"
+ },
+ "116302": {
+  "slug": "116302-portland-thorns",
+  "name": "Portland Thorns",
+  "aliases": [
+   "Portland Thorns FC"
+  ],
+  "league": "2221"
+ },
+ "111140": {
+  "slug": "111140-portland-timbers",
+  "name": "Portland Timbers",
+  "aliases": [],
+  "league": "39"
+ },
+ "1790": {
+  "slug": "1790-portsmouth",
+  "name": "Portsmouth",
+  "aliases": [],
+  "league": "14"
+ },
+ "115682": {
+  "slug": "115682-portugal",
+  "name": "Portugal",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1354": {
+  "slug": "1354-portugal",
+  "name": "Portugal",
+  "aliases": [],
+  "league": "78"
+ },
+ "1801": {
+  "slug": "1801-preston",
+  "name": "Preston",
+  "aliases": [
+   "Preston North End"
+  ],
+  "league": "14"
+ },
+ "531": {
+  "slug": "531-preussen-munster",
+  "name": "Preußen Münster",
+  "aliases": [],
+  "league": "2076"
+ },
+ "114611": {
+  "slug": "114611-puerto-cabello",
+  "name": "Puerto Cabello",
+  "aliases": [],
+  "league": "1014"
+ },
+ "1881": {
+  "slug": "1881-pumas",
+  "name": "Pumas",
+  "aliases": [
+   "Pumas UNAM"
+  ],
+  "league": "341"
+ },
+ "115202": {
+  "slug": "115202-punjab-fc",
+  "name": "Punjab FC",
+  "aliases": [],
+  "league": "2149"
+ },
+ "113888": {
+  "slug": "113888-qarabag-fk",
+  "name": "Qarabağ FK",
+  "aliases": [],
+  "league": "2244"
+ },
+ "111527": {
+  "slug": "111527-qatar",
+  "name": "Qatar",
+  "aliases": [],
+  "league": "78"
+ },
+ "131173": {
+  "slug": "131173-qingdao-hainiu",
+  "name": "Qingdao Hainiu",
+  "aliases": [],
+  "league": "2012"
+ },
+ "131488": {
+  "slug": "131488-qingdao-w-coast",
+  "name": "Qingdao W. Coast",
+  "aliases": [],
+  "league": "2012"
+ },
+ "15": {
+  "slug": "15-qpr",
+  "name": "QPR",
+  "aliases": [
+   "Queens Park Rangers"
+  ],
+  "league": "14"
+ },
+ "110150": {
+  "slug": "110150-queretaro-fc",
+  "name": "Querétaro FC",
+  "aliases": [],
+  "league": "341"
+ },
+ "110827": {
+  "slug": "110827-r-oviedo",
+  "name": "R. Oviedo",
+  "aliases": [],
+  "league": "54"
+ },
+ "456": {
+  "slug": "456-r-racing-club",
+  "name": "R. Racing Club",
+  "aliases": [
+   "Real Racing Club"
+  ],
+  "league": "53"
+ },
+ "459": {
+  "slug": "459-r-sporting",
+  "name": "R. Sporting",
+  "aliases": [],
+  "league": "54"
+ },
+ "2014": {
+  "slug": "2014-r-union-st-g",
+  "name": "R. Union St.-G.",
+  "aliases": [
+   "Royale Union Saint-Gilloise"
+  ],
+  "league": "4"
+ },
+ "462": {
+  "slug": "462-r-valladolid-cf",
+  "name": "R. Valladolid CF",
+  "aliases": [],
+  "league": "54"
+ },
+ "132231": {
+  "slug": "132231-raal-la-louviere",
+  "name": "RAAL La Louvière",
+  "aliases": [],
+  "league": "4"
+ },
+ "116308": {
+  "slug": "116308-rac-louisville",
+  "name": "Rac. Louisville",
+  "aliases": [
+   "Racing Louisville"
+  ],
+  "league": "2221"
+ },
+ "101085": {
+  "slug": "101085-racing-club",
+  "name": "Racing Club",
+  "aliases": [],
+  "league": "353"
+ },
+ "112615": {
+  "slug": "112615-racing-club",
+  "name": "Racing Club",
+  "aliases": [],
+  "league": "1014"
+ },
+ "111088": {
+  "slug": "111088-radomiak-radom",
+  "name": "Radomiak Radom",
+  "aliases": [],
+  "league": "66"
+ },
+ "114326": {
+  "slug": "114326-rakow",
+  "name": "Raków",
+  "aliases": [],
+  "league": "66"
+ },
+ "1786": {
+  "slug": "1786-randers-fc",
+  "name": "Randers FC",
+  "aliases": [],
+  "league": "1"
+ },
+ "480": {
+  "slug": "480-rayo-vallecano",
+  "name": "Rayo Vallecano",
+  "aliases": [],
+  "league": "53"
+ },
+ "112472": {
+  "slug": "112472-rb-bragantino",
+  "name": "RB Bragantino",
+  "aliases": [],
+  "league": "1014"
+ },
+ "112172": {
+  "slug": "112172-rb-leipzig",
+  "name": "RB Leipzig",
+  "aliases": [],
+  "league": "19"
+ },
+ "191": {
+  "slug": "191-rb-salzburg",
+  "name": "RB Salzburg",
+  "aliases": [
+   "Red Bull Salzburg"
+  ],
+  "league": "80"
+ },
+ "242": {
+  "slug": "242-rc-deportivo",
+  "name": "RC Deportivo",
+  "aliases": [
+   "Deportivo de A Coruña"
+  ],
+  "league": "53"
+ },
+ "64": {
+  "slug": "64-rc-lens",
+  "name": "RC Lens",
+  "aliases": [],
+  "league": "16"
+ },
+ "452": {
+  "slug": "452-rcd-espanyol",
+  "name": "RCD Espanyol",
+  "aliases": [],
+  "league": "53"
+ },
+ "453": {
+  "slug": "453-rcd-mallorca",
+  "name": "RCD Mallorca",
+  "aliases": [],
+  "league": "54"
+ },
+ "1793": {
+  "slug": "1793-reading",
+  "name": "Reading",
+  "aliases": [],
+  "league": "60"
+ },
+ "449": {
+  "slug": "449-real-betis",
+  "name": "Real Betis",
+  "aliases": [],
+  "league": "53"
+ },
+ "111065": {
+  "slug": "111065-real-salt-lake",
+  "name": "Real Salt Lake",
+  "aliases": [],
+  "league": "39"
+ },
+ "457": {
+  "slug": "457-real-sociedad",
+  "name": "Real Sociedad",
+  "aliases": [],
+  "league": "53"
+ },
+ "110711": {
+  "slug": "110711-real-sociedad-b",
+  "name": "Real Sociedad B",
+  "aliases": [],
+  "league": "54"
+ },
+ "244": {
+  "slug": "244-real-zaragoza",
+  "name": "Real Zaragoza",
+  "aliases": [],
+  "league": "54"
+ },
+ "131826": {
+  "slug": "131826-recoleta",
+  "name": "Recoleta",
+  "aliases": [],
+  "league": "1014"
+ },
+ "689": {
+  "slug": "689-red-bulls",
+  "name": "Red Bulls",
+  "aliases": [
+   "New York Red Bulls"
+  ],
+  "league": "39"
+ },
+ "111273": {
+  "slug": "111273-red-star-fc",
+  "name": "Red Star FC",
+  "aliases": [],
+  "league": "17"
+ },
+ "110740": {
+  "slug": "110740-reggiana",
+  "name": "Reggiana",
+  "aliases": [],
+  "league": "32"
+ },
+ "744": {
+  "slug": "744-rio-ave-fc",
+  "name": "Rio Ave FC",
+  "aliases": [],
+  "league": "308"
+ },
+ "1876": {
+  "slug": "1876-river-plate",
+  "name": "River Plate",
+  "aliases": [],
+  "league": "353"
+ },
+ "101037": {
+  "slug": "101037-rizespor",
+  "name": "Rizespor",
+  "aliases": [
+   "Çaykur Rizespor"
+  ],
+  "league": "68"
+ },
+ "1955": {
+  "slug": "1955-rochdale",
+  "name": "Rochdale",
+  "aliases": [],
+  "league": "61"
+ },
+ "111659": {
+  "slug": "111659-rodez-af",
+  "name": "Rodez AF",
+  "aliases": [],
+  "league": "17"
+ },
+ "1356": {
+  "slug": "1356-romania",
+  "name": "Romania",
+  "aliases": [],
+  "league": "78"
+ },
+ "110580": {
+  "slug": "110580-rosario-central",
+  "name": "Rosario Central ",
+  "aliases": [],
+  "league": "353"
+ },
+ "298": {
+  "slug": "298-rosenborg-bk",
+  "name": "Rosenborg BK",
+  "aliases": [],
+  "league": "41"
+ },
+ "526": {
+  "slug": "526-rot-weiss-essen",
+  "name": "Rot-Weiss Essen",
+  "aliases": [],
+  "league": "2076"
+ },
+ "1797": {
+  "slug": "1797-rotherham-utd",
+  "name": "Rotherham Utd",
+  "aliases": [],
+  "league": "61"
+ },
+ "230": {
+  "slug": "230-royal-antwerp-fc",
+  "name": "Royal Antwerp FC",
+  "aliases": [],
+  "league": "4"
+ },
+ "229": {
+  "slug": "229-rsc-anderlecht",
+  "name": "RSC Anderlecht",
+  "aliases": [],
+  "league": "4"
+ },
+ "111379": {
+  "slug": "111379-s-grossaspach",
+  "name": "S. Großaspach",
+  "aliases": [],
+  "league": "2076"
+ },
+ "523": {
+  "slug": "523-saarbrucken",
+  "name": "Saarbrücken",
+  "aliases": [],
+  "league": "2076"
+ },
+ "113926": {
+  "slug": "113926-salford-city",
+  "name": "Salford City",
+  "aliases": [],
+  "league": "61"
+ },
+ "1837": {
+  "slug": "1837-sampdoria",
+  "name": "Sampdoria",
+  "aliases": [],
+  "league": "32"
+ },
+ "748": {
+  "slug": "748-samsunspor",
+  "name": "Samsunspor",
+  "aliases": [],
+  "league": "68"
+ },
+ "131795": {
+  "slug": "131795-san-antonio",
+  "name": "San Antonio",
+  "aliases": [],
+  "league": "1003"
+ },
+ "131439": {
+  "slug": "131439-san-diego-fc",
+  "name": "San Diego FC",
+  "aliases": [],
+  "league": "39"
+ },
+ "116312": {
+  "slug": "116312-san-diego-wave",
+  "name": "San Diego Wave",
+  "aliases": [
+   "San Diego Wave FC"
+  ],
+  "league": "2221"
+ },
+ "1013": {
+  "slug": "1013-san-lorenzo",
+  "name": "San Lorenzo",
+  "aliases": [],
+  "league": "353"
+ },
+ "111713": {
+  "slug": "111713-san-martin",
+  "name": "San Martin",
+  "aliases": [],
+  "league": "353"
+ },
+ "1757": {
+  "slug": "1757-sandefjord",
+  "name": "Sandefjord",
+  "aliases": [],
+  "league": "41"
+ },
+ "1438": {
+  "slug": "1438-santa-clara",
+  "name": "Santa Clara",
+  "aliases": [],
+  "league": "308"
+ },
+ "1053": {
+  "slug": "1053-santos",
+  "name": "Santos",
+  "aliases": [],
+  "league": "1014"
+ },
+ "110144": {
+  "slug": "110144-santos-laguna",
+  "name": "Santos Laguna",
+  "aliases": [],
+  "league": "341"
+ },
+ "598": {
+  "slug": "598-sao-paulo",
+  "name": "São Paulo",
+  "aliases": [],
+  "league": "1014"
+ },
+ "112713": {
+  "slug": "112713-sarmiento",
+  "name": "Sarmiento",
+  "aliases": [],
+  "league": "353"
+ },
+ "112199": {
+  "slug": "112199-sarpsborg-08",
+  "name": "Sarpsborg 08",
+  "aliases": [],
+  "league": "41"
+ },
+ "111974": {
+  "slug": "111974-sassuolo",
+  "name": "Sassuolo",
+  "aliases": [],
+  "league": "31"
+ },
+ "111114": {
+  "slug": "111114-saudi-arabia",
+  "name": "Saudi Arabia",
+  "aliases": [],
+  "league": "78"
+ },
+ "781": {
+  "slug": "781-sc-austria",
+  "name": "SC Austria",
+  "aliases": [],
+  "league": "80"
+ },
+ "58": {
+  "slug": "58-sc-bastia",
+  "name": "SC Bastia",
+  "aliases": [],
+  "league": "17"
+ },
+ "1896": {
+  "slug": "1896-sc-braga",
+  "name": "SC Braga",
+  "aliases": [
+   "Sporting Braga"
+  ],
+  "league": "308"
+ },
+ "647": {
+  "slug": "647-sc-cambuur",
+  "name": "SC Cambuur",
+  "aliases": [],
+  "league": "10"
+ },
+ "113301": {
+  "slug": "113301-sc-delhi",
+  "name": "SC Delhi",
+  "aliases": [],
+  "league": "2149"
+ },
+ "25": {
+  "slug": "25-sc-freiburg",
+  "name": "SC Freiburg",
+  "aliases": [],
+  "league": "19"
+ },
+ "1913": {
+  "slug": "1913-sc-heerenveen",
+  "name": "sc Heerenveen",
+  "aliases": [],
+  "league": "10"
+ },
+ "110072": {
+  "slug": "110072-sc-otelul-galati",
+  "name": "SC Oțelul Galați",
+  "aliases": [],
+  "league": "330"
+ },
+ "10030": {
+  "slug": "10030-sc-paderborn-07",
+  "name": "SC Paderborn 07",
+  "aliases": [],
+  "league": "19"
+ },
+ "110501": {
+  "slug": "110501-sc-verl",
+  "name": "SC Verl",
+  "aliases": [],
+  "league": "2076"
+ },
+ "1359": {
+  "slug": "1359-scotland",
+  "name": "Scotland",
+  "aliases": [],
+  "league": "78"
+ },
+ "113984": {
+  "slug": "113984-scotland",
+  "name": "Scotland",
+  "aliases": [],
+  "league": "2136"
+ },
+ "15009": {
+  "slug": "15009-scr-altach",
+  "name": "SCR Altach",
+  "aliases": [],
+  "league": "80"
+ },
+ "467": {
+  "slug": "467-sd-eibar",
+  "name": "SD Eibar",
+  "aliases": [],
+  "league": "54"
+ },
+ "110839": {
+  "slug": "110839-sd-huesca",
+  "name": "SD Huesca",
+  "aliases": [],
+  "league": "54"
+ },
+ "116300": {
+  "slug": "116300-seattle-reign",
+  "name": "Seattle Reign",
+  "aliases": [
+   "Seattle Reign FC"
+  ],
+  "league": "2221"
+ },
+ "113378": {
+  "slug": "113378-sepsi-osk",
+  "name": "Sepsi OSK",
+  "aliases": [],
+  "league": "330"
+ },
+ "324": {
+  "slug": "324-servette-fc",
+  "name": "Servette FC",
+  "aliases": [],
+  "league": "189"
+ },
+ "481": {
+  "slug": "481-sevilla-fc",
+  "name": "Sevilla FC",
+  "aliases": [],
+  "league": "53"
+ },
+ "116001": {
+  "slug": "116001-sgs-essen",
+  "name": "SGS Essen",
+  "aliases": [],
+  "league": "2215"
+ },
+ "101059": {
+  "slug": "101059-shakhtar-donetsk",
+  "name": "Shakhtar Donetsk",
+  "aliases": [],
+  "league": "332"
+ },
+ "306": {
+  "slug": "306-shamrock-rovers",
+  "name": "Shamrock Rovers",
+  "aliases": [],
+  "league": "65"
+ },
+ "111724": {
+  "slug": "111724-shandong-taishan",
+  "name": "Shandong Taishan",
+  "aliases": [],
+  "league": "2012"
+ },
+ "112540": {
+  "slug": "112540-shanghai-port-fc",
+  "name": "Shanghai Port FC",
+  "aliases": [],
+  "league": "2012"
+ },
+ "110955": {
+  "slug": "110955-shanghai-shenhua",
+  "name": "Shanghai Shenhua",
+  "aliases": [],
+  "league": "2012"
+ },
+ "1794": {
+  "slug": "1794-sheffield-utd",
+  "name": "Sheffield Utd",
+  "aliases": [
+   "Sheffield United"
+  ],
+  "league": "14"
+ },
+ "1807": {
+  "slug": "1807-sheffield-wed",
+  "name": "Sheffield Wed",
+  "aliases": [],
+  "league": "60"
+ },
+ "834": {
+  "slug": "834-shelbourne",
+  "name": "Shelbourne",
+  "aliases": [],
+  "league": "65"
+ },
+ "127": {
+  "slug": "127-shrewsbury",
+  "name": "Shrewsbury",
+  "aliases": [],
+  "league": "61"
+ },
+ "270": {
+  "slug": "270-silkeborg-if",
+  "name": "Silkeborg IF",
+  "aliases": [],
+  "league": "1"
+ },
+ "680": {
+  "slug": "680-sint-truiden",
+  "name": "Sint-Truiden",
+  "aliases": [
+   "Sint-Truidense VV"
+  ],
+  "league": "4"
+ },
+ "111928": {
+  "slug": "111928-sj-earthquakes",
+  "name": "SJ Earthquakes",
+  "aliases": [
+   "San Jose Earthquakes"
+  ],
+  "league": "39"
+ },
+ "110913": {
+  "slug": "110913-sk-beveren",
+  "name": "SK Beveren",
+  "aliases": [],
+  "league": "4"
+ },
+ "919": {
+  "slug": "919-sk-brann",
+  "name": "SK Brann",
+  "aliases": [],
+  "league": "41"
+ },
+ "254": {
+  "slug": "254-sk-rapid",
+  "name": "SK Rapid",
+  "aliases": [],
+  "league": "80"
+ },
+ "209": {
+  "slug": "209-sk-sturm-graz",
+  "name": "SK Sturm Graz",
+  "aliases": [],
+  "league": "80"
+ },
+ "111092": {
+  "slug": "111092-slask-wroclaw",
+  "name": "Śląsk Wrocław",
+  "aliases": [],
+  "league": "66"
+ },
+ "266": {
+  "slug": "266-slavia-praha",
+  "name": "Slavia Praha",
+  "aliases": [
+   "SK Slavia Praha"
+  ],
+  "league": "319"
+ },
+ "563": {
+  "slug": "563-sligo-rovers",
+  "name": "Sligo Rovers",
+  "aliases": [],
+  "league": "65"
+ },
+ "1447": {
+  "slug": "1447-sonderjyske",
+  "name": "Sønderjyske",
+  "aliases": [],
+  "league": "1"
+ },
+ "111144": {
+  "slug": "111144-sounders-fc",
+  "name": "Sounders FC",
+  "aliases": [
+   "Seattle Sounders FC"
+  ],
+  "league": "39"
+ },
+ "670": {
+  "slug": "670-sp-charleroi",
+  "name": "Sp. Charleroi",
+  "aliases": [
+   "RC Sporting Charleroi"
+  ],
+  "league": "4"
+ },
+ "1362": {
+  "slug": "1362-spain",
+  "name": "Spain",
+  "aliases": [],
+  "league": "78"
+ },
+ "113012": {
+  "slug": "113012-spain",
+  "name": "Spain",
+  "aliases": [],
+  "league": "2136"
+ },
+ "267": {
+  "slug": "267-sparta-praha",
+  "name": "Sparta Praha",
+  "aliases": [
+   "AC Sparta Praha"
+  ],
+  "league": "319"
+ },
+ "100646": {
+  "slug": "100646-sparta-rotterdam",
+  "name": "Sparta Rotterdam",
+  "aliases": [],
+  "league": "10"
+ },
+ "113974": {
+  "slug": "113974-spezia",
+  "name": "Spezia",
+  "aliases": [],
+  "league": "32"
+ },
+ "111013": {
+  "slug": "111013-sporting-cristal",
+  "name": "Sporting Cristal",
+  "aliases": [],
+  "league": "1003"
+ },
+ "696": {
+  "slug": "696-sporting-kc",
+  "name": "Sporting KC",
+  "aliases": [
+   "Sporting Kansas City"
+  ],
+  "league": "39"
+ },
+ "111006": {
+  "slug": "111006-sportivo-luqueno",
+  "name": "Sportivo Luqueño",
+  "aliases": [],
+  "league": "1014"
+ },
+ "110907": {
+  "slug": "110907-ss-arezzo",
+  "name": "SS Arezzo",
+  "aliases": [],
+  "league": "32"
+ },
+ "112124": {
+  "slug": "112124-ss-juve-stabia",
+  "name": "SS Juve Stabia",
+  "aliases": [],
+  "league": "32"
+ },
+ "115841": {
+  "slug": "115841-ss-lazio",
+  "name": "SS Lazio",
+  "aliases": [],
+  "league": "31"
+ },
+ "110176": {
+  "slug": "110176-ssv-ulm-1846",
+  "name": "SSV Ulm 1846",
+  "aliases": [],
+  "league": "2076"
+ },
+ "100804": {
+  "slug": "100804-st-johnstone",
+  "name": "St. Johnstone",
+  "aliases": [],
+  "league": "50"
+ },
+ "113018": {
+  "slug": "113018-st-louis-city-sc",
+  "name": "St. Louis CITY SC",
+  "aliases": [],
+  "league": "39"
+ },
+ "100805": {
+  "slug": "100805-st-mirren",
+  "name": "St. Mirren",
+  "aliases": [],
+  "league": "50"
+ },
+ "423": {
+  "slug": "423-st-pats",
+  "name": "St. Pats",
+  "aliases": [],
+  "league": "65"
+ },
+ "378": {
+  "slug": "378-stade-brestois-29",
+  "name": "Stade Brestois 29",
+  "aliases": [],
+  "league": "16"
+ },
+ "379": {
+  "slug": "379-stade-de-reims",
+  "name": "Stade de Reims",
+  "aliases": [],
+  "league": "17"
+ },
+ "74": {
+  "slug": "74-stade-rennais-fc",
+  "name": "Stade Rennais FC",
+  "aliases": [],
+  "league": "16"
+ },
+ "232": {
+  "slug": "232-standard-liege",
+  "name": "Standard Liège",
+  "aliases": [],
+  "league": "4"
+ },
+ "361": {
+  "slug": "361-stevenage",
+  "name": "Stevenage",
+  "aliases": [],
+  "league": "60"
+ },
+ "1931": {
+  "slug": "1931-stockport",
+  "name": "Stockport",
+  "aliases": [],
+  "league": "60"
+ },
+ "1806": {
+  "slug": "1806-stoke-city",
+  "name": "Stoke City",
+  "aliases": [],
+  "league": "14"
+ },
+ "76": {
+  "slug": "76-strasbourg",
+  "name": "Strasbourg",
+  "aliases": [
+   "RC Strasbourg"
+  ],
+  "league": "16"
+ },
+ "922": {
+  "slug": "922-stromsgodset-if",
+  "name": "Strømsgodset IF",
+  "aliases": [],
+  "league": "41"
+ },
+ "112494": {
+  "slug": "112494-sudtirol",
+  "name": "Südtirol",
+  "aliases": [],
+  "league": "32"
+ },
+ "112558": {
+  "slug": "112558-suwon-fc",
+  "name": "Suwon FC",
+  "aliases": [],
+  "league": "83"
+ },
+ "110502": {
+  "slug": "110502-sv-darmstadt-98",
+  "name": "SV Darmstadt 98",
+  "aliases": [],
+  "league": "20"
+ },
+ "580": {
+  "slug": "580-sv-elversberg",
+  "name": "SV Elversberg",
+  "aliases": [
+   "SV 07 Elversberg"
+  ],
+  "league": "19"
+ },
+ "110597": {
+  "slug": "110597-sv-meppen",
+  "name": "SV Meppen",
+  "aliases": [],
+  "league": "2076"
+ },
+ "780": {
+  "slug": "780-sv-oberbank-ried",
+  "name": "SV Oberbank Ried",
+  "aliases": [],
+  "league": "80"
+ },
+ "110532": {
+  "slug": "110532-sv-waldhof",
+  "name": "SV Waldhof",
+  "aliases": [],
+  "league": "2076"
+ },
+ "38": {
+  "slug": "38-sv-werder-bremen",
+  "name": "SV Werder Bremen",
+  "aliases": [],
+  "league": "19"
+ },
+ "1960": {
+  "slug": "1960-swansea-city",
+  "name": "Swansea City",
+  "aliases": [],
+  "league": "14"
+ },
+ "113008": {
+  "slug": "113008-sweden",
+  "name": "Sweden",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1363": {
+  "slug": "1363-sweden",
+  "name": "Sweden",
+  "aliases": [],
+  "league": "78"
+ },
+ "1934": {
+  "slug": "1934-swindon-town",
+  "name": "Swindon Town",
+  "aliases": [],
+  "league": "61"
+ },
+ "1364": {
+  "slug": "1364-switzerland",
+  "name": "Switzerland",
+  "aliases": [],
+  "league": "78"
+ },
+ "111400": {
+  "slug": "111400-sydney-fc",
+  "name": "Sydney FC",
+  "aliases": [],
+  "league": "351"
+ },
+ "131487": {
+  "slug": "131487-sz-peng-city",
+  "name": "SZ Peng City",
+  "aliases": [],
+  "league": "2012"
+ },
+ "112670": {
+  "slug": "112670-talleres",
+  "name": "Talleres",
+  "aliases": [
+   "CA Talleres"
+  ],
+  "league": "353"
+ },
+ "100638": {
+  "slug": "100638-telstar",
+  "name": "Telstar",
+  "aliases": [
+   "SC Telstar"
+  ],
+  "league": "10"
+ },
+ "111774": {
+  "slug": "111774-tianjin-jmt-fc",
+  "name": "Tianjin JMT FC",
+  "aliases": [],
+  "league": "2012"
+ },
+ "111715": {
+  "slug": "111715-tigre",
+  "name": "Tigre",
+  "aliases": [],
+  "league": "353"
+ },
+ "1882": {
+  "slug": "1882-toluca-fc",
+  "name": "Toluca FC",
+  "aliases": [
+   "CD Toluca"
+  ],
+  "league": "341"
+ },
+ "54": {
+  "slug": "54-torino-fc",
+  "name": "Torino FC",
+  "aliases": [],
+  "league": "31"
+ },
+ "111651": {
+  "slug": "111651-toronto-fc",
+  "name": "Toronto FC",
+  "aliases": [],
+  "league": "39"
+ },
+ "1809": {
+  "slug": "1809-toulouse-fc",
+  "name": "Toulouse FC",
+  "aliases": [],
+  "league": "16"
+ },
+ "436": {
+  "slug": "436-trabzonspor",
+  "name": "Trabzonspor",
+  "aliases": [],
+  "league": "68"
+ },
+ "15048": {
+  "slug": "15048-tranmere-rovers",
+  "name": "Tranmere Rovers",
+  "aliases": [],
+  "league": "61"
+ },
+ "418": {
+  "slug": "418-tromso-il",
+  "name": "Tromsø IL",
+  "aliases": [],
+  "league": "41"
+ },
+ "10029": {
+  "slug": "10029-tsg-hoffenheim",
+  "name": "TSG Hoffenheim",
+  "aliases": [],
+  "league": "19"
+ },
+ "110685": {
+  "slug": "110685-tsg-hoffenheim-ii",
+  "name": "TSG Hoffenheim II",
+  "aliases": [],
+  "league": "2076"
+ },
+ "2017": {
+  "slug": "2017-tsv-hartberg",
+  "name": "TSV Hartberg",
+  "aliases": [],
+  "league": "80"
+ },
+ "110678": {
+  "slug": "110678-tsv-havelse",
+  "name": "TSV Havelse",
+  "aliases": [],
+  "league": "2076"
+ },
+ "1365": {
+  "slug": "1365-turkiye",
+  "name": "Türkiye",
+  "aliases": [],
+  "league": "78"
+ },
+ "114581": {
+  "slug": "114581-u-catolica",
+  "name": "U. Católica",
+  "aliases": [],
+  "league": "1014"
+ },
+ "15029": {
+  "slug": "15029-u-de-chile",
+  "name": "U. de Chile",
+  "aliases": [],
+  "league": "1003"
+ },
+ "115693": {
+  "slug": "115693-ucv-fc",
+  "name": "UCV FC",
+  "aliases": [],
+  "league": "1003"
+ },
+ "1861": {
+  "slug": "1861-ud-almeria",
+  "name": "UD Almería",
+  "aliases": [],
+  "league": "54"
+ },
+ "472": {
+  "slug": "472-ud-las-palmas",
+  "name": "UD Las Palmas",
+  "aliases": [],
+  "league": "54"
+ },
+ "55": {
+  "slug": "55-udinese-calcio",
+  "name": "Udinese Calcio",
+  "aliases": [],
+  "league": "31"
+ },
+ "1366": {
+  "slug": "1366-ukraine",
+  "name": "Ukraine",
+  "aliases": [],
+  "league": "78"
+ },
+ "1473": {
+  "slug": "1473-ulsan-hd-fc",
+  "name": "Ulsan HD FC",
+  "aliases": [],
+  "league": "83"
+ },
+ "110975": {
+  "slug": "110975-uni-catolica",
+  "name": "Uni. Católica",
+  "aliases": [],
+  "league": "1003"
+ },
+ "111716": {
+  "slug": "111716-union",
+  "name": "Unión",
+  "aliases": [
+   "Club Atlético Unión de Santa Fe"
+  ],
+  "league": "353"
+ },
+ "1831": {
+  "slug": "1831-union-berlin",
+  "name": "Union Berlin",
+  "aliases": [
+   "1. FC Union Berlin"
+  ],
+  "league": "19"
+ },
+ "110977": {
+  "slug": "110977-union-espanola",
+  "name": "Unión Española",
+  "aliases": [],
+  "league": "1014"
+ },
+ "131459": {
+  "slug": "131459-unirea-slobozia",
+  "name": "Unirea Slobozia",
+  "aliases": [],
+  "league": "330"
+ },
+ "113009": {
+  "slug": "113009-united-states",
+  "name": "United States",
+  "aliases": [],
+  "league": "2136"
+ },
+ "1387": {
+  "slug": "1387-united-states",
+  "name": "United States",
+  "aliases": [],
+  "league": "78"
+ },
+ "132681": {
+  "slug": "132681-united-tigers-sc",
+  "name": "United Tigers SC",
+  "aliases": [],
+  "league": "2149"
+ },
+ "308": {
+  "slug": "308-univ-craiova",
+  "name": "Univ. Craiova",
+  "aliases": [
+   "Universitatea Craiova"
+  ],
+  "league": "330"
+ },
+ "111014": {
+  "slug": "111014-universitario",
+  "name": "Universitario",
+  "aliases": [],
+  "league": "1003"
+ },
+ "131524": {
+  "slug": "131524-unknown-131524",
+  "name": "Unknown 131524",
+  "aliases": [],
+  "league": "78"
+ },
+ "131527": {
+  "slug": "131527-unknown-131527",
+  "name": "Unknown 131527",
+  "aliases": [],
+  "league": "78"
+ },
+ "131532": {
+  "slug": "131532-unknown-131532",
+  "name": "Unknown 131532",
+  "aliases": [],
+  "league": "78"
+ },
+ "131533": {
+  "slug": "131533-unknown-131533",
+  "name": "Unknown 131533",
+  "aliases": [],
+  "league": "78"
+ },
+ "131534": {
+  "slug": "131534-unknown-131534",
+  "name": "Unknown 131534",
+  "aliases": [],
+  "league": "78"
+ },
+ "131535": {
+  "slug": "131535-unknown-131535",
+  "name": "Unknown 131535",
+  "aliases": [],
+  "league": "78"
+ },
+ "131536": {
+  "slug": "131536-unknown-131536",
+  "name": "Unknown 131536",
+  "aliases": [],
+  "league": "78"
+ },
+ "131537": {
+  "slug": "131537-unknown-131537",
+  "name": "Unknown 131537",
+  "aliases": [],
+  "league": "78"
+ },
+ "131538": {
+  "slug": "131538-unknown-131538",
+  "name": "Unknown 131538",
+  "aliases": [],
+  "league": "78"
+ },
+ "131539": {
+  "slug": "131539-unknown-131539",
+  "name": "Unknown 131539",
+  "aliases": [],
+  "league": "78"
+ },
+ "131540": {
+  "slug": "131540-unknown-131540",
+  "name": "Unknown 131540",
+  "aliases": [],
+  "league": "78"
+ },
+ "131541": {
+  "slug": "131541-unknown-131541",
+  "name": "Unknown 131541",
+  "aliases": [],
+  "league": "78"
+ },
+ "131542": {
+  "slug": "131542-unknown-131542",
+  "name": "Unknown 131542",
+  "aliases": [],
+  "league": "78"
+ },
+ "131543": {
+  "slug": "131543-unknown-131543",
+  "name": "Unknown 131543",
+  "aliases": [],
+  "league": "78"
+ },
+ "131544": {
+  "slug": "131544-unknown-131544",
+  "name": "Unknown 131544",
+  "aliases": [],
+  "league": "78"
+ },
+ "131545": {
+  "slug": "131545-unknown-131545",
+  "name": "Unknown 131545",
+  "aliases": [],
+  "league": "78"
+ },
+ "131546": {
+  "slug": "131546-unknown-131546",
+  "name": "Unknown 131546",
+  "aliases": [],
+  "league": "78"
+ },
+ "131547": {
+  "slug": "131547-unknown-131547",
+  "name": "Unknown 131547",
+  "aliases": [],
+  "league": "78"
+ },
+ "131548": {
+  "slug": "131548-unknown-131548",
+  "name": "Unknown 131548",
+  "aliases": [],
+  "league": "78"
+ },
+ "131549": {
+  "slug": "131549-unknown-131549",
+  "name": "Unknown 131549",
+  "aliases": [],
+  "league": "78"
+ },
+ "131550": {
+  "slug": "131550-unknown-131550",
+  "name": "Unknown 131550",
+  "aliases": [],
+  "league": "78"
+ },
+ "131551": {
+  "slug": "131551-unknown-131551",
+  "name": "Unknown 131551",
+  "aliases": [],
+  "league": "78"
+ },
+ "131552": {
+  "slug": "131552-unknown-131552",
+  "name": "Unknown 131552",
+  "aliases": [],
+  "league": "78"
+ },
+ "131553": {
+  "slug": "131553-unknown-131553",
+  "name": "Unknown 131553",
+  "aliases": [],
+  "league": "78"
+ },
+ "131554": {
+  "slug": "131554-unknown-131554",
+  "name": "Unknown 131554",
+  "aliases": [],
+  "league": "78"
+ },
+ "131555": {
+  "slug": "131555-unknown-131555",
+  "name": "Unknown 131555",
+  "aliases": [],
+  "league": "78"
+ },
+ "131556": {
+  "slug": "131556-unknown-131556",
+  "name": "Unknown 131556",
+  "aliases": [],
+  "league": "78"
+ },
+ "131557": {
+  "slug": "131557-unknown-131557",
+  "name": "Unknown 131557",
+  "aliases": [],
+  "league": "78"
+ },
+ "131558": {
+  "slug": "131558-unknown-131558",
+  "name": "Unknown 131558",
+  "aliases": [],
+  "league": "78"
+ },
+ "131559": {
+  "slug": "131559-unknown-131559",
+  "name": "Unknown 131559",
+  "aliases": [],
+  "league": "78"
+ },
+ "131560": {
+  "slug": "131560-unknown-131560",
+  "name": "Unknown 131560",
+  "aliases": [],
+  "league": "78"
+ },
+ "131561": {
+  "slug": "131561-unknown-131561",
+  "name": "Unknown 131561",
+  "aliases": [],
+  "league": "78"
+ },
+ "131562": {
+  "slug": "131562-unknown-131562",
+  "name": "Unknown 131562",
+  "aliases": [],
+  "league": "78"
+ },
+ "131563": {
+  "slug": "131563-unknown-131563",
+  "name": "Unknown 131563",
+  "aliases": [],
+  "league": "78"
+ },
+ "131564": {
+  "slug": "131564-unknown-131564",
+  "name": "Unknown 131564",
+  "aliases": [],
+  "league": "78"
+ },
+ "131565": {
+  "slug": "131565-unknown-131565",
+  "name": "Unknown 131565",
+  "aliases": [],
+  "league": "78"
+ },
+ "131566": {
+  "slug": "131566-unknown-131566",
+  "name": "Unknown 131566",
+  "aliases": [],
+  "league": "78"
+ },
+ "131567": {
+  "slug": "131567-unknown-131567",
+  "name": "Unknown 131567",
+  "aliases": [],
+  "league": "78"
+ },
+ "131568": {
+  "slug": "131568-unknown-131568",
+  "name": "Unknown 131568",
+  "aliases": [],
+  "league": "78"
+ },
+ "131569": {
+  "slug": "131569-unknown-131569",
+  "name": "Unknown 131569",
+  "aliases": [],
+  "league": "78"
+ },
+ "131570": {
+  "slug": "131570-unknown-131570",
+  "name": "Unknown 131570",
+  "aliases": [],
+  "league": "78"
+ },
+ "131571": {
+  "slug": "131571-unknown-131571",
+  "name": "Unknown 131571",
+  "aliases": [],
+  "league": "78"
+ },
+ "131572": {
+  "slug": "131572-unknown-131572",
+  "name": "Unknown 131572",
+  "aliases": [],
+  "league": "78"
+ },
+ "131573": {
+  "slug": "131573-unknown-131573",
+  "name": "Unknown 131573",
+  "aliases": [],
+  "league": "78"
+ },
+ "131574": {
+  "slug": "131574-unknown-131574",
+  "name": "Unknown 131574",
+  "aliases": [],
+  "league": "78"
+ },
+ "131575": {
+  "slug": "131575-unknown-131575",
+  "name": "Unknown 131575",
+  "aliases": [],
+  "league": "78"
+ },
+ "131576": {
+  "slug": "131576-unknown-131576",
+  "name": "Unknown 131576",
+  "aliases": [],
+  "league": "78"
+ },
+ "131577": {
+  "slug": "131577-unknown-131577",
+  "name": "Unknown 131577",
+  "aliases": [],
+  "league": "78"
+ },
+ "131578": {
+  "slug": "131578-unknown-131578",
+  "name": "Unknown 131578",
+  "aliases": [],
+  "league": "78"
+ },
+ "131579": {
+  "slug": "131579-unknown-131579",
+  "name": "Unknown 131579",
+  "aliases": [],
+  "league": "78"
+ },
+ "131580": {
+  "slug": "131580-unknown-131580",
+  "name": "Unknown 131580",
+  "aliases": [],
+  "league": "78"
+ },
+ "131581": {
+  "slug": "131581-unknown-131581",
+  "name": "Unknown 131581",
+  "aliases": [],
+  "league": "78"
+ },
+ "131582": {
+  "slug": "131582-unknown-131582",
+  "name": "Unknown 131582",
+  "aliases": [],
+  "league": "78"
+ },
+ "131583": {
+  "slug": "131583-unknown-131583",
+  "name": "Unknown 131583",
+  "aliases": [],
+  "league": "78"
+ },
+ "131584": {
+  "slug": "131584-unknown-131584",
+  "name": "Unknown 131584",
+  "aliases": [],
+  "league": "78"
+ },
+ "131585": {
+  "slug": "131585-unknown-131585",
+  "name": "Unknown 131585",
+  "aliases": [],
+  "league": "78"
+ },
+ "131586": {
+  "slug": "131586-unknown-131586",
+  "name": "Unknown 131586",
+  "aliases": [],
+  "league": "78"
+ },
+ "131587": {
+  "slug": "131587-unknown-131587",
+  "name": "Unknown 131587",
+  "aliases": [],
+  "league": "78"
+ },
+ "131588": {
+  "slug": "131588-unknown-131588",
+  "name": "Unknown 131588",
+  "aliases": [],
+  "league": "78"
+ },
+ "131589": {
+  "slug": "131589-unknown-131589",
+  "name": "Unknown 131589",
+  "aliases": [],
+  "league": "78"
+ },
+ "131590": {
+  "slug": "131590-unknown-131590",
+  "name": "Unknown 131590",
+  "aliases": [],
+  "league": "78"
+ },
+ "131591": {
+  "slug": "131591-unknown-131591",
+  "name": "Unknown 131591",
+  "aliases": [],
+  "league": "78"
+ },
+ "131592": {
+  "slug": "131592-unknown-131592",
+  "name": "Unknown 131592",
+  "aliases": [],
+  "league": "78"
+ },
+ "131593": {
+  "slug": "131593-unknown-131593",
+  "name": "Unknown 131593",
+  "aliases": [],
+  "league": "78"
+ },
+ "131594": {
+  "slug": "131594-unknown-131594",
+  "name": "Unknown 131594",
+  "aliases": [],
+  "league": "78"
+ },
+ "131595": {
+  "slug": "131595-unknown-131595",
+  "name": "Unknown 131595",
+  "aliases": [],
+  "league": "78"
+ },
+ "131596": {
+  "slug": "131596-unknown-131596",
+  "name": "Unknown 131596",
+  "aliases": [],
+  "league": "78"
+ },
+ "131597": {
+  "slug": "131597-unknown-131597",
+  "name": "Unknown 131597",
+  "aliases": [],
+  "league": "78"
+ },
+ "131598": {
+  "slug": "131598-unknown-131598",
+  "name": "Unknown 131598",
+  "aliases": [],
+  "league": "78"
+ },
+ "131599": {
+  "slug": "131599-unknown-131599",
+  "name": "Unknown 131599",
+  "aliases": [],
+  "league": "78"
+ },
+ "131600": {
+  "slug": "131600-unknown-131600",
+  "name": "Unknown 131600",
+  "aliases": [],
+  "league": "78"
+ },
+ "131601": {
+  "slug": "131601-unknown-131601",
+  "name": "Unknown 131601",
+  "aliases": [],
+  "league": "78"
+ },
+ "131602": {
+  "slug": "131602-unknown-131602",
+  "name": "Unknown 131602",
+  "aliases": [],
+  "league": "78"
+ },
+ "131603": {
+  "slug": "131603-unknown-131603",
+  "name": "Unknown 131603",
+  "aliases": [],
+  "league": "78"
+ },
+ "131604": {
+  "slug": "131604-unknown-131604",
+  "name": "Unknown 131604",
+  "aliases": [],
+  "league": "78"
+ },
+ "131605": {
+  "slug": "131605-unknown-131605",
+  "name": "Unknown 131605",
+  "aliases": [],
+  "league": "78"
+ },
+ "131606": {
+  "slug": "131606-unknown-131606",
+  "name": "Unknown 131606",
+  "aliases": [],
+  "league": "78"
+ },
+ "131607": {
+  "slug": "131607-unknown-131607",
+  "name": "Unknown 131607",
+  "aliases": [],
+  "league": "78"
+ },
+ "131608": {
+  "slug": "131608-unknown-131608",
+  "name": "Unknown 131608",
+  "aliases": [],
+  "league": "78"
+ },
+ "131609": {
+  "slug": "131609-unknown-131609",
+  "name": "Unknown 131609",
+  "aliases": [],
+  "league": "78"
+ },
+ "131610": {
+  "slug": "131610-unknown-131610",
+  "name": "Unknown 131610",
+  "aliases": [],
+  "league": "78"
+ },
+ "131611": {
+  "slug": "131611-unknown-131611",
+  "name": "Unknown 131611",
+  "aliases": [],
+  "league": "78"
+ },
+ "131612": {
+  "slug": "131612-unknown-131612",
+  "name": "Unknown 131612",
+  "aliases": [],
+  "league": "78"
+ },
+ "131613": {
+  "slug": "131613-unknown-131613",
+  "name": "Unknown 131613",
+  "aliases": [],
+  "league": "78"
+ },
+ "131680": {
+  "slug": "131680-unknown-131680",
+  "name": "Unknown 131680",
+  "aliases": [],
+  "league": "78"
+ },
+ "1377": {
+  "slug": "1377-uruguay",
+  "name": "Uruguay",
+  "aliases": [],
+  "league": "78"
+ },
+ "132680": {
+  "slug": "132680-us-boulogne-co",
+  "name": "US Boulogne CO",
+  "aliases": [],
+  "league": "17"
+ },
+ "347": {
+  "slug": "347-us-lecce",
+  "name": "US Lecce",
+  "aliases": [],
+  "league": "31"
+ },
+ "132861": {
+  "slug": "132861-us-saint-malo",
+  "name": "US Saint-Malo",
+  "aliases": [],
+  "league": "2218"
+ },
+ "111276": {
+  "slug": "111276-usl-dunkerque",
+  "name": "USL Dunkerque",
+  "aliases": [],
+  "league": "17"
+ },
+ "110750": {
+  "slug": "110750-uta-arad",
+  "name": "UTA Arad",
+  "aliases": [],
+  "league": "330"
+ },
+ "131478": {
+  "slug": "131478-utah-royals-fc",
+  "name": "Utah Royals FC",
+  "aliases": [],
+  "league": "2221"
+ },
+ "461": {
+  "slug": "461-valencia-cf",
+  "name": "Valencia CF",
+  "aliases": [],
+  "league": "53"
+ },
+ "920": {
+  "slug": "920-valerenga-fotball",
+  "name": "Vålerenga Fotball",
+  "aliases": [],
+  "league": "41"
+ },
+ "569": {
+  "slug": "569-vasco-da-gama",
+  "name": "Vasco da Gama",
+  "aliases": [],
+  "league": "1014"
+ },
+ "112180": {
+  "slug": "112180-vasteras-sk",
+  "name": "Västerås SK",
+  "aliases": [],
+  "league": "56"
+ },
+ "822": {
+  "slug": "822-vejle-boldklub",
+  "name": "Vejle Boldklub",
+  "aliases": [],
+  "league": "1"
+ },
+ "101088": {
+  "slug": "101088-velez-sarsfield",
+  "name": "Vélez Sarsfield",
+  "aliases": [],
+  "league": "353"
+ },
+ "205": {
+  "slug": "205-venezia-fc",
+  "name": "Venezia FC",
+  "aliases": [],
+  "league": "31"
+ },
+ "111487": {
+  "slug": "111487-venezuela",
+  "name": "Venezuela",
+  "aliases": [],
+  "league": "78"
+ },
+ "36": {
+  "slug": "36-vfb-stuttgart",
+  "name": "VfB Stuttgart",
+  "aliases": [],
+  "league": "19"
+ },
+ "110697": {
+  "slug": "110697-vfb-stuttgart-ii",
+  "name": "VfB Stuttgart II",
+  "aliases": [],
+  "league": "2076"
+ },
+ "160": {
+  "slug": "160-vfl-bochum-1848",
+  "name": "VfL Bochum 1848",
+  "aliases": [],
+  "league": "20"
+ },
+ "487": {
+  "slug": "487-vfl-osnabruck",
+  "name": "VfL Osnabrück",
+  "aliases": [],
+  "league": "20"
+ },
+ "175": {
+  "slug": "175-vfl-wolfsburg",
+  "name": "VfL Wolfsburg",
+  "aliases": [],
+  "league": "20"
+ },
+ "1443": {
+  "slug": "1443-viborg-ff",
+  "name": "Viborg FF",
+  "aliases": [],
+  "league": "1"
+ },
+ "112954": {
+  "slug": "112954-vicenza",
+  "name": "Vicenza",
+  "aliases": [],
+  "league": "32"
+ },
+ "111488": {
+  "slug": "111488-vietnam",
+  "name": "Vietnam",
+  "aliases": [],
+  "league": "78"
+ },
+ "300": {
+  "slug": "300-viking-fk",
+  "name": "Viking FK",
+  "aliases": [],
+  "league": "41"
+ },
+ "110645": {
+  "slug": "110645-viktoria-koln",
+  "name": "Viktoria Köln",
+  "aliases": [],
+  "league": "2076"
+ },
+ "110468": {
+  "slug": "110468-viktoria-plzen",
+  "name": "Viktoria Plzeň",
+  "aliases": [
+   "FC Viktoria Plzeň"
+  ],
+  "league": "319"
+ },
+ "483": {
+  "slug": "483-villarreal-cf",
+  "name": "Villarreal CF",
+  "aliases": [],
+  "league": "53"
+ },
+ "1719": {
+  "slug": "1719-vitoria",
+  "name": "Vitória",
+  "aliases": [],
+  "league": "1014"
+ },
+ "1887": {
+  "slug": "1887-vitoria-sc",
+  "name": "Vitória SC",
+  "aliases": [],
+  "league": "308"
+ },
+ "1367": {
+  "slug": "1367-wales",
+  "name": "Wales",
+  "aliases": [],
+  "league": "78"
+ },
+ "1803": {
+  "slug": "1803-walsall",
+  "name": "Walsall",
+  "aliases": [],
+  "league": "61"
+ },
+ "116304": {
+  "slug": "116304-washington-spirit",
+  "name": "Washington Spirit",
+  "aliases": [],
+  "league": "2221"
+ },
+ "753": {
+  "slug": "753-waterford",
+  "name": "Waterford",
+  "aliases": [],
+  "league": "65"
+ },
+ "1795": {
+  "slug": "1795-watford",
+  "name": "Watford",
+  "aliases": [],
+  "league": "14"
+ },
+ "492": {
+  "slug": "492-wehen-wiesbaden",
+  "name": "Wehen Wiesbaden",
+  "aliases": [],
+  "league": "2076"
+ },
+ "111766": {
+  "slug": "111766-well-phoenix",
+  "name": "Well. Phoenix",
+  "aliases": [],
+  "league": "351"
+ },
+ "114023": {
+  "slug": "114023-western-united",
+  "name": "Western United",
+  "aliases": [],
+  "league": "351"
+ },
+ "101112": {
+  "slug": "101112-whitecaps-fc",
+  "name": "Whitecaps FC",
+  "aliases": [
+   "Vancouver Whitecaps"
+  ],
+  "league": "39"
+ },
+ "301": {
+  "slug": "301-widzew-lodz",
+  "name": "Widzew Łódź",
+  "aliases": [],
+  "league": "66"
+ },
+ "131464": {
+  "slug": "131464-wieczysta-krakow",
+  "name": "Wieczysta Kraków",
+  "aliases": [],
+  "league": "66"
+ },
+ "1917": {
+  "slug": "1917-wigan-athletic",
+  "name": "Wigan Athletic",
+  "aliases": [],
+  "league": "60"
+ },
+ "1907": {
+  "slug": "1907-willem-ii",
+  "name": "Willem II",
+  "aliases": [
+   "Willem II Tilburg"
+  ],
+  "league": "10"
+ },
+ "1873": {
+  "slug": "1873-wisla-krakow",
+  "name": "Wisła Kraków",
+  "aliases": [],
+  "league": "66"
+ },
+ "1569": {
+  "slug": "1569-wisla-plock",
+  "name": "Wisła Płock",
+  "aliases": [],
+  "league": "66"
+ },
+ "111822": {
+  "slug": "111822-wolfsberger-ac",
+  "name": "Wolfsberger AC",
+  "aliases": [],
+  "league": "80"
+ },
+ "1947": {
+  "slug": "1947-wrexham",
+  "name": "Wrexham",
+  "aliases": [],
+  "league": "14"
+ },
+ "112427": {
+  "slug": "112427-ws-wanderers",
+  "name": "WS Wanderers",
+  "aliases": [],
+  "league": "351"
+ },
+ "15040": {
+  "slug": "15040-wsg-tirol",
+  "name": "WSG Tirol",
+  "aliases": [],
+  "league": "80"
+ },
+ "116361": {
+  "slug": "116361-wuhan-three-towns",
+  "name": "Wuhan Three Towns",
+  "aliases": [],
+  "league": "2012"
+ },
+ "110197": {
+  "slug": "110197-wurzburg",
+  "name": "Würzburg",
+  "aliases": [],
+  "league": "2076"
+ },
+ "1933": {
+  "slug": "1933-wycombe",
+  "name": "Wycombe",
+  "aliases": [],
+  "league": "60"
+ },
+ "1948": {
+  "slug": "1948-york-city",
+  "name": "York City",
+  "aliases": [],
+  "league": "61"
+ },
+ "131531": {
+  "slug": "131531-yunnan-yukun",
+  "name": "Yunnan Yukun",
+  "aliases": [],
+  "league": "2012"
+ },
+ "110749": {
+  "slug": "110749-zaglebie-lubin",
+  "name": "Zagłębie Lubin",
+  "aliases": [],
+  "league": "66"
+ },
+ "112163": {
+  "slug": "112163-zhejiang-pro",
+  "name": "Zhejiang Pro",
+  "aliases": [],
+  "league": "2012"
+ },
+ "15005": {
+  "slug": "15005-zulte-waregem",
+  "name": "Zulte Waregem",
+  "aliases": [
+   "SV Zulte Waregem"
+  ],
+  "league": "4"
+ }
+}

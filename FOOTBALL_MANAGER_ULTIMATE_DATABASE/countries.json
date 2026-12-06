@@ -1,0 +1,97 @@
+[
+ {
+  "id": "england",
+  "name": "Angleterre",
+  "code": "ENG",
+  "coverage": {
+   "divisions_planned": 3,
+   "divisions_covered": 2,
+   "covered": [
+    "Premier League 2026-27 (niveau 1, 20 clubs vérifiés, effectifs 17/20)",
+    "EFL Championship 2026-27 (niveau 2 : 24 clubs vérifiés, SANS effectifs)"
+   ],
+   "not_covered": [
+    "EFL League One (niveau 3)",
+    "effectifs de Championship, Bournemouth, Leeds United, Manchester United"
+   ]
+  },
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "france",
+  "name": "France",
+  "code": "FRA",
+  "coverage": {
+   "divisions_planned": 3,
+   "divisions_covered": 2,
+   "covered": [
+    "Ligue 1 2026-27 (niveau 1 : 18 clubs vérifiés, effectifs pour 0 clubs)",
+    "Ligue 2 2026-27 (niveau 2 : 18 clubs vérifiés, effectifs pour 0 clubs)"
+   ],
+   "not_covered": [
+    "D3 de France",
+    "effectifs des clubs restants"
+   ]
+  },
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_1",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "spain",
+  "name": "Espagne",
+  "code": "SPA",
+  "coverage": {
+   "divisions_planned": 3,
+   "divisions_covered": 1,
+   "covered": [
+    "La Liga 2026-27 (niveau 1 : 20 clubs vérifiés, effectifs pour 0 clubs)"
+   ],
+   "not_covered": [
+    "D2 de Espagne",
+    "D3 de Espagne",
+    "effectifs des clubs restants"
+   ]
+  },
+  "source": "https://en.wikipedia.org/wiki/2026–27_La_Liga",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "italy",
+  "name": "Italie",
+  "code": "ITA",
+  "coverage": {
+   "divisions_planned": 3,
+   "divisions_covered": 1,
+   "covered": [
+    "Serie A 2026-27 (niveau 1 : 20 clubs vérifiés, effectifs pour 0 clubs)"
+   ],
+   "not_covered": [
+    "D2 de Italie",
+    "D3 de Italie",
+    "effectifs des clubs restants"
+   ]
+  },
+  "source": "https://en.wikipedia.org/wiki/2026–27_Serie_A",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "germany",
+  "name": "Allemagne",
+  "code": "GER",
+  "coverage": {
+   "divisions_planned": 3,
+   "divisions_covered": 1,
+   "covered": [
+    "Bundesliga 2026-27 (niveau 1 : 18 clubs vérifiés, effectifs pour 0 clubs)"
+   ],
+   "not_covered": [
+    "D2 de Allemagne",
+    "D3 de Allemagne",
+    "effectifs des clubs restants"
+   ]
+  },
+  "source": "https://en.wikipedia.org/wiki/2026–27_Bundesliga",
+  "checked": "2026-12-06"
+ }
+]
