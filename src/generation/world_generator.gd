@@ -41,6 +41,7 @@ static func generate_world(gs: GameState, seed_value: int) -> void:
 	gs.incoming_offers.clear()
 	gs.cups.clear()
 	gs.live_match = {}
+	gs.national_teams = {}
 	gs.season = GameState.START_SEASON
 	gs.week = 1
 	gs.id_counters = {}
@@ -77,4 +78,5 @@ static func generate_world(gs: GameState, seed_value: int) -> void:
 			gs.leagues[league.id] = league
 
 	CupManager.create_cups(gs)
+	NationalManager.build_squads(gs)
 	gs.add_news("Le monde de Football Manager Ultimate est généré. %d clubs, %d joueurs, 5 championnats et 5 coupes nationales." % [gs.clubs.size(), gs.players.size()])

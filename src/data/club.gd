@@ -29,11 +29,13 @@ var custom_lineup: Array = []
 var tactic_presets := {}
 var training := {}
 var transfer_list: Array = []
+var facilities := 0
 
 
 func to_dict() -> Dictionary:
 	return {
-		"id": id, "name": name, "short_name": short_name, "city": city,
+		"id": id, "name": name,
+		"facilities": facilities, "short_name": short_name, "city": city,
 		"country": country, "color_primary": color_primary,
 		"color_secondary": color_secondary, "reputation": reputation,
 		"league_id": league_id, "stadium_name": stadium_name,
@@ -61,6 +63,7 @@ static func from_dict(d: Dictionary) -> Club:
 	c.color_primary = str(d.get("color_primary", "#2ee6a8"))
 	c.color_secondary = str(d.get("color_secondary", "#101722"))
 	c.reputation = int(d.get("reputation", 50))
+	c.facilities = int(d.get("facilities", 0))
 	c.league_id = str(d.get("league_id", ""))
 	c.stadium_name = str(d.get("stadium_name", ""))
 	c.stadium_capacity = int(d.get("stadium_capacity", 15000))

@@ -2,7 +2,7 @@
 
 Jeu de management footballistique pour **PC (Windows) et Android**, construit avec **Godot 4.3**.
 
-**État actuel : PHASES 1 à 3 terminées, PHASE 4 démarrée (vue 3D de présentation).** Le jeu est jouable en carrière de manager : **monde européen de 150 clubs** (Angleterre, Espagne, Allemagne, Italie, France — D1 + D2), championnats avec montées/descentes, **5 coupes nationales**, tactiques, entraînements, mercato, simulation de matchs complète, **match en direct avec consignes à chaud et vue 3D**, statistiques, finances, développement des joueurs, sauvegardes vérifiées. Voir [docs/ROADMAP.md](docs/ROADMAP.md) pour l'état exact de chaque fonctionnalité du cahier des charges — aucune fonctionnalité n'est présentée comme terminée si elle ne l'est pas.
+**État actuel : PHASES 1 à 5 terminées, PHASE 6 finalisation de base en place.** Le jeu est jouable en **trois carrières** — manager, président, joueur — sur un **monde européen de 150 clubs** (Angleterre, Espagne, Allemagne, Italie, France — D1 + D2), championnats avec montées/descentes, **5 coupes nationales**, **tournoi international de sélections**, tactiques, entraînements, mercato, simulation de matchs complète, **match en direct avec consignes à chaud et vue 3D**, statistiques, finances, présidence (stade, installations, staff), développement des joueurs, réglages réels (plein écran, FPS, interface, ombres 3D), sauvegardes vérifiées. Voir [docs/ROADMAP.md](docs/ROADMAP.md) pour l'état exact de chaque fonctionnalité du cahier des charges — aucune fonctionnalité n'est présentée comme terminée si elle ne l'est pas.
 
 ## Lancer le jeu
 
@@ -20,12 +20,12 @@ godot --path .
 
 ```bash
 godot --headless --import                     # première fois / après un pull
-godot --headless -s tests/run_validation.gd   # 98 tests de validation
+godot --headless -s tests/run_validation.gd   # 133 tests de validation
 godot --headless -s tests/soak_probe.gd       # endurance : 3 saisons complètes
 godot --headless -s tests/quality_probe.gd    # calibration sportive
 ```
 
-Résultat attendu : `RÉSULTAT : 98 réussis, 0 échoués` et `SOAK: OK`.
+Résultat attendu : `RÉSULTAT : 133 réussis, 0 échoués` et `SOAK: OK`.
 
 ## Exporter les versions Windows et Android
 
@@ -48,6 +48,10 @@ Modules indépendants, interfaces explicites, aucun autoload global :
 | TrainingManager | `src/managers/training_manager.gd` (+ `development_manager.gd`) |
 | TacticsManager | `src/managers/tactics_manager.gd` (formations, consignes, plans, onze manuel) |
 | CareerManager | `src/managers/career_manager.gd` |
+| NationalManager | `src/managers/national_manager.gd` (sélections, tournoi international, caps) |
+| PlayerCareerManager | `src/managers/player_career_manager.gd` (carrière joueur, contrats) |
+| PresidentManager | `src/managers/president_manager.gd` (fortune, stade, installations, staff) |
+| SettingsManager | `src/managers/settings_manager.gd` (réglages persistants réels) |
 | SaveManager | `src/managers/save_manager.gd` |
 | UIManager | `src/ui/main.gd` (hub + écran de match en direct), `src/ui/match_3d.gd` (vue 3D), `scenes/main.tscn` |
 | MediaManager | Phase 4+ |

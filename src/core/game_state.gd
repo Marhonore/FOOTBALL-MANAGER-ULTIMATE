@@ -24,6 +24,7 @@ var transfers: Array = []
 var incoming_offers: Array = []
 var cups := {}
 var live_match := {}
+var national_teams := {}
 
 
 func new_id(prefix: String) -> String:
@@ -68,6 +69,10 @@ func manager_club() -> Club:
 	if career.is_empty():
 		return null
 	return clubs.get(str(career.get("club_id", "")))
+
+
+func career_mode() -> String:
+	return str(career.get("mode", "manager"))
 
 
 func free_agents() -> Array:
@@ -127,6 +132,7 @@ func to_dict() -> Dictionary:
 		"incoming_offers": incoming_offers.duplicate(),
 		"cups": cups.duplicate(true),
 		"live_match": live_match.duplicate(true),
+		"national_teams": national_teams.duplicate(true),
 	}
 
 
@@ -159,4 +165,5 @@ static func from_dict(d: Dictionary) -> GameState:
 	gs.incoming_offers = d.get("incoming_offers", []).duplicate()
 	gs.cups = d.get("cups", {}).duplicate(true)
 	gs.live_match = d.get("live_match", {}).duplicate(true)
+	gs.national_teams = d.get("national_teams", {}).duplicate(true)
 	return gs

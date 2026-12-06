@@ -32,10 +32,10 @@ const DEFENSIVE_WEIGHTS := {
 ## minute par minute (start / advance / finalize). La présentation en direct
 ## et la vue 3D consomment le même état : un match dirigé en direct et le
 ## même match simulé instantanément produisent les mêmes règles et données.
-static func simulate(gs: GameState, home: Club, away: Club, comp_label: String) -> Dictionary:
+static func simulate(gs: GameState, home: Club, away: Club, comp_label: String, apply_stats := true) -> Dictionary:
 	var state := start(gs, home, away, comp_label)
 	advance(state, 90)
-	return finalize(state)
+	return finalize(state, apply_stats)
 
 
 static func start(gs: GameState, home: Club, away: Club, comp_label: String) -> Dictionary:
@@ -93,7 +93,10 @@ static func set_live_tactics(state: Dictionary, side: String, t: Dictionary) -> 
 	team["lines"] = lines
 
 
-static func finalize(state: Dictionary) -> Dictionary:
+## apply_stats = false pour les matchs hors compétitions de club (tournoi
+## international) : le résultat est produit mais ne pollue pas les stats de
+## saison des joueurs.
+static func finalize(state: Dictionary, apply_stats := true) -> Dictionary:
 	var gs: GameState = state["gs"]
 	var home: Club = state["home"]
 	var away: Club = state["away"]
@@ -122,7 +125,8 @@ static func finalize(state: Dictionary) -> Dictionary:
 		},
 		"home_name": home.name, "away_name": away.name,
 	}
-	PlayerManager.apply_match(gs, result)
+	if apply_stats:
+		PlayerManager.apply_match(gs, result)
 	return result
 
 

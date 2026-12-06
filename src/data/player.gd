@@ -33,6 +33,8 @@ var wage := 5000
 var contract_end := 2028
 var club_id := ""
 var reputation := 40
+var caps := 0
+var intl_goals := 0
 var retired := false
 var season_stats := {}
 var career_stats := {}
@@ -95,6 +97,7 @@ func add_season_to_history(season: int, club_id: String) -> void:
 func to_dict() -> Dictionary:
 	return {
 		"id": id, "first_name": first_name, "last_name": last_name,
+		"caps": caps, "intl_goals": intl_goals,
 		"birth_year": birth_year, "nationality": nationality,
 		"height_cm": height_cm, "foot": foot,
 		"main_position": main_position, "secondary_positions": secondary_positions,
@@ -135,6 +138,8 @@ static func from_dict(d: Dictionary) -> Player:
 	p.contract_end = int(d.get("contract_end", 2028))
 	p.club_id = str(d.get("club_id", ""))
 	p.reputation = int(d.get("reputation", 40))
+	p.caps = int(d.get("caps", 0))
+	p.intl_goals = int(d.get("intl_goals", 0))
 	p.retired = bool(d.get("retired", false))
 	p.season_stats = merge_stats(d.get("season_stats", {}))
 	p.career_stats = merge_stats(d.get("career_stats", {}))

@@ -185,9 +185,11 @@ static func finish_season(gs: GameState) -> void:
 			}
 			gs.add_news("%s meilleur buteur de %s avec %d buts." % [top_scorer.full_name(), league.name, int(top_scorer.season_stats["goals"])])
 		PlayerManager.archive_season(gs, league)
+	season_summary["international_champion"] = NationalManager.play_tournament(gs)
 	gs.history.append(season_summary)
 	_apply_promotions_relegations(gs)
 	DevelopmentManager.end_of_season(gs)
+	NationalManager.build_squads(gs)
 	for lid in gs.leagues:
 		var league: League = gs.leagues[lid]
 		league.init_table()

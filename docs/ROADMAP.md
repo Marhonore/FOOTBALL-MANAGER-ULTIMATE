@@ -2,7 +2,7 @@
 
 Conformément au cahier des charges (règles absolues §2 : « indiquer clairement son état »), voici l'état réel de chaque fonctionnalité.
 
-**Suite de validation actuelle : 98 tests automatiques, tous verts.** Test d'endurance : 3 saisons complètes (42 semaines, 150 clubs) sans erreur.
+**Suite de validation actuelle : 133 tests automatiques, tous verts.** Test d'endurance : 3 saisons complètes (42 semaines, 150 clubs) sans erreur.
 
 ## PHASE 1 — FONDATIONS : ✅ TERMINÉE ET TESTÉE
 
@@ -70,7 +70,7 @@ Conformément au cahier des charges (règles absolues §2 : « indiquer claireme
 
 ### Non implémenté en Phase 3 (indiqué honnêtement)
 
-- ❌ Phases de groupes, barrages, compétitions internationales, compétitions de jeunes.
+- ❌ Phases de groupes, barrages, compétitions internationales de clubs, compétitions de jeunes. (Le tournoi international de sélections nationales est fait — voir Phase 5.)
 - ❌ Confrontations directes dans les critères de classement (aujourd'hui : points, différence, buts).
 - ❌ Remplacements et consignes individuelles par joueur pendant un match en direct.
 
@@ -90,20 +90,38 @@ Conformément au cahier des charges (règles absolues §2 : « indiquer claireme
 - ❌ Ballon physique indépendant (trajectoires, rebonds, collisions) : le ballon suit la possession calculée par le moteur.
 - ❌ Gardien avec IA dédiée visible en 3D.
 
-## PHASE 5 — CARRIÈRES AVANCÉES : ⬜ NON COMMENCÉE
+## PHASE 5 — CARRIÈRES AVANCÉES : ✅ TERMINÉE ET TESTÉE
 
-- ❌ Carrière président (achat/vente de club, investissements, nomination du manager).
-- ❌ Carrière joueur.
-- ❌ Équipes nationales et convocations.
+| Fonctionnalité | État | Détails |
+|---|---|---|
+| Carrière président | ✅ Fait | Rachat d'un club avec fortune au choix (20 / 100 / 400 M), injection de fonds (budget transferts ou trésorerie), retrait de dividendes (plancher 0,5 M), agrandissement du stade (+3 000 places / 4 M, plafond 90 000), investissement installations (niveaux 1-5, +6 % de croissance d'entraînement et boost du centre de formation par niveau), licenciement du manager (indemnité réelle), 3 candidats générés à nommer (coût réel), objectifs. La gestion sportive est **déléguée** à un manager IA (ajustements tactiques hebdomadaires selon son niveau) — pas de consignes tactiques possibles depuis ce rôle, indiqué clairement à l'écran. |
+| Carrière joueur | ✅ Fait | Personnage personnalisé (nom, nationalité, poste parmi 10, âge 16-21) intégré à l'effectif du club choisi avec un niveau cohérent (moyenne de l'effectif − 6). La sélection est **automatique et identique à tous les clubs** (aucune faveur) : titulaire, banc ou tribune selon votre niveau réel. Statistiques saison + carrière suivies. Sélections nationales : caps et buts internationaux comptés. Contrats : à échéance, le club propose une prolongation et d'autres clubs peuvent s'intéresser (frais réels via le marché) — accepter change de club réellement. |
+| Équipes nationales | ✅ Fait | 5 sélections (Angleterre, Espagne, Allemagne, Italie, France) de 23 joueurs (3 gardiens) reconstituées chaque saison depuis les effectifs des clubs. Tournoi international en fin de saison, disputé avec **le même moteur de match** que les clubs (exigence §14) : le championnat n'est pas perturbé (testé), palmarès (titres) et actualités, caps et buts internationaux sur les joueurs. |
+| Monde évolutif | ✅ Fait | Toutes les saisons régénèrent sélections et coupes, appliquent montées/descentes, développement, retraites, jeunes, mercato IA — la carrière dure des décennies (test d'endurance 3 saisons). |
 
-## PHASE 6 — FINALISATION : ⬜ NON COMMENCÉE
+### Non implémenté en Phase 5 (indiqué honnêtement)
 
-- ✅ Export presets Windows et Android fournis (à compiler avec les export templates Godot 4.3).
+- ❌ Pas de convocations amicales ni de calendrier international séparé : le tournoi a lieu une fois par saison (fin).
+- ❌ Pas d'IA d'entraîneurs/manager évolutive détaillée (les managers nommés ont un niveau fixe qui pilote la fréquence des ajustements tactiques IA).
+- ❌ Pas de vente du club par le président (le rachat initial, les investissements et le staff sont couverts).
+- ❌ En carrière joueur : pas de prêts, pas de négociation salariale libre (les offres sont générées), pas de choix de convocations.
+
+## PHASE 6 — FINALISATION : 🟡 BASE EN PLACE
+
+| Fonctionnalité | État | Détails |
+|---|---|---|
+| Réglages réels | ✅ Fait | Plein écran, limite de FPS (30/60/120/illimité), taille d'interface (85/100/125 % appliqués réellement à la police du thème), ombres de la vue 3D — persistés dans `user://settings.json` et rechargés au démarrage. |
+| Menu principal enrichi | ✅ Fait | 3 boutons de carrière (manager, président, joueur) + liste des 5 dernières sauvegardes avec club, saison et semaine de progression. |
+| Tests | ✅ Fait | 133 tests automatiques verts, endurance 3 saisons OK, calibration contrôlée. |
+| Export presets Windows et Android | ✅ Fait | `export_presets.cfg` fourni, à compiler avec les export templates Godot 4.3 (aucun binaire compilé n'est distribué dans le dépôt). |
+
+### Non implémenté en Phase 6 (indiqué honnêtement)
+
 - ❌ Synchronisation PC/Android des sauvegardes (l'architecture JSON + versionnement la permet, la mécanique de conflit reste à écrire).
-- ❌ Réglages graphiques avancés (arriveront avec le moteur 3D).
-- ❌ Optimisation Android spécifique.
+- ❌ Optimisation Android spécifique (tests sur appareil réel à faire).
+- ❌ Binaires compilés (Windows/Android) non distribués : à exporter depuis Godot avec les export templates.
 
 ## Calibration sportive constatée
 
 - ≈ 2,84 buts / match sur 675 matchs (monde à 150 clubs) — légèrement au-dessus de la référence (2,5-2,8), acceptable, à affiner lors de la Phase 6.
-- Saison complète : 42 semaines (10 championnats + 5 coupes) simulées en ≈ 60 s en headless (3 saisons en 186 s) avec tous les systèmes hebdomadaires actifs — compatible Android pour la simulation.
+- Saison complète : 42 semaines (10 championnats + 5 coupes + tournoi international) simulées en ≈ 60 s en headless (3 saisons en ≈ 180 s) avec tous les systèmes hebdomadaires actifs — compatible Android pour la simulation.

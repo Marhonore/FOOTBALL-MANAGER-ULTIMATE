@@ -69,4 +69,6 @@ static func create_career(gs: GameState, options: Dictionary) -> Dictionary:
 static func advance_round(gs: GameState, defer_manager := false) -> Dictionary:
 	if gs.career.is_empty():
 		return {"error": "Aucune carrière active."}
+	if gs.career_mode() == "joueur":
+		PlayerCareerManager.process_weekly(gs)
 	return CompetitionManager.play_round(gs, defer_manager)

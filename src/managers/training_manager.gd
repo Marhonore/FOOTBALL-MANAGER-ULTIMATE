@@ -80,7 +80,7 @@ static func apply_weekly(gs: GameState) -> void:
 			var p: Player = gs.players.get(str(pid))
 			if p == null or p.retired or not p.is_available():
 				continue
-			var growth := 0.05 * intensity * (0.5 + coach / 100.0)
+			var growth := 0.05 * intensity * (0.5 + coach / 100.0) * (1.0 + club.facilities * 0.06)
 			if not attributes_target.is_empty() and gs.rng.randf() < growth:
 				_raise_attribute(gs, p, attributes_target)
 			var fatigue_delta := int(round(2.5 * intensity))

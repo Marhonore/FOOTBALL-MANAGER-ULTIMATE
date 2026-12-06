@@ -116,11 +116,16 @@ static func clear_custom_lineup(club: Club) -> void:
 
 ## Les clubs de l'IA ajustent occasionnellement leurs consignes.
 static func ai_tweaks(gs: GameState) -> void:
-	var manager_club_id := str(gs.career.get("club_id", ""))
+	var mode := gs.career_mode()
+	var career_club_id := str(gs.career.get("club_id", ""))
 	for cid in gs.clubs:
-		if cid == manager_club_id:
+		var is_career_club: bool = cid == career_club_id
+		if is_career_club and mode == "manager":
 			continue
-		if gs.rng.randf() > 0.10:
+		var chance := 0.10
+		if is_career_club:
+			chance = 0.03 + PresidentManager.manager_skill(gs, gs.clubs[cid]) * 0.12
+		if gs.rng.randf() > chance:
 			continue
 		var club: Club = gs.clubs[cid]
 		var t := get_tactics(club)

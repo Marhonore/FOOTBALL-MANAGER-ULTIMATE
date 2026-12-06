@@ -81,6 +81,7 @@ func _build_pitch() -> void:
 	var sun := DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-55, -30, 0)
 	sun.light_energy = 1.2
+	sun.shadow_enabled = bool(SettingsManager.load_settings().get("shadows_3d", true))
 	add_child(sun)
 	var env := WorldEnvironment.new()
 	var e := Environment.new()

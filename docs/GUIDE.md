@@ -1,4 +1,4 @@
-# GUIDE D'UTILISATION — FOOTBALL MANAGER ULTIMATE (Phases 1 à 4, base)
+# GUIDE D'UTILISATION — FOOTBALL MANAGER ULTIMATE (Phases 1 à 5 + finalisation)
 
 ## Menu principal
 
@@ -7,7 +7,18 @@
 - **Charger une sauvegarde** : liste des emplacements, chargement ou suppression.
 - **Statistiques générales** : état du monde (joueurs, clubs, meilleur joueur, club le plus riche).
 - **Trophées** : palmarès des saisons simulées (champions et meilleurs buteurs).
-- **Paramètres** : plein écran (les réglages 3D viendront avec la Phase 4).
+- **Paramètres** : réglages réels et persistants — plein écran, limite de FPS (30/60/120/illimité), taille d'interface (85/100/125 %) et ombres de la vue 3D.
+- **Dernières sauvegardes** : les 5 carrières les plus récentes (club, saison, semaine) affichées directement au menu.
+
+## Trois carrières
+
+- **Carrière manager** : gestion sportive complète (tactiques, mercato, entraînements, staff) — le mode décrit dans ce guide.
+- **Carrière président** : vous rachetez un club avec une fortune au choix (20 / 100 / 400 M€). Vous gérez l'administratif et le financier depuis le panneau **Présidence** : injection de fonds (budget transferts ou trésorerie), retrait de dividendes, agrandissement du stade (+3 000 places par tranche), investissements dans les installations (boostent entraînement et centre de formation), licenciement et nomination du manager (3 candidats générés), objectifs. La gestion sportive est déléguée à un manager IA : les tactiques ne sont pas modifiables depuis ce rôle (indiqué à l'écran).
+- **Carrière joueur** : créez votre personnage (nom, nationalité, poste, 16-21 ans) dans le club de votre choix. La sélection est automatique et identique à celle de tous les clubs — aucune faveur : gagnez votre place par votre niveau. Le panneau **Ma carrière** montre vos stats (saison, carrière, caps), votre contrat et les offres reçues quand votre contrat arrive à échéance (prolongation ou transfert — accepter change réellement de club).
+
+## Tournoi international
+
+En fin de saison, les 5 sélections nationales (23 joueurs chacune, dont 3 gardiens) s'affrontent avec le même moteur de match que les clubs. Le vainqueur entre au palmarès, les caps et buts internationaux s'accumulent sur les joueurs, et l'événement apparaît dans les actualités et le récapitulatif de saison.
 - **Exporter la base (JSON)** : exporte tout le monde dans un fichier JSON lisible.
 - **État du projet** : rappel honnête de ce qui est fait et de ce qui ne l'est pas.
 
@@ -48,7 +59,7 @@ Chaque pays a sa coupe : 16 clubs (les 12 mieux classés de D1 + 4 de D2 selon l
 - Compos : votre onze manuel si vous en définissez un (sinon automatique), 11 titulaires + 7 banc, un seul gardien, blessés et suspendus non sélectionnables, 3 remplacements (minutes 60/68/76 ou sur blessure).
 - Les consignes tactiques influencent réellement le match : mentalité (attaque/défense), pressing (interceptions, tacles, fautes, fatigue), jeu direct (occasions, passes), bloc (qualité des occasions).
 - Cartons : 3 suspensions automatiques (cumul 5, 8, 11 jaunes), rouge = 2 matchs.
-- Fin de saison : champions et vainqueurs de coupes, meilleurs buteurs, montées/descentes (2↔2), progression/déclin des joueurs (dépend de l'âge, du temps de jeu et des entraîneurs — jamais garantie), retraites, arrivée de jeunes formés, reconduction ou expiration des contrats, nouveaux calendriers.
+- Fin de saison : champions et vainqueurs de coupes, meilleurs buteurs, **tournoi international de sélections**, montées/descentes (2↔2), progression/déclin des joueurs (dépend de l'âge, du temps de jeu, des entraîneurs et des installations — jamais garantie), retraites, arrivée de jeunes formés, reconduction ou expiration des contrats, nouveaux calendriers et nouvelles sélections nationales.
 - Une carrière peut durer des décennies : les générations se renouvellent.
 
 ## Sauvegardes

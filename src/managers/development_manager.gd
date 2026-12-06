@@ -27,6 +27,11 @@ static func end_of_season(gs: GameState) -> void:
 				continue
 			_develop_player(gs, p, age, coach_skill)
 			p.contract_end -= 1
+			var is_career_player := gs.career_mode() == "joueur" and str(p.id) == str(gs.career.get("player_id", ""))
+			if is_career_player:
+				p.value = PlayerGenerator.market_value(p, gs.season + 1)
+				survivors.append(pid)
+				continue
 			if p.contract_end < gs.season + 1:
 				if gs.rng.randf() < 0.65:
 					p.contract_end = gs.season + gs.rng.randi_range(2, 4)
@@ -116,13 +121,11 @@ static func _coach_average(gs: GameState, club: Club) -> int:
 static func _youth_intake(gs: GameState, club: Club, survivors: Array) -> void:
 	var needed := maxi(0, 20 - survivors.size())
 	var target := 2 + needed + (1 if gs.rng.randf() < 0.5 else 0)
-	var nation := "valdoria"
-	if club.country.begins_with("Kessland"):
-		nation = "kessland"
+	var nation := NationalManager.nation_for_country(club.country)
 	for i in target:
 		if survivors.size() >= MAX_SQUAD:
 			return
-		var level := clampf(club.reputation - 22.0 + gs.rng.randf_range(-8.0, 10.0), 20.0, 75.0)
+		var level := clampf(club.reputation - 22.0 + club.facilities * 1.5 + gs.rng.randf_range(-8.0, 10.0), 20.0, 78.0)
 		var p := PlayerGenerator.generate_player(gs, nation, gs.rng.randi_range(15, 17), level)
 		p.club_id = club.id
 		p.contract_end = gs.season + gs.rng.randi_range(2, 4)

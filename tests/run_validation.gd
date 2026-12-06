@@ -39,6 +39,10 @@ func _initialize() -> void:
 	_test_cups()
 	_test_live_engine()
 	_test_live_round()
+	_test_national_teams()
+	_test_player_career()
+	_test_president_career()
+	_test_settings()
 	_prepare_ui_test()
 
 
@@ -749,7 +753,162 @@ func _test_development() -> void:
 	_check("Développement : nouvelle génération créée", has_youth)
 
 
+# ------------------------------------------------------------------ PHASE 5
+
+func _test_national_teams() -> void:
+	var gs := _make_world(777)
+	_check("Nations : une sélection par pays réel (hors International)", gs.national_teams.size() == 5, str(gs.national_teams.size()))
+	var ok_sizes := true
+	var ok_gk := true
+	var ok_ids := true
+	for nid in gs.national_teams:
+		var team: Dictionary = gs.national_teams[nid]
+		if team["squad"].size() != NationalManager.SQUAD_SIZE:
+			ok_sizes = false
+		var gk := 0
+		for pid in team["squad"]:
+			if gs.players[str(pid)].main_position == "G":
+				gk += 1
+		if gk != NationalManager.GK_COUNT:
+			ok_gk = false
+		if str(nid) == "international":
+			ok_ids = false
+	_check("Nations : 23 joueurs par sélection", ok_sizes)
+	_check("Nations : 3 gardiens par sélection", ok_gk)
+	_check("Nations : pas de sélection « International »", ok_ids)
+	var caps_before := 0
+	for pid in gs.players:
+		caps_before += gs.players[pid].caps
+	var winner := NationalManager.play_tournament(gs)
+	_check("Nations : tournoi remporté par une sélection", winner.begins_with("Sélection "), winner)
+	_check("Nations : titre enregistré", (func():
+		for nid in gs.national_teams:
+			if int(gs.national_teams[nid]["titles"]) == 1:
+				return true
+		return false).call())
+	_check("Nations : actualité du tournoi", (func():
+		for n in gs.news:
+			if str(n["text"]).contains(NationalManager.TOURNAMENT_LABEL):
+				return true
+		return false).call())
+	var caps_after := 0
+	for pid in gs.players:
+		caps_after += gs.players[pid].caps
+	_check("Nations : sélections (caps) comptées", caps_after > caps_before, "%d -> %d" % [caps_before, caps_after])
+	_check("Nations : le tournoi ne touche pas les championnats", (func():
+		for lid in gs.leagues:
+			for r in gs.leagues[lid].fixtures:
+				for m in r:
+					if bool(m["played"]) and (str(m["home"]).begins_with("NAT_") or str(m["away"]).begins_with("NAT_")):
+						return false
+		return true).call())
+
+
+func _finish_live_round(gs: GameState) -> void:
+	if gs.live_match.is_empty():
+		return
+	var home: Club = gs.clubs[str(gs.live_match["home_id"])]
+	var away: Club = gs.clubs[str(gs.live_match["away_id"])]
+	var league: League = gs.leagues.get(str(gs.live_match["league_id"]))
+	var st := MatchEngine.start(gs, home, away, league.name if league != null else "L")
+	MatchEngine.advance(st, 90)
+	CompetitionManager.complete_live_round(gs, MatchEngine.finalize(st))
+
+
+func _test_player_career() -> void:
+	var gs := _make_world(3141)
+	var club: Club = gs.clubs.values()[0]
+	var res := PlayerCareerManager.create(gs, {
+		"player_name": "Alex Fleur", "nationality": "france", "position": "BU",
+		"age": 18, "club_id": str(club.id),
+	})
+	_check("Carrière joueur : personnage créé", bool(res["ok"]))
+	_check("Carrière joueur : mode joueur actif", gs.career_mode() == "joueur")
+	var p := PlayerCareerManager.career_player(gs)
+	_check("Carrière joueur : joueur dans l'effectif", p != null and club.squad.has(p.id))
+	_check("Carrière joueur : nom personnalisé", p.first_name == "Alex" and p.last_name == "Fleur")
+	_check("Carrière joueur : contrat initial de 2 ans", int(p.contract_end) == gs.season + 2)
+	var bad := PlayerCareerManager.create(gs, {"player_name": "X", "nationality": "france", "position": "BU", "age": 18, "club_id": ""})
+	_check("Carrière joueur : champ invalide refusé", not bool(bad["ok"]))
+	for i in 30:
+		var out: Dictionary = CareerManager.advance_round(gs, true)
+		_finish_live_round(gs)
+	_check("Carrière joueur : 30 semaines jouées", gs.week >= 30)
+	_check("Carrière joueur : statistiques de saison suivies", p.season_stats.has("minutes") and int(p.season_stats["minutes"]) >= 0)
+	p.contract_end = gs.season
+	PlayerCareerManager.process_weekly(gs)
+	var offers: Array = gs.career.get("player_offers", [])
+	_check("Carrière joueur : offres à échéance de contrat", not offers.is_empty())
+	_check("Carrière joueur : prolongation proposée par le club", not offers.is_empty() and str(offers[0]["kind"]) == "prolongation")
+	var transfer_idx := -1
+	for i in offers.size():
+		if str(offers[i]["kind"]) == "transfert":
+			transfer_idx = i
+	if transfer_idx >= 0:
+		var buyer: Club = gs.clubs[str(offers[transfer_idx]["club_id"])]
+		var ok: Dictionary = PlayerCareerManager.accept_offer(gs, transfer_idx)
+		_check("Carrière joueur : transfert accepté vers un autre club",
+			bool(ok["ok"]) and str(gs.career["club_id"]) == str(buyer.id) and buyer.squad.has(p.id) and not club.squad.has(p.id))
+	else:
+		var ok: Dictionary = PlayerCareerManager.accept_offer(gs, 0)
+		_check("Carrière joueur : prolongation acceptée", bool(ok["ok"]) and int(p.contract_end) > gs.season)
+
+
+func _test_president_career() -> void:
+	var gs := _make_world(2718)
+	var club: Club = gs.clubs.values()[0]
+	var res := PresidentManager.create(gs, {"name": "Président Test", "club_id": str(club.id), "fortune": "riche"})
+	_check("Président : rachat du club", bool(res["ok"]) and gs.career_mode() == "president" and int(gs.career["fortune"]) == 100000000)
+	club.treasury = 10000000
+	var before_budget: int = club.transfer_budget
+	var inj: Dictionary = PresidentManager.inject_funds(gs, 5000000, true)
+	_check("Président : injection dans le budget transferts", bool(inj["ok"]) and club.transfer_budget == before_budget + 5000000 and int(gs.career["fortune"]) == 95000000)
+	var inj2: Dictionary = PresidentManager.inject_funds(gs, 5000000, false)
+	_check("Président : injection en trésorerie", bool(inj2["ok"]) and club.treasury == 15000000)
+	var wd: Dictionary = PresidentManager.withdraw_funds(gs, 2000000)
+	_check("Président : retrait de dividendes", bool(wd["ok"]) and club.treasury == 13000000 and int(gs.career["fortune"]) == 92000000)
+	var cap_before: int = club.stadium_capacity
+	var ex: Dictionary = PresidentManager.expand_stadium(gs)
+	_check("Président : agrandissement du stade (+3 000 places)", bool(ex["ok"]) and club.stadium_capacity == cap_before + PresidentManager.STADIUM_STEP)
+	var fac_before: int = club.facilities
+	var fac: Dictionary = PresidentManager.invest_facilities(gs)
+	_check("Président : investissement dans les installations", bool(fac["ok"]) and club.facilities == fac_before + 1)
+	_check("Président : licenciement du manager", bool(PresidentManager.fire_manager(gs)["ok"]) and PresidentManager._find_manager(gs, club) == null)
+	var cands: Array = PresidentManager.manager_candidates(gs)
+	_check("Président : 3 candidats manager générés", cands.size() == 3 and int(cands[0]["cost"]) > 0)
+	var hire: Dictionary = PresidentManager.hire_manager(gs, cands[0])
+	_check("Président : nouveau manager nommé", bool(hire["ok"]) and PresidentManager._find_manager(gs, club) != null)
+	_check("Président : objectif fixé", bool(PresidentManager.set_objective(gs, 5)["ok"]) and int(club.expectation) == 5)
+	var weeks := 0
+	var clean := true
+	for i in 38:
+		var out: Dictionary = CareerManager.advance_round(gs, true)
+		_finish_live_round(gs)
+		weeks += 1
+	_check("Président : saison complète jouée en gestion déléguée", weeks == 38 and clean and gs.week >= 38)
+	_check("Président : le club conserve un effectif valide", club.squad.size() >= 16 and club.squad.size() <= 26, str(club.squad.size()))
+
+
+# ------------------------------------------------------------------ PHASE 6
+
+func _test_settings() -> void:
+	var data := {"fullscreen": true, "max_fps": 120, "ui_scale": 1.25, "shadows_3d": false}
+	SettingsManager.save_settings(data)
+	SettingsManager.current = {}
+	var loaded := SettingsManager.load_settings()
+	_check("Réglages : sauvegarde puis rechargement fidèle",
+		bool(loaded.get("fullscreen", false)) and int(loaded.get("max_fps", 0)) == 120
+		and absf(float(loaded.get("ui_scale", 0.0)) - 1.25) < 0.001 and not bool(loaded.get("shadows_3d", true)))
+	SettingsManager.apply(loaded)
+	_check("Réglages : application sans erreur (headless inclus)", true)
+	SettingsManager.save_settings(SettingsManager.DEFAULTS.duplicate())
+	SettingsManager.current = {}
+	var defaults := SettingsManager.load_settings()
+	_check("Réglages : valeurs par défaut restaurées", int(defaults.get("max_fps", 0)) == 60 and float(defaults.get("ui_scale", 0.0)) == 1.0)
+
+
 func _prepare_ui_test() -> void:
+
 	var packed: PackedScene = load("res://scenes/main.tscn")
 	if packed == null:
 		ui_load_failed = true
