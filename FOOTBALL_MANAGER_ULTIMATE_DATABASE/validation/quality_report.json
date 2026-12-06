@@ -1,13 +1,13 @@
 {
  "generated": "2026-12-06",
- "lot": "Lot 1 — Angleterre, Premier League 2026-27",
+ "lot": "Lots 1-7 — saison 2026-27 : Angleterre (PL + Championship), France (Ligue 1 + Ligue 2), Espagne, Italie, Allemagne (D1) — 76 effectifs complets",
  "counts": {
   "countries": 5,
-  "competitions": 6,
-  "clubs": 120,
-  "clubs_with_squad": 30,
-  "players": 982,
-  "contracts": 485,
+  "competitions": 7,
+  "clubs": 138,
+  "clubs_with_squad": 71,
+  "players": 2262,
+  "contracts": 650,
   "loans": 24,
   "free_agents": 8,
   "staff": 16,
@@ -15,6 +15,7 @@
   "players_by_club": {
    "Arsenal": 27,
    "Aston Villa": 51,
+   "Bournemouth": 24,
    "Brentford": 37,
    "Brighton & Hove Albion": 28,
    "Chelsea": 55,
@@ -30,19 +31,59 @@
    "Nottingham Forest": 32,
    "Sunderland": 29,
    "Tottenham Hotspur": 36,
+   "Angers": 34,
+   "Le Havre": 27,
    "Marseille": 22,
    "Monaco": 30,
    "Paris Saint-Germain": 25,
+   "Alavés": 27,
+   "Athletic Bilbao": 33,
    "Atlético Madrid": 25,
    "Barcelona": 38,
+   "Celta Vigo": 34,
+   "Deportivo A Coruña": 29,
+   "Elche": 28,
+   "Espanyol": 28,
+   "Getafe": 36,
+   "Málaga": 26,
+   "Osasuna": 27,
+   "Racing Santander": 26,
+   "Rayo Vallecano": 28,
+   "Real Betis": 25,
    "Real Madrid": 26,
+   "Real Sociedad": 34,
+   "Sevilla": 29,
+   "Valencia": 25,
+   "Villarreal": 31,
+   "Atalanta": 26,
+   "Bologna": 28,
+   "Como": 26,
+   "Fiorentina": 23,
+   "Genoa": 49,
    "Inter Milan": 24,
    "Juventus": 32,
+   "Lazio": 37,
    "AC Milan": 26,
+   "Monza": 29,
    "Napoli": 42,
+   "Roma": 38,
+   "Venezia": 51,
+   "FC Augsburg": 36,
+   "Union Berlin": 30,
+   "Werder Bremen": 37,
    "Borussia Dortmund": 33,
+   "SV Elversberg": 27,
+   "Eintracht Frankfurt": 36,
+   "SC Freiburg": 26,
+   "TSG Hoffenheim": 37,
+   "1. FC Köln": 33,
+   "RB Leipzig": 36,
    "Bayer Leverkusen": 38,
-   "Bayern Munich": 38
+   "Mainz 05": 33,
+   "Borussia Mönchengladbach": 30,
+   "Bayern Munich": 38,
+   "Schalke 04": 27,
+   "VfB Stuttgart": 34
   }
  },
  "squads_modes": {
@@ -72,7 +113,56 @@
   "Inter Milan": "squad",
   "Juventus": "squad",
   "AC Milan": "squad",
-  "Napoli": "squad"
+  "Napoli": "squad",
+  "Angers": "squad",
+  "Auxerre": "squad",
+  "Brest": "squad",
+  "Le Havre": "squad",
+  "Lille": "squad",
+  "Lorient": "squad",
+  "Lyon": "squad",
+  "Nice": "squad",
+  "Rennes": "squad",
+  "Alavés": "squad",
+  "Athletic Bilbao": "squad",
+  "Celta Vigo": "squad",
+  "Deportivo A Coruña": "squad",
+  "Elche": "squad",
+  "Espanyol": "squad",
+  "Getafe": "squad",
+  "Málaga": "squad",
+  "Osasuna": "squad",
+  "Racing Santander": "squad",
+  "Rayo Vallecano": "squad",
+  "Real Betis": "squad",
+  "Real Sociedad": "squad",
+  "Sevilla": "squad",
+  "Valencia": "squad",
+  "Villarreal": "squad",
+  "Atalanta": "squad",
+  "Bologna": "squad",
+  "Como": "squad",
+  "Fiorentina": "squad",
+  "Genoa": "squad",
+  "Lazio": "squad",
+  "Monza": "squad",
+  "Roma": "squad",
+  "Venezia": "squad",
+  "FC Augsburg": "squad",
+  "Union Berlin": "squad",
+  "Werder Bremen": "squad",
+  "SV Elversberg": "apps_fallback",
+  "Eintracht Frankfurt": "squad",
+  "SC Freiburg": "squad",
+  "TSG Hoffenheim": "squad",
+  "1. FC Köln": "squad",
+  "RB Leipzig": "squad",
+  "Mainz 05": "squad",
+  "Borussia Mönchengladbach": "squad",
+  "Schalke 04": "squad",
+  "VfB Stuttgart": "squad",
+  "Dunkerque": "squad",
+  "Bournemouth": "apps_fallback"
  },
  "scraped_failures": [
   {
@@ -88,12 +178,271 @@
    "club": "Paris Saint-Germain",
    "title": "2026–27 Paris Saint-Germain F.C. season",
    "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "club": "fr-national",
+   "title": "2026–27 Championnat National",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "club": "Le Mans",
+   "title": [
+    "2026–27 Le Mans season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Lens",
+   "title": [
+    "2026–27 Lens season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Paris FC",
+   "title": [
+    "2026–27 Paris FC season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Strasbourg",
+   "title": [
+    "2026–27 Strasbourg season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Toulouse",
+   "title": [
+    "2026–27 Toulouse season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Troyes",
+   "title": [
+    "2026–27 Troyes season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Levante",
+   "title": [
+    "2026–27 Levante UD season",
+    "2026–27 Levante season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Cagliari",
+   "title": [
+    "2026–27 Cagliari season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Frosinone",
+   "title": [
+    "2026–27 Frosinone season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Lecce",
+   "title": [
+    "2026–27 Lecce season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Parma",
+   "title": [
+    "2026–27 Parma season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Sassuolo",
+   "title": [
+    "2026–27 Sassuolo season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Torino",
+   "title": [
+    "2026–27 Torino season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Udinese",
+   "title": [
+    "2026–27 Udinese season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Hamburger SV",
+   "title": [
+    "2026–27 Hamburger SV season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "SC Paderborn",
+   "title": [
+    "2026–27 SC Paderborn 07 season",
+    "2026–27 SC Paderborn season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Annecy",
+   "title": [
+    "2026–27 Annecy season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Boulogne",
+   "title": [
+    "2026–27 US Boulogne season",
+    "2026–27 Boulogne season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Clermont",
+   "title": [
+    "2026–27 Clermont season",
+    "2026–27 Top 14 season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Dijon",
+   "title": [
+    "2026–27 Dijon season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Grenoble",
+   "title": [
+    "2026–27 Grenoble season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Guingamp",
+   "title": [
+    "2026–27 Guingamp season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Laval",
+   "title": [
+    "2026–27 Laval season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Metz",
+   "title": [
+    "2026–27 FC Metz season",
+    "2026–27 Metz season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Montpellier",
+   "title": [
+    "2026–27 Montpellier season",
+    "2026–27 Top 14 season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Nancy",
+   "title": [
+    "2026–27 Nancy season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Nantes",
+   "title": [
+    "2026–27 Nantes season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Pau",
+   "title": [
+    "2026–27 Pau season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Red Star",
+   "title": [
+    "2026–27 Red Star season",
+    "2026–27 Red star season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Reims",
+   "title": [
+    "2026–27 Reims season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Rodez",
+   "title": [
+    "2026–27 Rodez season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Saint-Étienne",
+   "title": [
+    "2026–27 Saint-Étienne season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Sochaux",
+   "title": [
+    "2026–27 Sochaux season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Leeds United",
+   "title": [
+    "2026–27 Leeds United F C season",
+    "2026–27 Leeds United season"
+   ],
+   "error": "aucune page avec effectif exploitable"
+  },
+  {
+   "club": "Manchester United",
+   "title": [
+    "2026–27 Manchester United W F C season",
+    "2026–27 Manchester United F C season"
+   ],
+   "error": "aucune page avec effectif exploitable"
   }
  ],
  "status_counts_all_fields": {
-  "VERIFIED": 6686,
-  "ESTIMATED": 20622,
-  "UNKNOWN": 7107
+  "VERIFIED": 12531,
+  "ESTIMATED": 47502,
+  "UNKNOWN": 17004
  },
  "notes": [
   "Effectifs issus des tableaux First-team squad des pages saison Wikipedia ; quand la page ne publie pas d'effectif, repli sur le tableau d'apparitions (joueurs transférés sortants exclus) — mode apps_fallback.",

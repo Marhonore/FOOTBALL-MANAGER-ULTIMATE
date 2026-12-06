@@ -24,12 +24,13 @@
   "code": "FRA",
   "coverage": {
    "divisions_planned": 3,
-   "divisions_covered": 1,
+   "divisions_covered": 2,
    "covered": [
-    "Ligue 1 2026-27 (niveau 1 : 18 clubs vérifiés, effectifs pour 0 clubs)"
+    "Ligue 1 2026-27 (niveau 1 : 18 clubs vérifiés, effectifs pour 0 clubs)",
+    "Ligue 2 2026-27 (niveau 2 : 18 clubs vérifiés, effectifs pour 0 clubs)"
    ],
    "not_covered": [
-    "D2 et D3 de France",
+    "D3 de France",
     "effectifs des clubs restants"
    ]
   },
@@ -47,7 +48,8 @@
     "La Liga 2026-27 (niveau 1 : 20 clubs vérifiés, effectifs pour 0 clubs)"
    ],
    "not_covered": [
-    "D2 et D3 de Espagne",
+    "D2 de Espagne",
+    "D3 de Espagne",
     "effectifs des clubs restants"
    ]
   },
@@ -65,7 +67,8 @@
     "Serie A 2026-27 (niveau 1 : 20 clubs vérifiés, effectifs pour 0 clubs)"
    ],
    "not_covered": [
-    "D2 et D3 de Italie",
+    "D2 de Italie",
+    "D3 de Italie",
     "effectifs des clubs restants"
    ]
   },
@@ -83,7 +86,8 @@
     "Bundesliga 2026-27 (niveau 1 : 18 clubs vérifiés, effectifs pour 0 clubs)"
    ],
    "not_covered": [
-    "D2 et D3 de Allemagne",
+    "D2 de Allemagne",
+    "D3 de Allemagne",
     "effectifs des clubs restants"
    ]
   },

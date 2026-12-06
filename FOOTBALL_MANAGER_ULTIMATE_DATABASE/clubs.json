@@ -5188,6 +5188,1518 @@
   "squad_status": "non recherche"
  },
  {
+  "id": "fr-annecy",
+  "name": "Annecy",
+  "short_name": "Annecy",
+  "country": "france",
+  "city": {
+   "value": "Annecy",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Parc des Sports",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 15660,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-boulogne",
+  "name": "Boulogne",
+  "short_name": "Boulogne",
+  "country": "france",
+  "city": {
+   "value": "Boulogne-sur-Mer",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade de la Libération",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 9534,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-clermont",
+  "name": "Clermont",
+  "short_name": "Clermont",
+  "country": "france",
+  "city": {
+   "value": "Clermont-Ferrand",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade Gabriel-Montpied",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 11980,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-dijon",
+  "name": "Dijon",
+  "short_name": "Dijon",
+  "country": "france",
+  "city": {
+   "value": "Dijon",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade Gaston Gérard",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 15995,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-dunkerque",
+  "name": "Dunkerque",
+  "short_name": "Dunkerque",
+  "country": "france",
+  "city": {
+   "value": "Dunkirk",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade Marcel-Tribut",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 4933,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-grenoble",
+  "name": "Grenoble",
+  "short_name": "Grenoble",
+  "country": "france",
+  "city": {
+   "value": "Grenoble",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade des Alpes",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 20068,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-guingamp",
+  "name": "Guingamp",
+  "short_name": "Guingamp",
+  "country": "france",
+  "city": {
+   "value": "Guingamp",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade de Roudourou",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 18378,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-laval",
+  "name": "Laval",
+  "short_name": "Laval",
+  "country": "france",
+  "city": {
+   "value": "Laval",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade Francis Le Basser",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 18607,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-metz",
+  "name": "Metz",
+  "short_name": "Metz",
+  "country": "france",
+  "city": {
+   "value": "Longeville-lès-Metz",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade Saint-Symphorien",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 28786,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-montpellier",
+  "name": "Montpellier",
+  "short_name": "Montpellier",
+  "country": "france",
+  "city": {
+   "value": "Montpellier",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade de la Mosson",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 32900,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-nancy",
+  "name": "Nancy",
+  "short_name": "Nancy",
+  "country": "france",
+  "city": {
+   "value": "Tomblaine",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade Marcel Picot",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 20087,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-nantes",
+  "name": "Nantes",
+  "short_name": "Nantes",
+  "country": "france",
+  "city": {
+   "value": "Nantes",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade de la Beaujoire",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 35322,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-pau",
+  "name": "Pau",
+  "short_name": "Pau",
+  "country": "france",
+  "city": {
+   "value": "Pau",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Nouste Camp",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 4031,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-red-star",
+  "name": "Red Star",
+  "short_name": "Red Star",
+  "country": "france",
+  "city": {
+   "value": "Paris (Saint-Ouen)",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade Bauer",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 10000,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-reims",
+  "name": "Reims",
+  "short_name": "Reims",
+  "country": "france",
+  "city": {
+   "value": "Reims",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade Auguste-Delaune",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 21029,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-rodez",
+  "name": "Rodez",
+  "short_name": "Rodez",
+  "country": "france",
+  "city": {
+   "value": "Rodez",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade Paul-Lignon",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 5955,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-saint-etienne",
+  "name": "Saint-Étienne",
+  "short_name": "Saint-Étienne",
+  "country": "france",
+  "city": {
+   "value": "Saint-Étienne",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade Geoffroy-Guichard",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 41965,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
+  "id": "fr-sochaux",
+  "name": "Sochaux",
+  "short_name": "Sochaux",
+  "country": "france",
+  "city": {
+   "value": "Montbéliard",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "competition": "fr-ligue-2",
+  "division": 2,
+  "stadium": {
+   "value": "Stade Auguste-Bonal",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "stadium_capacity": {
+   "value": 20005,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "founded": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "coach": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "president": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "budget": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "squad_value": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "colors": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "kit_supplier": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "main_sponsor": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "website": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "season": "2026-27",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "source_checked": "2026-12-06",
+  "squad_status": "non recherche"
+ },
+ {
   "id": "es-alaves",
   "name": "Alavés",
   "short_name": "Alavés",

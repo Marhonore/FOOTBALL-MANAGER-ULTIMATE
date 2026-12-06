@@ -1,6 +1,7 @@
 # Scraper Wikipedia -> db_build/scraped/scraped_data.json
 # Sources : pages saison 2026-27 de Wikipedia (EN). Cache HTML dans db_build/cache/.
 import json, os, re, html, time, urllib.request, urllib.parse
+from urllib.error import HTTPError
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(BASE, "cache")
@@ -65,6 +66,11 @@ def fetch(title):
             open(fn, "w", encoding="utf-8").write(data)
             time.sleep(0.5)
             return data
+        except HTTPError as e:
+            if e.code in (404, 410):
+                raise
+            last = e
+            time.sleep(1.5)
         except Exception as e:
             last = e
             time.sleep(1.5)
@@ -309,6 +315,179 @@ for comp_id, (comp_name, country_fr, country_en, level, title) in LEAGUES.items(
     except Exception as e:
         result["failures"].append({"club": comp_id, "title": title, "error": str(e)[:120]})
         print("ECHEC ligue", comp_name, e)
+
+# ============ PASS 2 : D1 étrangères restantes + France L2/L3 ============
+import unicodedata as _ud
+
+def norm_key(s):
+    s = _ud.normalize("NFD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+def club_tokens(club):
+    s = _ud.normalize("NFD", club).encode("ascii", "ignore").decode().lower()
+    return [t for t in re.split(r"[^a-z0-9]+", s) if t]
+
+SUFFIX_OK = {"fc", "cf", "ac", "as", "sc", "afc", "ssc", "ssd", "us", "ud", "cd", "ca",
+             "rc", "sk", "fk", "bk", "if", "ff", "sv", "tsv", "vfb", "vfl", "fsv", "tsg",
+             "rb", "kgaa", "ev", "eintracht", "borussia", "club", "calcio", "foot",
+             "football", "fussball", "ballspielverein", "olympique", "olympic",
+             "sporting", "sportclub", "sportverein", "deportivo", "real", "athletic",
+             "atletico", "union", "saint", "sainte", "ste", "lille", "losc"}
+
+def token_ok(tok, ctoks):
+    if tok.isdigit() or len(tok) <= 3:
+        return True
+    if tok in SUFFIX_OK:
+        return True
+    for ct in ctoks:
+        if len(tok) >= 4 and len(ct) >= 4 and (tok.startswith(ct) or ct.startswith(tok)):
+            return True
+    return False
+
+def title_ok(title, club):
+    m = re.match(r"^2026[\u2013-]27\s+(.+)\s+season$", title)
+    if not m:
+        return False
+    ct = club_tokens(club)
+    toks = club_tokens(m.group(1))
+    rem = [t for t in toks if t not in ct]
+    return all(token_ok(t, ct) for t in rem)
+
+def api_search(club):
+    q = "2026\u201327 %s season" % club
+    url = ("https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%s"
+           "&format=json&srlimit=5" % urllib.parse.quote(q))
+    req = urllib.request.Request(url, headers=UA)
+    for _ in range(4):
+        try:
+            d = json.loads(urllib.request.urlopen(req, timeout=40).read().decode("utf-8", "replace"))
+            time.sleep(0.3)
+            return [h["title"] for h in d.get("query", {}).get("search", [])
+                    if h["title"].startswith("2026") and "season" in h["title"].lower()]
+        except Exception:
+            time.sleep(2.0)
+    return []
+
+def article_title(club):
+    url = ("https://en.wikipedia.org/w/api.php?action=query&titles=%s&redirects=1&format=json"
+           % urllib.parse.quote(club))
+    req = urllib.request.Request(url, headers=UA)
+    for _ in range(4):
+        try:
+            d = json.loads(urllib.request.urlopen(req, timeout=40).read().decode("utf-8", "replace"))
+            time.sleep(0.3)
+            for p in d.get("query", {}).get("pages", {}).values():
+                if int(p.get("pageid", -1)) > 0:
+                    return p["title"]
+            return None
+        except Exception:
+            time.sleep(2.0)
+    return None
+
+NEW_LEAGUES = {
+    "fr-ligue-2": ("Ligue 2", "France", "france", 2, "2026\u201327 Ligue 2"),
+    "fr-national": ("Championnat National", "France", "france", 3, "2026\u201327 Championnat National"),
+}
+for comp_id, (comp_name, country_fr, country_en, level, title) in NEW_LEAGUES.items():
+    if comp_id in result["leagues"]:
+        continue
+    try:
+        page = fetch(title)
+        teams = parse_league_teams(page)
+        if teams:
+            result["leagues"][comp_id] = {
+                "name": comp_name, "country_fr": country_fr, "country_en": country_en,
+                "level": level, "source": "https://en.wikipedia.org/wiki/" + title.replace(" ", "_"),
+                "teams": teams}
+            print("OK  ligue %-18s %2d clubs" % (comp_name, len(teams)))
+        else:
+            result["failures"].append({"club": comp_id, "title": title, "error": "table des clubs introuvable"})
+            print("ECHEC ligue", comp_name)
+    except Exception as e:
+        result["failures"].append({"club": comp_id, "title": title, "error": str(e)[:120]})
+        print("ECHEC ligue", comp_name, e)
+
+def cache_candidates(club):
+    ct = club_tokens(club)
+    out = []
+    for fn in os.listdir(CACHE):
+        m = re.match(r"^2026_27_(.+)_season\.html$", fn)
+        if not m:
+            continue
+        body = m.group(1)
+        bt = club_tokens(body)
+        if not any(b in ct or (len(b) >= 4 and len(c) >= 4 and (b.startswith(c) or c.startswith(b)))
+                   for b in bt for c in ct):
+            continue
+        title = "2026\u201327 " + re.sub(r"\s+", " ", body.replace("_", " ")).strip() + " season"
+        if title_ok(title, club) and title not in out:
+            out.append(title)
+    return out
+
+def _have(club):
+    k = norm_key(club)
+    for ex in result["squads"]:
+        ke = norm_key(ex)
+        if k == ke or k.startswith(ke) or ke.startswith(k):
+            return True
+    return False
+
+targets = []
+for comp in ["fr-ligue-1", "es-la-liga", "it-serie-a", "de-bundesliga", "fr-ligue-2", "fr-national"]:
+    lg = result["leagues"].get(comp)
+    if not lg:
+        continue
+    for t in lg["teams"]:
+        if t["name"] not in [x[0] for x in targets] and not _have(t["name"]):
+            targets.append((t["name"], comp))
+for retry in ["Bournemouth", "Leeds United", "Manchester United"]:
+    if not _have(retry):
+        targets.append((retry, "eng-premier-league"))
+
+print("PASS 2 : %d effectifs a collecter" % len(targets))
+for nm, comp in targets:
+    if _have(nm):
+        continue
+    cands = cache_candidates(nm)
+    for extra in ["2026\u201327 %s season" % nm]:
+        if extra not in cands and title_ok(extra, nm):
+            cands.append(extra)
+    art = article_title(nm)
+    if art:
+        t = "2026\u201327 %s season" % art
+        if t not in cands and title_ok(t, nm):
+            cands.append(t)
+    for t in api_search(nm):
+        if t not in cands and title_ok(t, nm):
+            cands.append(t)
+    got = None
+    for title in cands:
+        if not title_ok(title, nm):
+            continue
+        try:
+            page = fetch(title)
+        except Exception:
+            continue
+        players = parse_squad(page, title)
+        mode = "squad"
+        if not players or len(players) < 10:
+            apps = parse_apps(page)
+            if apps and len(apps) >= 15:
+                excl = transfers_out_names(page)
+                apps = [a for a in apps if a["name"].lower() not in excl]
+                if len(apps) >= 15:
+                    players = apps
+                    mode = "apps_fallback"
+        if players and len(players) >= 10:
+            got = {"source": "https://en.wikipedia.org/wiki/" + title.replace(" ", "_"),
+                   "title": title, "mode": mode, "players": players}
+            break
+    if got:
+        result["squads"][nm] = got
+        print("OK  %-30s %2d joueurs (%s)" % (nm, len(got["players"]), got["mode"]))
+    else:
+        result["failures"].append({"club": nm, "title": cands[:2], "error": "aucune page avec effectif exploitable"})
+        print("ECHEC", nm)
 
 with open(os.path.join(OUT, "scraped_data.json"), "w", encoding="utf-8") as f:
     json.dump(result, f, ensure_ascii=False, indent=1)

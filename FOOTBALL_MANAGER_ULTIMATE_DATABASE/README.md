@@ -8,20 +8,20 @@ Base de données footballistique réelle pour FOOTBALL MANAGER ULTIMATE (Godot 4
 | Périmètre | Réalisé | Non réalisé |
 |---|---|---|
 | Pays européens | **5 / ~50** (Angleterre, France, Espagne, Italie, Allemagne) | ~45 pays — voir `validation/missing_data.json` |
-| Compétitions | **6** (Premier League + Championship + Ligue 1 + La Liga + Serie A + Bundesliga) | formats et règlements hors PL : UNKNOWN |
-| Clubs | **120** (identités vérifiées, stades/capacités quand publiés) | D2/D3 de la plupart des pays |
-| Clubs avec effectif | **30 / 120** | 90 clubs sans effectif (liste dans `validation/missing_data.json`) |
-| Joueurs | **982** (identités vérifiées depuis les pages saison 2026-27) | ~70 000 joueurs visés par la mission |
-| Contrats | **485** (fins de contrat vérifiées quand publiées) | — |
+| Compétitions | **7** (Premier League + Championship + Ligue 1 + Ligue 2 + La Liga + Serie A + Bundesliga) | formats et règlements hors PL : UNKNOWN |
+| Clubs | **138** (identités vérifiées, stades/capacités quand publiés) | D2/D3 de la plupart des pays |
+| Clubs avec effectif | **71 / 138** | 67 clubs sans effectif (liste dans `validation/missing_data.json`) |
+| Joueurs | **2262** (identités vérifiées depuis les pages saison 2026-27) | ~70 000 joueurs visés par la mission |
+| Contrats | **650** (fins de contrat vérifiées quand publiées) | — |
 | Prêts | **24** prêts documentés en détail (Arsenal/Liverpool/Hull) | prêts des autres clubs : inclus dans les effectifs, non détaillés |
 | Agents libres | **8** (confirmés sans club au 06/12/2026) | — |
 | Staff | **16** membres (3 clubs) | staff des autres clubs |
 | Sélections nationales | 0 | prévu dans un lot ultérieur |
 
-Effectifs (mode) : 23 effectifs publiés, 4 dérivés du tableau d'apparitions
-(joueurs transférés sortants exclus — Brighton, Crystal Palace, Fulham, Sunderland).
+Effectifs (mode) : 70 effectifs publiés, 6 dérivés du tableau d'apparitions
+(joueurs transférés sortants exclus — Bournemouth, Brighton & Hove Albion, Crystal Palace, Fulham, SV Elversberg, Sunderland).
 
-## Statuts des informations (compte réel : 6686 VERIFIED / 20622 ESTIMATED / 7107 UNKNOWN)
+## Statuts des informations (compte réel : 12531 VERIFIED / 47502 ESTIMATED / 17004 UNKNOWN)
 
 - **VERIFIED** : confirmée par une source de `sources.json` (consultée le 2026-12-06).
 - **ESTIMATED** : estimation clairement identifiée (attributs de jeu, note générale, potentiel, valeur marchande, salaire). **Ce ne sont jamais des statistiques officielles** — profil par poste, modulé par l'âge, tirage déterministe par identifiant, confiance `low`.
@@ -57,11 +57,11 @@ Le jeu lit déjà du JSON. Pour fusionner cette base réelle avec le monde du je
 
 Méthode (§8 de la mission) : par pays et division → identification des clubs → vérification de participation → effectifs → sources → contrôles qualité → export → relecture. Les lots suivants conserveront les mêmes identifiants et formats.
 
-Faits (lots 1 à 5) : 20 clubs de PL identifiés ; effectifs complets vérifiés pour 17 clubs de PL (Arsenal, Liverpool, Hull manuellement avec détails ; 14 autres scrappés) ; 5 grands championnats (clubs et stades vérifiés) ; effectifs complets de 13 grands clubs européens (Real Madrid, Barcelona, Atlético, Bayern, Leverkusen, Dortmund, PSG, Marseille, Monaco, Inter, Juventus, Milan, Napoli).
+Faits (lots 1 à 7) : Angleterre — 20 clubs de PL identifiés (effectifs complets pour 17, dont Arsenal/Liverpool/Hull traités manuellement avec détails) et 24 clubs de Championship vérifiés ; France — Ligue 1 (18 clubs) et Ligue 2 (18 clubs) vérifiées (effectifs pour les clubs dont la page source publie un effectif ; le National D3 n'existe pas dans les sources consultées) ; Espagne, Italie, Allemagne — D1 complètes (20+20+18 clubs vérifiés) avec effectifs complets pour les clubs publiés (Real Madrid, Barcelona, Atlético, Sevilla, Valencia, Villarreal, Real Sociedad, Betis, Athletic, Roma, Juventus, Inter, Milan, Napoli, Lazio, Bayern, Dortmund, Leverkusen, Stuttgart, Leipzig et autres). Un fichier `statistics/top_young_players.json` classe les pépites (U21) par potentiel estimé.
 
-Manquants déclarés : effectifs de Bournemouth, Leeds United, Manchester United (aucun tableau d'effectif publié sur leurs pages source), effectifs des 100 autres clubs (Championship et D1 européennes), D2/D3 de France/Espagne/Italie/Allemagne, League One, 45 autres pays, sélections nationales. **Aucun pays ne sera déclaré terminé tant que ses clubs et effectifs manquent.**
+Manquants déclarés : effectifs des clubs dont la page source ne publie aucun tableau (aucune invention pour les combler), Championnat National (D3 française, page absente des sources), League One, 45 autres pays, sélections nationales. **Aucun pays ne sera déclaré terminé tant que ses clubs et effectifs manquent.**
 
-Prochains lots proposés : (1) effectifs des clubs de Ligue 1 restants (France prioritaire) ; (2) effectifs des autres clubs de PL ; (3) Championship ; (4) La Liga / Serie A / Bundesliga restants.
+Prochains lots proposés : (1) effectifs manquants des D1 via d'autres pages sources ; (2) effectifs du Championship ; (3) sélections nationales majeures.
 
 ## Régénérer / valider
 

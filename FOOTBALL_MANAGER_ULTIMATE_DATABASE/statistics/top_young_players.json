@@ -1,0 +1,912 @@
+{
+ "title": "Pépites — joueurs de 21 ans ou moins triés par potentiel",
+ "note": "Classement établi UNIQUEMENT sur les potentiels estimés par le jeu (statut ESTIMATED, confiance faible) et sur des âges vérifiés (date de naissance ou âge publié par la source). Ce ne sont jamais des données officielles.",
+ "criteria": {
+  "age_max": 21,
+  "sort": "potential (ESTIMATED) décroissant",
+  "limit": 100
+ },
+ "count": 100,
+ "players": [
+  {
+   "id": "eng-arsenal-myles-lewis-skelly",
+   "name": "Myles Lewis-Skelly",
+   "age": 20,
+   "club": "Arsenal",
+   "position": "DM",
+   "overall_estimated": 65,
+   "potential_estimated": 74
+  },
+  {
+   "id": "eng-aston-villa-johan-manzambi",
+   "name": "Johan Manzambi",
+   "age": 21,
+   "club": "Aston Villa",
+   "position": "CM",
+   "overall_estimated": 65,
+   "potential_estimated": 74
+  },
+  {
+   "id": "eng-chelsea-kiano-dyer",
+   "name": "Kiano Dyer",
+   "age": 20,
+   "club": "Chelsea",
+   "position": "CM",
+   "overall_estimated": 65,
+   "potential_estimated": 74
+  },
+  {
+   "id": "es-elche-javi-morcillo",
+   "name": "Javi Morcillo",
+   "age": 20,
+   "club": "Elche",
+   "position": "CM",
+   "overall_estimated": 65,
+   "potential_estimated": 74
+  },
+  {
+   "id": "it-fiorentina-christ-inao-oulai",
+   "name": "Christ Inao Oulaï",
+   "age": 20,
+   "club": "Fiorentina",
+   "position": "CM",
+   "overall_estimated": 65,
+   "potential_estimated": 74
+  },
+  {
+   "id": "eng-aston-villa-mason-cotcher",
+   "name": "Mason Cotcher",
+   "age": 20,
+   "club": "Aston Villa",
+   "position": "CF",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-aston-villa-triston-rowe",
+   "name": "Triston Rowe",
+   "age": 20,
+   "club": "Aston Villa",
+   "position": "RB",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-brentford-romelle-donovan",
+   "name": "Romelle Donovan",
+   "age": 20,
+   "club": "Brentford",
+   "position": "AM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-chelsea-dario-essugo",
+   "name": "Dário Essugo",
+   "age": 21,
+   "club": "Chelsea",
+   "position": "DM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-chelsea-reggie-watson",
+   "name": "Reggie Watson",
+   "age": 16,
+   "club": "Chelsea",
+   "position": "CM",
+   "overall_estimated": 61,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-coventry-city-caleb-yirenkyi",
+   "name": "Caleb Yirenkyi",
+   "age": 20,
+   "club": "Coventry City",
+   "position": "CM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-coventry-city-kai-andrews",
+   "name": "Kai Andrews",
+   "age": 20,
+   "club": "Coventry City",
+   "position": "CM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-hull-city-jens-hjerto-dahl",
+   "name": "Jens Hjertø-Dahl",
+   "age": 21,
+   "club": "Hull City",
+   "position": "CM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-newcastle-united-aladji-bamba",
+   "name": "Aladji Bamba",
+   "age": 20,
+   "club": "Newcastle United",
+   "position": "DM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-newcastle-united-lewis-miley",
+   "name": "Lewis Miley",
+   "age": 20,
+   "club": "Newcastle United",
+   "position": "CM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-newcastle-united-sean-steur",
+   "name": "Sean Steur",
+   "age": 18,
+   "club": "Newcastle United",
+   "position": "CM",
+   "overall_estimated": 61,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-tottenham-hotspur-archie-gray",
+   "name": "Archie Gray",
+   "age": 20,
+   "club": "Tottenham Hotspur",
+   "position": "DM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-tottenham-hotspur-lucas-bergvall",
+   "name": "Lucas Bergvall",
+   "age": 20,
+   "club": "Tottenham Hotspur",
+   "position": "CM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "es-barcelona-brian-farinas",
+   "name": "Brian Fariñas",
+   "age": 20,
+   "club": "Barcelona",
+   "position": "MF",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "es-barcelona-ebrima-tunkara",
+   "name": "Ebrima Tunkara",
+   "age": 16,
+   "club": "Barcelona",
+   "position": "MF",
+   "overall_estimated": 61,
+   "potential_estimated": 73
+  },
+  {
+   "id": "es-barcelona-pedro-villar",
+   "name": "Pedro Villar",
+   "age": 18,
+   "club": "Barcelona",
+   "position": "MF",
+   "overall_estimated": 61,
+   "potential_estimated": 73
+  },
+  {
+   "id": "fr-paris-saint-germain-dro-fernandez",
+   "name": "Dro Fernández",
+   "age": 18,
+   "club": "Paris Saint-Germain",
+   "position": "CM",
+   "overall_estimated": 61,
+   "potential_estimated": 73
+  },
+  {
+   "id": "fr-paris-saint-germain-senny-mayulu",
+   "name": "Senny Mayulu",
+   "age": 20,
+   "club": "Paris Saint-Germain",
+   "position": "CM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "fr-paris-saint-germain-warren-zaire-emery",
+   "name": "Warren Zaïre-Emery",
+   "age": 20,
+   "club": "Paris Saint-Germain",
+   "position": "CM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "it-ac-milan-christian-comotto",
+   "name": "Christian Comotto",
+   "age": 18,
+   "club": "AC Milan",
+   "position": "CM",
+   "overall_estimated": 61,
+   "potential_estimated": 73
+  },
+  {
+   "id": "it-bologna-marco-libra",
+   "name": "Marco Libra",
+   "age": 18,
+   "club": "Bologna",
+   "position": "CM",
+   "overall_estimated": 61,
+   "potential_estimated": 73
+  },
+  {
+   "id": "it-bologna-mikel-amondarain",
+   "name": "Mikel Amondarain",
+   "age": 21,
+   "club": "Bologna",
+   "position": "CM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "it-como-adrian-lahdo",
+   "name": "Adrian Lahdo",
+   "age": 18,
+   "club": "Como",
+   "position": "CM",
+   "overall_estimated": 61,
+   "potential_estimated": 73
+  },
+  {
+   "id": "it-inter-milan-aleksandar-stankovic",
+   "name": "Aleksandar Stanković",
+   "age": 21,
+   "club": "Inter Milan",
+   "position": "DM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "it-juventus-augusto-owusu",
+   "name": "Augusto Owusu",
+   "age": 21,
+   "club": "Juventus",
+   "position": "CM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "it-lazio-pietro-pinelli",
+   "name": "Pietro Pinelli",
+   "age": 20,
+   "club": "Lazio",
+   "position": "DM",
+   "overall_estimated": 64,
+   "potential_estimated": 73
+  },
+  {
+   "id": "eng-aston-villa-bradley-burrowes",
+   "name": "Bradley Burrowes",
+   "age": 18,
+   "club": "Aston Villa",
+   "position": "CM",
+   "overall_estimated": 60,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-aston-villa-jamaldeen-jimoh-aloba",
+   "name": "Jamaldeen Jimoh-Aloba",
+   "age": 20,
+   "club": "Aston Villa",
+   "position": "AM",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-aston-villa-kane-taylor",
+   "name": "Kane Taylor",
+   "age": 21,
+   "club": "Aston Villa",
+   "position": "CM",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-aston-villa-rory-wilson",
+   "name": "Rory Wilson",
+   "age": 20,
+   "club": "Aston Villa",
+   "position": "CF",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-brentford-benjamin-fredrick",
+   "name": "Benjamin Fredrick",
+   "age": 21,
+   "club": "Brentford",
+   "position": "RB",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-brentford-yunus-emre-konak",
+   "name": "Yunus Emre Konak",
+   "age": 20,
+   "club": "Brentford",
+   "position": "DM",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-chelsea-dastan-satpayev",
+   "name": "Dastan Satpayev",
+   "age": 18,
+   "club": "Chelsea",
+   "position": "ST",
+   "overall_estimated": 60,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-chelsea-dujuan-richards",
+   "name": "Dujuan Richards",
+   "age": 21,
+   "club": "Chelsea",
+   "position": "ST",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-chelsea-ishe-samuels-smith",
+   "name": "Ishé Samuels-Smith",
+   "age": 20,
+   "club": "Chelsea",
+   "position": "LB",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-chelsea-josh-acheampong",
+   "name": "Josh Acheampong",
+   "age": 20,
+   "club": "Chelsea",
+   "position": "RB",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-chelsea-mahdi-nicoll-jazuli",
+   "name": "Mahdi Nicoll-Jazuli",
+   "age": 16,
+   "club": "Chelsea",
+   "position": "CM",
+   "overall_estimated": 60,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-chelsea-marco-palestra",
+   "name": "Marco Palestra",
+   "age": 21,
+   "club": "Chelsea",
+   "position": "RB",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-chelsea-reggie-walsh",
+   "name": "Reggie Walsh",
+   "age": 18,
+   "club": "Chelsea",
+   "position": "CM",
+   "overall_estimated": 60,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-ipswich-town-abdoul-ouattara",
+   "name": "Abdoul Ouattara",
+   "age": 21,
+   "club": "Ipswich Town",
+   "position": "LB",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-liverpool-jayden-danns",
+   "name": "Jayden Danns",
+   "age": 20,
+   "club": "Liverpool",
+   "position": "CF",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-manchester-city-nico-o-reilly",
+   "name": "Nico O'Reilly",
+   "age": 21,
+   "club": "Manchester City",
+   "position": "CM",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-newcastle-united-mason-miley",
+   "name": "Mason Miley",
+   "age": 18,
+   "club": "Newcastle United",
+   "position": "CM",
+   "overall_estimated": 60,
+   "potential_estimated": 72
+  },
+  {
+   "id": "eng-tottenham-hotspur-luca-williams-barnett",
+   "name": "Lucá Williams-Barnett",
+   "age": 18,
+   "club": "Tottenham Hotspur",
+   "position": "ST",
+   "overall_estimated": 60,
+   "potential_estimated": 72
+  },
+  {
+   "id": "es-barcelona-orian-goren",
+   "name": "Orian Goren",
+   "age": 17,
+   "club": "Barcelona",
+   "position": "MF",
+   "overall_estimated": 60,
+   "potential_estimated": 72
+  },
+  {
+   "id": "es-elche-adam-boayar",
+   "name": "Adam Boayar",
+   "age": 21,
+   "club": "Elche",
+   "position": "AM",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "es-elche-facundo-buonanotte",
+   "name": "Facundo Buonanotte",
+   "age": 21,
+   "club": "Elche",
+   "position": "CF",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "it-ac-milan-francesco-camarda",
+   "name": "Francesco Camarda",
+   "age": 18,
+   "club": "AC Milan",
+   "position": "ST",
+   "overall_estimated": 60,
+   "potential_estimated": 72
+  },
+  {
+   "id": "it-fiorentina-alieu-njie",
+   "name": "Alieu Njie",
+   "age": 21,
+   "club": "Fiorentina",
+   "position": "LW",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "it-juventus-jeff-ekhator",
+   "name": "Jeff Ekhator",
+   "age": 20,
+   "club": "Juventus",
+   "position": "ST",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "it-lazio-federico-serra",
+   "name": "Federico Serra",
+   "age": 20,
+   "club": "Lazio",
+   "position": "CF",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "it-lazio-valerio-farcomeni",
+   "name": "Valerio Farcomeni",
+   "age": 20,
+   "club": "Lazio",
+   "position": "CM",
+   "overall_estimated": 63,
+   "potential_estimated": 72
+  },
+  {
+   "id": "de-schalke-04-vitalie-becker",
+   "name": "Vitalie Becker",
+   "age": 21,
+   "club": "Schalke 04",
+   "position": "LB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-aston-villa-brian-madjo",
+   "name": "Brian Madjo",
+   "age": 17,
+   "club": "Aston Villa",
+   "position": "CF",
+   "overall_estimated": 59,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-aston-villa-fletcher-boyd",
+   "name": "Fletcher Boyd",
+   "age": 18,
+   "club": "Aston Villa",
+   "position": "AM",
+   "overall_estimated": 59,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-aston-villa-kosta-nedeljkovic",
+   "name": "Kosta Nedeljković",
+   "age": 20,
+   "club": "Aston Villa",
+   "position": "RB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-aston-villa-travis-patterson",
+   "name": "Travis Patterson",
+   "age": 21,
+   "club": "Aston Villa",
+   "position": "LB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-aston-villa-zepiqueno-redmond",
+   "name": "Zépiqueno Redmond",
+   "age": 20,
+   "club": "Aston Villa",
+   "position": "CF",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-brentford-antoni-milambo",
+   "name": "Antoni Milambo",
+   "age": 21,
+   "club": "Brentford",
+   "position": "AM",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-brentford-benjamin-arthur",
+   "name": "Benjamin Arthur",
+   "age": 21,
+   "club": "Brentford",
+   "position": "CB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-brentford-el-hadji-malick-diouf",
+   "name": "El Hadji Malick Diouf",
+   "age": 21,
+   "club": "Brentford",
+   "position": "LB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-brentford-gustavo-nunes",
+   "name": "Gustavo Nunes",
+   "age": 21,
+   "club": "Brentford",
+   "position": "LW",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-brentford-jayden-meghoma",
+   "name": "Jayden Meghoma",
+   "age": 20,
+   "club": "Brentford",
+   "position": "LB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-brentford-kim-ji-soo",
+   "name": "Kim Ji-soo",
+   "age": 21,
+   "club": "Brentford",
+   "position": "CB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-chelsea-aaron-anselmino",
+   "name": "Aarón Anselmino",
+   "age": 21,
+   "club": "Chelsea",
+   "position": "CB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-chelsea-jorrel-hato",
+   "name": "Jorrel Hato",
+   "age": 20,
+   "club": "Chelsea",
+   "position": "LB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-coventry-city-aidan-dausch",
+   "name": "Aidan Dausch",
+   "age": 20,
+   "club": "Coventry City",
+   "position": "FW",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-coventry-city-george-shepherd",
+   "name": "George Shepherd",
+   "age": 17,
+   "club": "Coventry City",
+   "position": "AM",
+   "overall_estimated": 59,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-coventry-city-harvey-broad",
+   "name": "Harvey Broad",
+   "age": 21,
+   "club": "Coventry City",
+   "position": "LB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-coventry-city-isaac-moore",
+   "name": "Isaac Moore",
+   "age": 20,
+   "club": "Coventry City",
+   "position": "CM",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-everton-tyler-dibling",
+   "name": "Tyler Dibling",
+   "age": 20,
+   "club": "Everton",
+   "position": "RW",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-everton-tyrique-george",
+   "name": "Tyrique George",
+   "age": 20,
+   "club": "Everton",
+   "position": "RW",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-liverpool-rio-ngumoha",
+   "name": "Rio Ngumoha",
+   "age": 18,
+   "club": "Liverpool",
+   "position": "LW",
+   "overall_estimated": 59,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-manchester-city-kaden-braithwaite",
+   "name": "Kaden Braithwaite",
+   "age": 18,
+   "club": "Manchester City",
+   "position": "CB",
+   "overall_estimated": 59,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-newcastle-united-antonio-cordero",
+   "name": "Antonio Cordero",
+   "age": 20,
+   "club": "Newcastle United",
+   "position": "LW",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-newcastle-united-sam-alabi",
+   "name": "Sam Alabi",
+   "age": 17,
+   "club": "Newcastle United",
+   "position": "CM",
+   "overall_estimated": 59,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-nottingham-forest-eric-da-silva-moreira",
+   "name": "Eric da Silva Moreira",
+   "age": 20,
+   "club": "Nottingham Forest",
+   "position": "RB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-nottingham-forest-tyler-bindon",
+   "name": "Tyler Bindon",
+   "age": 21,
+   "club": "Nottingham Forest",
+   "position": "CB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "eng-tottenham-hotspur-souza",
+   "name": "Souza",
+   "age": 20,
+   "club": "Tottenham Hotspur",
+   "position": "LB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "es-barcelona-hamza-abdelkarim",
+   "name": "Hamza Abdelkarim",
+   "age": 18,
+   "club": "Barcelona",
+   "position": "FW",
+   "overall_estimated": 59,
+   "potential_estimated": 71
+  },
+  {
+   "id": "es-barcelona-jesse-bisiwu",
+   "name": "Jesse Bisiwu",
+   "age": 18,
+   "club": "Barcelona",
+   "position": "FW",
+   "overall_estimated": 59,
+   "potential_estimated": 71
+  },
+  {
+   "id": "es-barcelona-oscar-gistau",
+   "name": "Òscar Gistau",
+   "age": 18,
+   "club": "Barcelona",
+   "position": "FW",
+   "overall_estimated": 59,
+   "potential_estimated": 71
+  },
+  {
+   "id": "es-barcelona-roony-bardghji",
+   "name": "Roony Bardghji",
+   "age": 21,
+   "club": "Barcelona",
+   "position": "FW",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "it-ac-milan-alphadjo-cisse",
+   "name": "Alphadjo Cisse",
+   "age": 20,
+   "club": "AC Milan",
+   "position": "AM",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "it-ac-milan-davide-bartesaghi",
+   "name": "Davide Bartesaghi",
+   "age": 20,
+   "club": "AC Milan",
+   "position": "LB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "it-como-assane-diao",
+   "name": "Assane Diao",
+   "age": 21,
+   "club": "Como",
+   "position": "LW",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "it-como-jacobo-ramon",
+   "name": "Jacobo Ramón",
+   "age": 21,
+   "club": "Como",
+   "position": "CB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "it-como-jesus-rodriguez",
+   "name": "Jesús Rodríguez",
+   "age": 21,
+   "club": "Como",
+   "position": "LW",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "it-fiorentina-alex-jimenez",
+   "name": "Álex Jiménez",
+   "age": 21,
+   "club": "Fiorentina",
+   "position": "RB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "it-inter-milan-pio-esposito",
+   "name": "Pio Esposito",
+   "age": 21,
+   "club": "Inter Milan",
+   "position": "ST",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "it-juventus-kenan-y-ld-z",
+   "name": "Kenan Yıldız",
+   "age": 21,
+   "club": "Juventus",
+   "position": "AM",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "it-lazio-ricardo-bordon",
+   "name": "Ricardo Bordon",
+   "age": 20,
+   "club": "Lazio",
+   "position": "CB",
+   "overall_estimated": 62,
+   "potential_estimated": 71
+  },
+  {
+   "id": "it-roma-antonio-arena",
+   "name": "Antonio Arena",
+   "age": 17,
+   "club": "Roma",
+   "position": "CF",
+   "overall_estimated": 59,
+   "potential_estimated": 71
+  },
+  {
+   "id": "de-schalke-04-emil-hojlund",
+   "name": "Emil Højlund",
+   "age": 21,
+   "club": "Schalke 04",
+   "position": "ST",
+   "overall_estimated": 61,
+   "potential_estimated": 70
+  },
+  {
+   "id": "eng-aston-villa-aidan-borland",
+   "name": "Aidan Borland",
+   "age": 19,
+   "club": "Aston Villa",
+   "position": "CM",
+   "overall_estimated": 61,
+   "potential_estimated": 70
+  }
+ ]
+}

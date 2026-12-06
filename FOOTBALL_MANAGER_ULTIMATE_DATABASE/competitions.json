@@ -71,6 +71,29 @@
   "checked": "2026-12-06"
  },
  {
+  "id": "fr-ligue-2",
+  "name": "Ligue 2",
+  "country": "france",
+  "level": 2,
+  "season": "2026-27",
+  "clubs_count": {
+   "value": 18,
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "format": null,
+  "matchdays": null,
+  "start": null,
+  "end": null,
+  "promotion": null,
+  "relegation": null,
+  "continental": null,
+  "coverage_note": "Clubs participants vérifiés ; format et règlements NON intégrés dans ce lot (statut UNKNOWN).",
+  "source": "https://en.wikipedia.org/wiki/2026–27_Ligue_2",
+  "checked": "2026-12-06"
+ },
+ {
   "id": "es-la-liga",
   "name": "La Liga",
   "country": "spain",

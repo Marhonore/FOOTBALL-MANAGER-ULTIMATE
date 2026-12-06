@@ -85,6 +85,8 @@ def norm(s):
 LEAGUE_INFO = [
     ("eng-efl-championship", "EFL Championship", "england", "Championship", 2),
     ("fr-ligue-1", "Ligue 1", "france", "France", 1),
+    ("fr-ligue-2", "Ligue 2", "france", "France", 2),
+    ("fr-national", "Championnat National", "france", "France", 3),
     ("es-la-liga", "La Liga", "spain", "Espagne", 1),
     ("it-serie-a", "Serie A", "italy", "Italie", 1),
     ("de-bundesliga", "Bundesliga", "germany", "Allemagne", 1),
@@ -464,19 +466,31 @@ COUNTRIES = [{
     },
     "source": SRC_PL, "checked": CONSULTED,
 }]
+_seen_cty = set()
 for comp_id, comp_name, cty, cty_fr, level in LEAGUE_INFO:
     lg = SCR["leagues"].get(comp_id)
-    if not lg or cty == "england": continue
+    if not lg or cty == "england" or cty in _seen_cty: continue
+    _seen_cty.add(cty)
+    comps_cty = [(cid_, cnm, lvl) for (cid_, cnm, c2, cf2, lvl) in LEAGUE_INFO
+                 if c2 == cty and SCR["leagues"].get(cid_)]
+    covered = []
+    for cid_, cnm, lvl in comps_cty:
+        l2 = SCR["leagues"][cid_]
+        covered.append("%s 2026-27 (niveau %d : %d clubs vérifiés, effectifs pour %d clubs)" % (
+            cnm, lvl, len(l2["teams"]),
+            sum(1 for c in CLUBS if c["competition"] == cid_ and c["id"] in SCR_SRC)))
+    max_lvl = max(lvl for (_c, _n, lvl) in comps_cty)
+    not_cov = ["D%d de %s" % (l, cty_fr) for l in range(max_lvl + 1, 4)]
+    not_cov.append("effectifs des clubs restants")
+    first_src = SCR["leagues"][comps_cty[0][0]]["source"]
     COUNTRIES.append({
         "id": cty, "name": cty_fr, "code": cty.upper()[:3],
         "coverage": {
-            "divisions_planned": 3, "divisions_covered": 1,
-            "covered": ["%s 2026-27 (niveau 1 : %d clubs vérifiés, effectifs pour %d clubs)" % (
-                comp_name, len(lg["teams"]),
-                sum(1 for c in CLUBS if c["competition"] == comp_id and c["id"] in SCR_SRC))],
-            "not_covered": ["D2 et D3 de %s" % cty_fr, "effectifs des clubs restants"],
+            "divisions_planned": 3, "divisions_covered": max_lvl,
+            "covered": covered,
+            "not_covered": not_cov,
         },
-        "source": lg["source"], "checked": CONSULTED,
+        "source": first_src, "checked": CONSULTED,
     })
 w("countries.json", COUNTRIES)
 for c in COUNTRIES:
@@ -586,7 +600,7 @@ w("loans.json", LOANS)
 w("free_agents.json", FREE_AGENTS)
 w("staff.json", STAFF)
 w("national_teams.json", {
-    "note": "Non recherché dans ce lot (Lot 1 : championnats de clubs). Les sélections nationales sont prévues dans un lot ultérieur.",
+    "note": "Non recherché dans ces lots (championnats de clubs). Les sélections nationales sont prévues dans un lot ultérieur.",
     "teams": [],
 })
 w("statistics/season_2026_27_premier_league.json", {
@@ -604,6 +618,28 @@ w("statistics/season_2026_27_premier_league.json", {
     ],
     "league_table": "Non intégré dans ce lot (table non étiquetée dans la source) — à compléter.",
     "source": SRC_PL, "checked": CONSULTED,
+})
+
+# --- pépites : meilleurs joueurs U21 par potentiel estimé (objectif "stars et pépites")
+def _pot_of(p):
+    v = p["evaluation"]["potential"]["value"]
+    return v if isinstance(v, (int, float)) else 0
+u21 = [p for p in players if isinstance(p.get("age"), int) and p["age"] <= 21]
+u21.sort(key=lambda p: (-_pot_of(p), p["id"]))
+w("statistics/top_young_players.json", {
+    "title": "Pépites — joueurs de 21 ans ou moins triés par potentiel",
+    "note": ("Classement établi UNIQUEMENT sur les potentiels estimés par le jeu (statut ESTIMATED, confiance faible) "
+             "et sur des âges vérifiés (date de naissance ou âge publié par la source). "
+             "Ce ne sont jamais des données officielles."),
+    "criteria": {"age_max": 21, "sort": "potential (ESTIMATED) décroissant", "limit": 100},
+    "count": min(100, len(u21)),
+    "players": [
+        {"id": p["id"], "name": p["full_name"], "age": p["age"], "club": p["club"]["current"],
+         "position": p["positions"]["main"]["value"],
+         "overall_estimated": p["evaluation"]["overall"]["value"],
+         "potential_estimated": p["evaluation"]["potential"]["value"]}
+        for p in u21[:100]
+    ],
 })
 SOURCES = [
     {"id": "wiki-pl-2026-27", "url": SRC_PL, "publisher": "Wikipedia (EN)", "consulted": CONSULTED,
@@ -684,7 +720,7 @@ def count_status(*roots):
 total_status = count_status(CLUBS, COMPETITIONS, players, contracts, LOANS, FREE_AGENTS, STAFF)
 
 quality = {
-    "generated": AS_OF, "lot": "Lot 1 — Angleterre, Premier League 2026-27",
+    "generated": AS_OF, "lot": "Lots 1-7 — saison 2026-27 : Angleterre (PL + Championship), France (Ligue 1 + Ligue 2), Espagne, Italie, Allemagne (D1) — %d effectifs complets" % len(SCR["squads"]),
     "counts": {
         "countries": len(COUNTRIES), "competitions": len(COMPETITIONS), "clubs": len(CLUBS),
         "clubs_with_squad": len(with_squad_ids), "players": len(players),
@@ -729,7 +765,7 @@ partially_covered = [{"country": c["name"],
 w("validation/missing_data.json", {
     "generated": AS_OF,
     "countries_not_covered": not_covered_countries,
-    "england_divisions_not_covered": ["EFL Championship (D2)", "EFL League One (D3)"],
+    "england_divisions_not_covered": ["EFL League One (D3)", "effectifs détaillés du Championship (24 clubs vérifiés sans effectif)"],
     "pl_clubs_without_squad": [c["name"] for c in CLUBS if c["competition"] == "eng-premier-league" and c["id"] not in with_squad_ids],
     "clubs_without_squad": [c["name"] for c in CLUBS if c["id"] not in with_squad_ids],
     "squads_derived_from_appearances": [cn for cn, m in SCR_MODES.items() if m == "apps_fallback"],
@@ -753,6 +789,7 @@ n_clubs_sq = len(with_squad_ids)
 n_countries = len(COUNTRIES)
 n_comps = len(COMPETITIONS)
 n_sq_mode_apps = sum(1 for m in SCR_MODES.values() if m == "apps_fallback")
+apps_list = ", ".join(sorted(cn for cn, m in SCR_MODES.items() if m == "apps_fallback")) or "aucun"
 README = """# FOOTBALL MANAGER ULTIMATE — BASE DE DONNÉES
 
 Base de données footballistique réelle pour FOOTBALL MANAGER ULTIMATE (Godot 4).
@@ -763,7 +800,7 @@ Base de données footballistique réelle pour FOOTBALL MANAGER ULTIMATE (Godot 4
 | Périmètre | Réalisé | Non réalisé |
 |---|---|---|
 | Pays européens | **%(n_countries)s / ~50** (Angleterre, France, Espagne, Italie, Allemagne) | ~45 pays — voir `validation/missing_data.json` |
-| Compétitions | **%(n_comps)s** (Premier League + Championship + Ligue 1 + La Liga + Serie A + Bundesliga) | formats et règlements hors PL : UNKNOWN |
+| Compétitions | **%(n_comps)s** (Premier League + Championship + Ligue 1 + Ligue 2 + La Liga + Serie A + Bundesliga) | formats et règlements hors PL : UNKNOWN |
 | Clubs | **%(n_clubs)s** (identités vérifiées, stades/capacités quand publiés) | D2/D3 de la plupart des pays |
 | Clubs avec effectif | **%(n_clubs_sq)s / %(n_clubs)s** | %(n_clubs_no_sq)s clubs sans effectif (liste dans `validation/missing_data.json`) |
 | Joueurs | **%(n_players)s** (identités vérifiées depuis les pages saison 2026-27) | ~70 000 joueurs visés par la mission |
@@ -774,7 +811,7 @@ Base de données footballistique réelle pour FOOTBALL MANAGER ULTIMATE (Godot 4
 | Sélections nationales | 0 | prévu dans un lot ultérieur |
 
 Effectifs (mode) : %(n_mode_squad)s effectifs publiés, %(n_mode_apps)s dérivés du tableau d'apparitions
-(joueurs transférés sortants exclus — Brighton, Crystal Palace, Fulham, Sunderland).
+(joueurs transférés sortants exclus — %(apps_list)s).
 
 ## Statuts des informations (compte réel : %(s_verified)s VERIFIED / %(s_estimated)s ESTIMATED / %(s_unknown)s UNKNOWN)
 
@@ -812,11 +849,11 @@ Le jeu lit déjà du JSON. Pour fusionner cette base réelle avec le monde du je
 
 Méthode (§8 de la mission) : par pays et division → identification des clubs → vérification de participation → effectifs → sources → contrôles qualité → export → relecture. Les lots suivants conserveront les mêmes identifiants et formats.
 
-Faits (lots 1 à 5) : 20 clubs de PL identifiés ; effectifs complets vérifiés pour 17 clubs de PL (Arsenal, Liverpool, Hull manuellement avec détails ; 14 autres scrappés) ; 5 grands championnats (clubs et stades vérifiés) ; effectifs complets de 13 grands clubs européens (Real Madrid, Barcelona, Atlético, Bayern, Leverkusen, Dortmund, PSG, Marseille, Monaco, Inter, Juventus, Milan, Napoli).
+Faits (lots 1 à 7) : Angleterre — 20 clubs de PL identifiés (effectifs complets pour 17, dont Arsenal/Liverpool/Hull traités manuellement avec détails) et 24 clubs de Championship vérifiés ; France — Ligue 1 (18 clubs) et Ligue 2 (18 clubs) vérifiées (effectifs pour les clubs dont la page source publie un effectif ; le National D3 n'existe pas dans les sources consultées) ; Espagne, Italie, Allemagne — D1 complètes (20+20+18 clubs vérifiés) avec effectifs complets pour les clubs publiés (Real Madrid, Barcelona, Atlético, Sevilla, Valencia, Villarreal, Real Sociedad, Betis, Athletic, Roma, Juventus, Inter, Milan, Napoli, Lazio, Bayern, Dortmund, Leverkusen, Stuttgart, Leipzig et autres). Un fichier `statistics/top_young_players.json` classe les pépites (U21) par potentiel estimé.
 
-Manquants déclarés : effectifs de Bournemouth, Leeds United, Manchester United (aucun tableau d'effectif publié sur leurs pages source), effectifs des 100 autres clubs (Championship et D1 européennes), D2/D3 de France/Espagne/Italie/Allemagne, League One, 45 autres pays, sélections nationales. **Aucun pays ne sera déclaré terminé tant que ses clubs et effectifs manquent.**
+Manquants déclarés : effectifs des clubs dont la page source ne publie aucun tableau (aucune invention pour les combler), Championnat National (D3 française, page absente des sources), League One, 45 autres pays, sélections nationales. **Aucun pays ne sera déclaré terminé tant que ses clubs et effectifs manquent.**
 
-Prochains lots proposés : (1) effectifs des clubs de Ligue 1 restants (France prioritaire) ; (2) effectifs des autres clubs de PL ; (3) Championship ; (4) La Liga / Serie A / Bundesliga restants.
+Prochains lots proposés : (1) effectifs manquants des D1 via d'autres pages sources ; (2) effectifs du Championship ; (3) sélections nationales majeures.
 
 ## Régénérer / valider
 
@@ -831,6 +868,7 @@ Les rapports de validation sont régénérés à chaque exécution (`validation/
     "n_players": len(players), "n_contracts": len(contracts),
     "n_mode_squad": sum(1 for m in SCR_MODES.values() if m != "apps_fallback"),
     "n_mode_apps": n_sq_mode_apps,
+    "apps_list": apps_list,
     "s_verified": total_status["VERIFIED"], "s_estimated": total_status["ESTIMATED"],
     "s_unknown": total_status["UNKNOWN"],
 }
