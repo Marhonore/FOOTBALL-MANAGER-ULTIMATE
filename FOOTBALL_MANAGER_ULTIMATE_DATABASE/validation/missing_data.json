@@ -199,11 +199,9 @@
   "effectifs détaillés du Championship (24 clubs vérifiés sans effectif)"
  ],
  "pl_clubs_without_squad": [
-  "Leeds United",
   "Manchester United"
  ],
  "clubs_without_squad": [
-  "Leeds United",
   "Manchester United",
   "Birmingham City",
   "Blackburn Rovers",
@@ -231,34 +229,27 @@
   "Wrexham",
   "Auxerre",
   "Brest",
-  "Le Mans",
   "Lille",
   "Lorient",
   "Lyon",
   "Nice",
-  "Paris FC",
   "Rennes",
   "Strasbourg",
   "Boulogne",
   "Clermont",
   "Dijon",
   "Dunkerque",
-  "Grenoble",
-  "Guingamp",
-  "Laval",
   "Montpellier",
   "Nancy",
   "Red Star",
   "Rodez",
   "Sochaux",
   "Levante",
-  "Cagliari",
   "Frosinone",
   "Lecce",
   "Parma",
   "Sassuolo",
   "Torino",
-  "Hamburger SV",
   "SC Paderborn"
  ],
  "squads_derived_from_appearances": [
@@ -3368,7 +3359,7 @@
    "field": "joined_date"
   }
  ],
- "known_field_gaps_count": 7025,
+ "known_field_gaps_count": 7691,
  "structural_gaps": [
   "Profondeur de rôle (titulaire/remplaçant/réserve) : non publiée dans les sources — statut UNKNOWN pour tous les joueurs hors prêts.",
   "Nationalité des joueurs de Liverpool et Hull City : non publiée dans les sources récupérées.",

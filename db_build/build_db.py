@@ -416,6 +416,9 @@ NAT_EN2FR = {
     "Venezuela": "Venezuela", "Ecuador": "Équateur", "Peru": "Pérou", "Chile": "Chili",
     "Uruguay": "Uruguay", "Paraguay": "Paraguay", "Bolivia": "Bolivie", "Haiti": "Haïti",
     "Jamaica": "Jamaïque", "Uzbekistan": "Ouzbékistan", "Guadeloupa": "Guadeloupe",
+    "Central African Republic": "République centrafricaine", "Central African Rep.": "République centrafricaine",
+    "Suriname": "Suriname",
+    "DR Congo": "RD Congo", "Czechia": "Tchéquie",
 }
 
 POS_GROUP = {"GK": "GK", "CB": "CB", "RB": "FB", "LB": "FB", "RWB": "FB", "LWB": "FB",
@@ -701,7 +704,8 @@ FIFA_CLUB = {"RC Lens": "Lens", "Toulouse FC": "Toulouse", "ESTAC Troyes": "Troy
              "Man Utd": "Manchester United", "Leeds United": "Leeds United", "Le Mans FC": "Le Mans",
              "Levante UD": "Levante", "Cagliari Calcio": "Cagliari", "Frosinone Calcio": "Frosinone",
              "Parma Calcio": "Parma", "Clermont Foot 63": "Clermont", "Dijon FCO": "Dijon",
-             "Grenoble Foot 38": "Grenoble", "Laval MFC": "Laval", "Montpellier HSC": "Montpellier",
+             "Grenoble Foot 38": "Grenoble", "Laval MFC": "Laval", "Stade Lavallois MFC": "Laval",
+             "Montpellier HSC": "Montpellier", "Montpellier": "Montpellier",
              "EA Guingamp": "Guingamp", "FC Sochaux-Montbéliard": "Sochaux", "US Boulogne": "Boulogne"}
 FIFA_POS = {"GK": "GK", "CB": "CB", "LCB": "CB", "RCB": "CB", "LB": "LB", "RB": "RB",
             "LWB": "LB", "RWB": "RB", "DM": "DM", "CDM": "DM", "LDM": "DM", "RDM": "DM",

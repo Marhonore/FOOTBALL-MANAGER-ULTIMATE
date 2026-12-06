@@ -205,31 +205,31 @@
  "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE (jamais des statistiques officielles) — profil par poste, modulé par l'âge, tirage déterministe par identifiant ; confiance faible.",
  "evaluation": {
   "overall": {
-   "value": 63,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "value": 76,
+   "status": "VERIFIED",
+   "note": "Note globale FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/8-leeds-united/",
    "checked": "2026-12-06"
   },
   "potential": {
-   "value": 72,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "value": 85,
+   "status": "VERIFIED",
+   "note": "Potentiel FC 27 (EA Sports) via FIFA Index (échelle 1-99).",
+   "source": "https://fifaindex.com/teams/8-leeds-united/",
    "checked": "2026-12-06"
   },
   "market_value_eur": {
-   "value": 864000,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "value": 17000000,
+   "status": "VERIFIED",
+   "note": "Valeur marchande FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/8-leeds-united/",
    "checked": "2026-12-06"
   },
   "wage_week_eur": {
-   "value": 12375,
-   "status": "ESTIMATED",
-   "confidence": "low",
-   "source": null,
+   "value": 49000,
+   "status": "VERIFIED",
+   "note": "Salaire FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/8-leeds-united/",
    "checked": "2026-12-06"
   },
   "known_transfer_fee": {

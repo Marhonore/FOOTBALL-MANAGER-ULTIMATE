@@ -1,0 +1,250 @@
+{
+ "id": "fr-paris-fc-emmanuel-mbemba",
+ "full_name": "Emmanuel Mbemba",
+ "display_name": "Emmanuel Mbemba",
+ "dob": {
+  "value": "2008-07-01",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Année de naissance déduite de l'âge FC 27 ; jour et mois inconnus.",
+  "source": "https://fifaindex.com/teams/111817-paris-fc/",
+  "checked": "2026-12-06"
+ },
+ "age": 18,
+ "nationality": {
+  "value": "France",
+  "status": "VERIFIED",
+  "note": "FIFA Index (FC 27).",
+  "source": "https://fifaindex.com/teams/111817-paris-fc/",
+  "checked": "2026-12-06"
+ },
+ "secondary_nationalities": [],
+ "height_cm": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "birthplace": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "strong_foot": {
+  "value": "gauche",
+  "status": "ESTIMATED",
+  "confidence": "low",
+  "note": "Estimation statistique (environ 74 % de droitiers chez les footballeurs professionnels).",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "positions": {
+  "main": {
+   "value": "LB",
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "secondary": {
+   "value": [],
+   "status": "VERIFIED",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club": {
+  "current": "Paris FC",
+  "owner": null,
+  "id": "fr-paris-fc"
+ },
+ "shirt_number": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "joined_date": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06",
+  "note": "Non publié par la source (FC 27/FIFA Index) ; non inventé."
+ },
+ "previous_club": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06",
+  "note": "Non publié par la source (FC 27/FIFA Index) ; non inventé."
+ },
+ "status": "squad",
+ "squad_role": {
+  "value": null,
+  "status": "UNKNOWN",
+  "source": null,
+  "checked": "2026-12-06"
+ },
+ "loan": null,
+ "attributes": {
+  "vitesse": {
+   "value": 77,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "acceleration": {
+   "value": 76,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "endurance": {
+   "value": 79,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "force": {
+   "value": 64,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "controle": {
+   "value": 67,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "dribble": {
+   "value": 64,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_courte": {
+   "value": 67,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "passe_longue": {
+   "value": 60,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "vision": {
+   "value": 64,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "finition": {
+   "value": 47,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "puissance_tir": {
+   "value": 59,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "jeu_de_tete": {
+   "value": 58,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "tacle": {
+   "value": 69,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "interception": {
+   "value": 70,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "placement": {
+   "value": 73,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "reactivite": {
+   "value": 76,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  },
+  "gardiennage": {
+   "value": 37,
+   "status": "ESTIMATED",
+   "confidence": "low",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "attributes_note": "ESTIMATIONS pour FOOTBALL MANAGER ULTIMATE, recalées sur la note FC 27 (EA Sports) vérifiée via FIFA Index ; confiance faible.",
+ "evaluation": {
+  "overall": {
+   "value": 65,
+   "status": "VERIFIED",
+   "note": "Note globale FC 27 (EA Sports) via FIFA Index (échelle 1-99).",
+   "source": "https://fifaindex.com/teams/111817-paris-fc/",
+   "checked": "2026-12-06"
+  },
+  "potential": {
+   "value": 83,
+   "status": "VERIFIED",
+   "note": "Potentiel FC 27 (EA Sports) via FIFA Index (échelle 1-99).",
+   "source": "https://fifaindex.com/teams/111817-paris-fc/",
+   "checked": "2026-12-06"
+  },
+  "market_value_eur": {
+   "value": 1700000,
+   "status": "VERIFIED",
+   "note": "Valeur marchande FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/111817-paris-fc/",
+   "checked": "2026-12-06"
+  },
+  "wage_week_eur": {
+   "value": 8700,
+   "status": "VERIFIED",
+   "note": "Salaire FC 27 (EA Sports) via FIFA Index.",
+   "source": "https://fifaindex.com/teams/111817-paris-fc/",
+   "checked": "2026-12-06"
+  },
+  "known_transfer_fee": {
+   "value": null,
+   "status": "UNKNOWN",
+   "source": null,
+   "checked": "2026-12-06"
+  }
+ },
+ "club_career": null,
+ "source": "https://fifaindex.com/teams/111817-paris-fc/",
+ "source_checked": "2026-12-06"
+}
